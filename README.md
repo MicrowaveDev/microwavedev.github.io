@@ -20,13 +20,17 @@ GitHub Pages publishes the `main` branch from `/` (repository root). A push to `
 
 ## Assets
 
+- `assets/logo.svg`: optimized, fully vector MicrowaveDev logo, also used as the favicon. Embedded high-resolution PNG textures were removed; eye shading uses a native SVG gradient. Paths use two-decimal precision.
+- `assets/logo-preview.png`: transparent PNG rendering for the generated social cover.
 - `assets/social-preview.png`: 1200 × 630 social-sharing cover.
 - `assets/Evgenii_Panichev_CV.pdf`: public, anonymized CV without a phone number.
 - `scripts/build_assets.py`: reproducible asset generation; requires Python, Pillow and ReportLab. It uses macOS Arial by default; pass `--font-dir` for an alternative folder containing `Arial.ttf` and `Arial Bold.ttf`.
 
-The dark blueprint theme uses self-hosted JetBrains Mono and Press Start 2P fonts, distributed under the SIL Open Font License (licenses in `assets/`).
+The graphite and muted lavender theme uses self-hosted JetBrains Mono and Press Start 2P fonts, distributed under the SIL Open Font License (licenses in `assets/`).
 
 The architecture illustrations are explanatory CSS compositions, not product screenshots. The case studies omit confidential company names and interfaces. Keep factual qualifiers when updating metrics: approximate E2E runtime reduction, estimated input-token savings, and weekly *connection-related* downtime.
+
+To refresh only the sharing cover, run `python3 scripts/build_assets.py --cover-only`. This preserves the downloadable CV.
 
 ## LinkedIn Featured link
 

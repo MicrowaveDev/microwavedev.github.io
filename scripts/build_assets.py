@@ -12,6 +12,7 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, PageBreak, 
 
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
+parser.add_argument('--cover-only', action='store_true', help='Regenerate the social cover without changing the CV')
 parser.add_argument('--font-dir', type=Path, default=Path('/System/Library/Fonts/Supplemental'))
 args = parser.parse_args()
 font_dir = args.font_dir
@@ -25,37 +26,41 @@ def font(size, bold=False):
     return ImageFont.truetype(str(font_dir / ('Arial Bold.ttf' if bold else 'Arial.ttf')), size)
 
 # Dark blueprint sharing cover; keep the downloadable CV on white for printing.
-BLUE, INK, MUTED = '#e8a33d', '#f1f3f7', '#a7aebb'
+BLUE, INK, MUTED = '#b9a2d8', '#f1eff5', '#aaa5b3'
 def cover_font(size, bold=False):
     face = ImageFont.truetype(str(OUT / 'JetBrainsMono.ttf'), size)
     face.set_variation_by_axes([700 if bold else 400])
     return face
 
-image = Image.new('RGB', (1200, 630), '#0b0d12')
+image = Image.new('RGB', (1200, 630), '#101014')
 d = ImageDraw.Draw(image)
 for x in range(0,1200,40):
-    d.line((x,0,x,630), fill='#191b1d')
+    d.line((x,0,x,630), fill='#1b1821')
 for y in range(0,630,40):
-    d.line((0,y,1200,y), fill='#191b1d')
+    d.line((0,y,1200,y), fill='#1b1821')
 d.rectangle((0, 0, 16, 630), fill=BLUE)
-d.rounded_rectangle((62, 53, 119, 110), radius=0, fill=BLUE)
-d.text((72, 61), 'ep.', font=cover_font(29, True), fill='#0b0d12')
+logo = Image.open(OUT / 'logo-preview.png').convert('RGBA')
+logo.thumbnail((84, 84), Image.Resampling.LANCZOS)
+image.paste(logo, (54, 39), logo)
 d.text((140, 70), 'EVGENII PANICHEV', font=cover_font(18, True), fill=INK)
 d.text((62, 166), 'Full-Stack &', font=cover_font(58, True), fill=INK)
 d.text((62, 248), 'AI Engineering', font=cover_font(58, True), fill=BLUE)
 d.text((66, 354), 'Products. Developer tools. Reliable systems.', font=cover_font(20), fill=MUTED)
-d.line((66, 423, 740, 423), fill='#5e472b', width=2)
+d.line((66, 423, 740, 423), fill='#51405f', width=2)
 d.text((66, 454), 'TypeScript  /  Node.js  /  React  /  PostgreSQL', font=cover_font(18), fill=INK)
 d.text((66, 548), 'SELECTED WORK & CV', font=cover_font(17, True), fill=BLUE)
 d.text((66, 578), 'microwavedev.github.io', font=cover_font(14), fill=MUTED)
 # A code-native architecture motif matching the site's explanatory sketches.
 for y, title, sub, active in [(150, 'Web applications', 'React / Vue', False), (280, 'APIs & services', 'TypeScript / Node.js', True), (410, 'AI & data', 'LLMs / PostgreSQL', False)]:
     if y != 150:
-        d.line((979, y-44, 979, y), fill='#7f6036', width=3)
-    d.rounded_rectangle((815, y, 1143, y+87), radius=0, fill=BLUE if active else '#141821', outline=BLUE if active else '#705432', width=2)
-    d.text((839, y+16), title, font=cover_font(18, True), fill='#0b0d12' if active else INK)
-    d.text((839, y+49), sub, font=cover_font(14), fill='#302515' if active else MUTED)
+        d.line((979, y-44, 979, y), fill='#806497', width=3)
+    d.rounded_rectangle((815, y, 1143, y+87), radius=0, fill=BLUE if active else '#19171f', outline=BLUE if active else '#675475', width=2)
+    d.text((839, y+16), title, font=cover_font(18, True), fill='#101014' if active else INK)
+    d.text((839, y+49), sub, font=cover_font(14), fill='#302638' if active else MUTED)
 image.save(OUT / 'social-preview.png', optimize=True)
+
+if args.cover_only:
+    raise SystemExit(0)
 
 BLUE, INK, MUTED = '#2446e8', '#17243a', '#526079'
 
