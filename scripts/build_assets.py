@@ -120,8 +120,8 @@ role('GeeSome - Creator &amp; Full-Stack Developer', 'Personal project | Ongoing
 story.append(PageBreak())
 p('Evgenii Panichev', 'title')
 p('PROFESSIONAL EXPERIENCE - CONTINUED', 'section')
-role('Confidential DeFi project - Smart Contract &amp; Full-Stack Engineer', 'May 2023 - September 2024 | Team: 4 | Scope: 14 repositories', [
-    'Built a TypeScript service turning custom off-chain logic into transaction data, with Docker-isolated execution, stalled-run termination and resource cleanup.',
+role('Confidential DeFi project - Smart Contract &amp; Full-Stack Engineer', 'May 2023 - September 2024 | Return engagement | Team: 4', [
+    'Returned to the same project as in 2020-2022. Built a TypeScript service turning custom off-chain logic into transaction data, with Docker-isolated execution, stalled-run termination and resource cleanup.',
     'Improved WebSocket/RPC recovery, reducing total weekly connection-related downtime from around one hour to a few seconds.',
     'Built transaction telemetry and an operator dashboard linking signed worker reports to transaction receipts and on-chain activity.',
     'Built 23 system-level integration scenarios and contributed to a 250+ test smart-contract suite.'
@@ -139,10 +139,10 @@ role('Galt Project - Full-Stack &amp; Smart Contract Engineer', 'September 2017 
     'Developed an IPFS media service and ownership-gated chat. Separately maintained a React Native loyalty application; maintained GitLab CI build jobs.'
 ])
 role('LANIT-Partner - Software Developer', 'August 2016 - August 2017', [
-    'Maintained a Node.js/AngularJS billing application, built a D3.js billing dashboard and delivered analytics changes. Worked with MongoDB and Elasticsearch and supported a Java/Spring application.'
+    'Maintained a Node.js/AngularJS billing application, built a D3.js billing dashboard and delivered customer-requested analytics changes. Worked with MongoDB and Elasticsearch and supported a Java/Spring application.'
 ])
 p('EDUCATION &amp; LANGUAGES', 'section')
-p("Bachelor's Degree in Innovation Engineering and Management<br/>Pacific National University, 2012-2016.<br/><b>English:</b> fluent professional communication.")
+p("Bachelor's Degree in Innovation Engineering and Management<br/>Pacific National University, 2012-2016.<br/><b>English:</b> professional technical and client communication.")
 
 def footer(canvas, doc):
     canvas.setStrokeColor(colors.HexColor('#dce2ed'))
