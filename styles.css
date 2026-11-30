@@ -92,6 +92,14 @@ p { line-height: 1.85; }
 .career-tech { color: #b8abc4; font-size: 12px; line-height: 1.8; margin: 0; }
 .career-tech .mini-label { color: var(--accent); margin-right: 8px; }
 .text-link { display: inline-block; font-size: 13px; line-height: 1.8; color: var(--accent); border-bottom: 1px solid #806497; padding-bottom: 3px; }
+.public-code-link { margin-top: 21px; }
+.product-preview { margin: 0 0 24px; }
+.product-preview img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.product-preview a { display: block; }
+.product-preview figcaption { color: var(--muted); font-size: 12px; line-height: 1.8; margin-top: 10px; }
+.product-preview figcaption a { display: inline; text-decoration: underline; text-underline-offset: 3px; }
+.project-method { color: var(--muted); font-size: 13px; line-height: 1.8; }
+.role-decision { max-width: 80ch; margin-top: 12px; }
 .career-history { margin: 22px 0 0 25px; }
 .work { padding-block: 25px 48px; }
 .case-reading a, .evidence-title, .implementation-links a { text-decoration: underline; text-underline-offset: 4px; }
@@ -117,20 +125,6 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
 .case-reading { display: grid; gap: 8px; font-size: 12px; line-height: 1.9; margin-top: 20px; color: var(--accent); }
 .case-art { padding: 22px; border: 1px solid; background-image: linear-gradient(#b9a2d805 1px, transparent 1px), linear-gradient(90deg, #b9a2d805 1px, transparent 1px); background-size: 24px 24px; }
 .art-label { font-size: 12px; line-height: 1.8; margin: 0 0 23px; color: #c4b8ce; }
-.art-agents { background-color: #1b1924; border-color: #554363; color: #e3d8f6; }
-.workflow-sketch > div { display: flex; align-items: center; gap: 13px; padding: 15px 0; border-top: 1px solid #494051; }
-.workflow-sketch > div > span { display: grid; place-items: center; width: 34px; height: 34px; flex-shrink: 0; border: 1px solid #665677; color: #d6b3ee; font-size: 20px; }
-.workflow-sketch p { margin: 0; }
-.workflow-sketch strong { display: block; font-size: 12px; line-height: 1.8; }
-.workflow-sketch small { display: block; font-size: 12px; line-height: 1.8; color: #ada1bc; margin-top: 5px; }
-.art-metric { border-top: 1px solid #494051; padding-top: 20px; margin-top: 10px; display: flex; align-items: center; gap: 17px; }
-.art-metric strong { font-size: 40px; letter-spacing: -2.5px; line-height: 1; font-weight: 600; }
-.art-metric span { font-size: 12px; line-height: 1.8; max-width: 190px; }
-.art-ai { background-color: #161b23; border-color: #51405f; color: #d9cce6; }
-.retrieval-sketch > div { background: #19171f; border: 1px solid #51405f; padding: 15px; }
-.retrieval-sketch span { font-size: 12px; line-height: 1.7; color: #b8abc4; display: block; margin-bottom: 7px; }
-.retrieval-sketch strong { font-size: 13px; line-height: 1.8; display: block; }
-.retrieval-sketch i { display: block; height: 22px; border-left: 1px dashed #806497; margin-left: 50%; }
 .open-source { display: grid; grid-template-columns: 1.25fr 1fr; gap: 38px; padding: 30px; border: 1px solid #675475; background: #16141cf5; margin-block: 32px; scroll-margin-top: 28px; }
 .oss-copy .eyebrow { font-family: "JetBrains Mono", monospace; font-size: 12px; line-height: 1.8; margin-bottom: 12px; }
 .oss-copy h3 { font-size: 32px; line-height: 1.4; }
@@ -175,8 +169,6 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   .open-source, .previous-case { padding: 25px; }
   .case, .open-source { gap: 28px; }
   .case-copy h4 { font-size: 23px; }
-  .art-metric { align-items: start; flex-direction: column; }
-  .art-metric span { max-width: none; }
   .oss-copy .actions { flex-direction: column; align-items: flex-start; }
 }
 @media (max-width: 800px) {
@@ -196,7 +188,6 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   .career-card-heading h3 { font-size: 15px; }
   .case, .open-source { grid-template-columns: 1fr; gap: 25px; }
   .case-art { max-width: 500px; width: 100%; }
-  .art-metric { flex-direction: row; align-items: center; }
   .oss-copy .actions { flex-direction: row; align-items: center; }
   .oss-evidence { border-left: 0; border-top: 1px solid #46394f; padding: 22px 0 0; }
   .contact h2 { font-size: 30px; }
@@ -235,9 +226,6 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   .case-copy h4 br, .case-copy h3 br { display: none; }
   .case-copy > p:not(.eyebrow), .current-header > p:not(.eyebrow) { font-size: 16px; }
   .case-art { padding: 18px; }
-  .art-metric { flex-direction: column; align-items: flex-start; }
-  .workflow-sketch > div { gap: 10px; }
-  .workflow-sketch > div > span { width: 30px; height: 30px; }
   .oss-copy .button { padding-inline: 12px; }
   .contact { padding-block: 45px; }
   .contact h2 { font-size: 27px; }
@@ -248,9 +236,6 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
 .work-heading { margin-bottom: 25px; }
 .current-header h3 { font-size: 24px; }
 .current-header > p:not(.engagement-meta):not(.group-note) { margin: 14px 0; }
-.product-points { padding-left: 19px; margin: 0; max-width: 80ch; color: var(--muted); font-size: 16px; line-height: 1.85; }
-.product-points li { padding-left: 3px; margin-bottom: 7px; }
-.product-points li::marker { color: #9e83b9; }
 .compact-case { display: block; padding-block: 24px; }
 .compact-case .case-copy { max-width: 80ch; }
 .compact-case .case-copy h4 { font-size: 22px; line-height: 1.5; }
@@ -291,5 +276,5 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   .career-card, .current-work, .open-source, .previous-case { background: white; border-color: #aaa; }
   .career-card { break-inside: avoid; }
   .career-item:before { background: white; border-color: #17243a; }
-  p, .intro, .hero-stack, .eyebrow, .mini-label, .case-points, .case-details, .case-details strong, .career-date, .career-contribution, .career-company, .career-tech, .career-context, .text-link, h1 span, .contact-practical { color: #17243a !important; }
+  p, .product-points, .intro, .hero-stack, .eyebrow, .mini-label, .case-points, .case-details, .case-details strong, .career-date, .career-contribution, .career-company, .career-tech, .career-context, .text-link, h1 span, .contact-practical { color: #17243a !important; }
 }

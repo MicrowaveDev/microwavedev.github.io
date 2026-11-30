@@ -20,23 +20,24 @@
   <link rel="icon" href="assets/favicon.svg?v=8f072a86129c" type="image/svg+xml">
   <link rel="alternate icon" href="favicon.ico?v=8f072a86129c" sizes="any">
   <link rel="preload" href="assets/JetBrainsMono.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=376f783d0cc9">
+  <link rel="stylesheet" href="styles.css?v=444342f187ac">
   <script src="script.js?v=bb89c09c0211" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="header wrap">
     <a class="brand" href="#main" aria-label="Evgenii Panichev, home"><img class="brand-logo" src="assets/logo.svg?v=8f072a86129c" width="56" height="56" alt=""><span>Evgenii Panichev</span></a>
-    <nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="#work">Selected work</a><a href="assets/Evgenii_Panichev_CV.pdf">CV</a><a class="nav-contact" href="#contact">Let’s talk</a></nav>
+    <nav aria-label="Main navigation"><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="assets/Evgenii_Panichev_CV.pdf">CV</a><a class="nav-contact" href="#contact">Let’s talk</a></nav>
   </header>
   <main id="main">
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow">10+ years building software</p>
         <h1 id="hero-title">Senior Full-Stack <br><span>Engineer.</span></h1>
-        <p class="intro">I build web applications, AI support systems and developer tools — from requirements and architecture through testing and operation.</p>
+        <p class="intro">I own full-stack delivery across frontend, backend and integrations. I build resilient user workflows, AI support systems and developer tools, and mentor developers.</p>
         <p class="hero-stack">TypeScript · Node.js · React · Vue / Nuxt · PostgreSQL</p>
-        <div class="actions"><a class="button primary" href="#experience">View experience</a><a class="button secondary" href="assets/Evgenii_Panichev_CV.pdf" download>Download CV <span class="file-type">PDF</span></a></div>
+        <div class="actions"><a class="button primary" href="#work">Explore selected work</a><a class="button secondary" href="assets/Evgenii_Panichev_CV.pdf" download>Download CV <span class="file-type">PDF</span></a></div>
+        <a class="text-link public-code-link" href="#geesome">Review public code: GeeSome →</a>
       </div>
       <aside class="working-panel" aria-labelledby="working-title">
         <p class="mini-label" id="working-title">Working together</p>
@@ -49,17 +50,62 @@
         <div class="hero-links"><a href="https://github.com/MicrowaveDev">GitHub</a><a href="https://www.linkedin.com/in/evgenii-panichev/">LinkedIn</a><a href="mailto:microwave.developer@gmail.com">Email</a></div>
       </aside>
     </section>
+    <section id="work" class="work wrap" aria-labelledby="work-title">
+      <div class="section-heading work-heading"><h2 id="work-title">Selected work</h2></div>
+      <section class="current-work" aria-labelledby="current-title">
+        <header class="current-header">
+          <h3 id="current-title">Full-stack product delivery</h3>
+          <p class="engagement-meta">Current role · Confidential startup · Oct 2024–Present · Team of 5</p>
+          <p>Frontend, backend and smart-contract architecture for inheritance and asset recovery.</p>
+          <p>Built a reusable Vue/Nuxt core, brought the frontend from MVP to production readiness and mentored a frontend developer.</p>
+          <details class="role-decision"><summary>A backend consistency decision</summary><div class="case-details"><p>To prevent conflicting cache updates, I implemented transactional cache publication with serializable isolation, row-level locking and revision checks.</p></div></details>
+        </header>
+        <article class="case compact-case" id="product-workflows" aria-labelledby="product-title">
+          <div class="case-copy">
+            <h4 id="product-title">Resumable purchase & setup</h4>
+            <p>Built multichain purchase and contract-setup workflows that users can continue after a reload.</p>
+            <ul class="case-points"><li>Preserved progress across interrupted sessions.</li><li>Reconciled confirmed transactions with workflow progress.</li></ul>
+            <details><summary>How recovery works</summary><div class="case-details"><p><strong>The constraint.</strong> Reloading the interface must not lose the progress of a purchase or contract setup. Transactions already confirmed on-chain must be reflected when the user returns.</p><p><strong>My implementation.</strong> Built progress preservation and transaction reconciliation across the multichain workflows, allowing users to continue interrupted operations.</p></div></details>
+          </div>
+        </article>
+        <article class="case compact-case" id="agent-workflows" aria-labelledby="agent-title">
+          <div class="case-copy">
+            <h4 id="agent-title">Coding-agent verification</h4>
+            <p>Linked requirements and code changes to fresh, relevant E2E checks.</p>
+            <ul class="case-points"><li>Optimized and parallelized one Playwright suite: <strong>~70% less runtime.</strong></li><li>Built focused-context CLI tools and hooks for coding agents.</li></ul>
+            <details><summary>Verification & implementation notes</summary><div class="case-details"><p><strong>The decision.</strong> Selected E2E checks from change impact and requirement bindings. Verification fingerprints guard against reusing stale evidence after a change.</p><p><strong>Scope of the result.</strong> The runtime reduction applies to one optimized and parallelized Playwright suite.</p><p><strong>Supporting tools.</strong> Built focused-context hooks, React tools for team reports and agent-log exploration, and a GitHub Projects planner with human review.</p><div class="case-reading"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528607049878884352/">Requirements-based verification: technical write-up</a><a href="https://www.linkedin.com/feed/update/urn:li:activity:7531451982675480576/">CLI tools and hooks: technical write-up</a></div></div></details>
+          </div>
+        </article>
+        <article class="case compact-case" id="ai-support" aria-labelledby="ai-title">
+          <div class="case-copy">
+            <h4 id="ai-title">AI support backend</h4>
+            <p>Built Node.js support for purchase and setup workflows.</p>
+            <ul class="case-points"><li>Combined vector and keyword retrieval with output validation and deterministic fallbacks.</li><li>Built evaluation tools to investigate retrieval, provider and answer-quality issues.</li></ul>
+            <details><summary>Access, failure handling & evaluation</summary><div class="case-details"><p><strong>Implementation.</strong> Node.js/Express and PostgreSQL/pgvector, with cached context and streamed responses.</p><p><strong>Access and failures.</strong> Private-support integrations use wallet-signature and on-chain ownership checks. Output validation and deterministic fallbacks handle invalid model responses.</p><p><strong>Investigation.</strong> Built tools to trace answer quality, retrieval and provider failures, track costs, and verify fixes.</p></div></details>
+          </div>
+        </article>
+      </section>
+      <article class="open-source" id="geesome" aria-labelledby="geesome-title">
+        <div class="oss-copy"><p class="eyebrow">Open source / Personal project / Ongoing</p><h3 id="geesome-title">GeeSome</h3><p class="oss-subtitle">A self-hosted media & social platform.</p><p>I created GeeSome to store, organize and publish content on IPFS. It combines a TypeScript/Node.js backend, Vue interface and PostgreSQL.</p><p>I built the original backend independently and continue developing the platform.</p><div class="actions"><a class="button primary" href="https://github.com/galtproject/geesome-node">Backend on GitHub</a><a class="button secondary" href="https://github.com/galtproject/geesome-ui">Vue UI on GitHub</a></div></div>
+        <div class="oss-evidence"><figure class="product-preview"><a href="assets/geesome-file-catalog.webp" aria-label="View the full GeeSome file catalogue screenshot"><img src="assets/geesome-file-catalog.webp" width="1280" height="699" loading="lazy" decoding="async" alt="GeeSome file catalogue showing folders, uploaded files and an IPFS file preview."></a><figcaption>File catalogue — earlier interface from the <a href="https://github.com/galtproject/geesome-node/blob/master/README.MD">project documentation</a>. Select the image to enlarge.</figcaption></figure><p class="mini-label">Explore an implementation</p><a class="evidence-title" href="https://github.com/galtproject/geesome-ui/pull/38">Browser-encrypted chat attachments</a><p>Start with this PR: frontend state, browser-encrypted uploads, integrity validation and recovery.</p><details class="implementation-links"><summary>More public implementation details</summary><p class="project-method">I now use AI coding agents to extend the platform.</p><ul><li><a href="https://github.com/galtproject/geesome-node/pull/1678">Signed client releases & installation discovery</a></li><li><a href="https://github.com/galtproject/geesome-node/blob/master/README.MD">Deployment and API documentation</a></li></ul></details></div>
+      </article>
+      <article class="case previous-case" id="reliable-services" aria-labelledby="recovery-title">
+        <div class="case-copy"><p class="eyebrow">Previous engagement · May 2023–Sep 2024</p><h3 id="recovery-title">Connection recovery & <br>isolated execution.</h3><p>Built execution services and operational tooling for blockchain automation, focusing on connection failures and stalled runs.</p><ul class="case-points"><li>Improved WebSocket / RPC recovery for a TypeScript automation node.</li><li>Built a separate Docker-isolated execution service with stalled-run termination and resource cleanup.</li><li>Built transaction telemetry and an operator dashboard.</li></ul><details><summary>Execution boundaries & verification</summary><div class="case-details"><p><strong>The approach.</strong> Improved connection recovery in the automation node. A separate service turns custom off-chain logic into transaction data, isolates execution in Docker, terminates stalled runs and reclaims resources.</p><p><strong>Verification and operations.</strong> Built 23 system-level integration scenarios and contributed to a 250+ test smart-contract suite. Telemetry connects signed worker reports with transaction receipts and on-chain activity.</p><p><strong>Scope.</strong> Four-person team. The downtime result concerns connection-related failures in the automation node, not an SLA for the whole platform.</p></div></details></div>
+        <div class="case-art art-reliability"><p class="art-label">Automation node / WebSocket & RPC</p><p class="downtime-label">Weekly connection-related downtime</p><div class="downtime-result"><span>~1 hour</span><strong>A few seconds</strong></div><p class="result-context">Recovery handling in the automation node.</p><p class="separate-service">Separate execution service: <br>Docker isolation · Timeouts · Cleanup</p></div>
+      </article>
+      <p class="work-note">Some company names are withheld under NDA. GeeSome links to public implementation code; its screenshot shows an earlier documented interface.</p>
+    </section>
     <section id="experience" class="experience-section wrap" aria-labelledby="experience-title">
       <div class="section-heading experience-heading">
         <div><p class="eyebrow">Professional experience</p><h2 id="experience-title">Roles & contributions.</h2></div>
-        <p>Main engagements, most recent first. <br>Selected implementation details follow below.</p>
+        <p>Main engagements, most recent first. <br>Selected implementation details are above.</p>
       </div>
       <ol class="career-timeline" aria-label="Professional roles, most recent first">
         <li class="career-item">
           <article class="career-card">
             <div class="career-card-heading"><h3>Senior Full-Stack Engineer</h3><p class="career-date"><time datetime="2024-10">Oct 2024</time>–Present</p></div>
             <p class="career-company">Confidential startup <span>(NDA)</span></p>
-            <p class="career-contribution">Owned full-stack architecture and frontend mentoring, taking the frontend from MVP to production readiness.</p>
+            <p class="career-contribution">Owned full-stack architecture for inheritance and asset-recovery software, mentored a frontend developer and brought the frontend from MVP to production readiness.</p>
             <p class="career-tech"><span class="mini-label">Stack</span> TypeScript · Node.js · React · Vue / Nuxt · PostgreSQL</p>
           </article>
         </li>
@@ -106,58 +152,6 @@
         </li>
       </ol>
       <a class="text-link career-history" href="https://www.linkedin.com/in/evgenii-panichev/">Full career history on LinkedIn</a>
-    </section>
-    <section id="work" class="work wrap" aria-labelledby="work-title">
-      <div class="section-heading work-heading"><h2 id="work-title">Selected work</h2></div>
-      <section class="current-work" aria-labelledby="current-title">
-        <header class="current-header">
-          <h3 id="current-title">Full-stack product delivery</h3>
-          <p class="engagement-meta">Current role · Confidential startup · Oct 2024–Present · Team of 5 · 13 repositories</p>
-          <p>Frontend, backend and smart-contract architecture for inheritance and asset recovery.</p>
-          <ul class="product-points">
-            <li>Built resumable multichain purchase and setup flows, preserving progress and reconciling confirmed transactions.</li>
-            <li>Built a reusable Vue/Nuxt core, took the frontend from MVP to production readiness and mentored a frontend developer.</li>
-          </ul>
-          <p class="group-note">Two examples from this role</p>
-        </header>
-        <article class="case compact-case" id="agent-workflows" aria-labelledby="agent-title">
-          <div class="case-copy">
-            <h4 id="agent-title">Coding-agent verification</h4>
-            <p>Linked requirements and code changes to fresh, relevant E2E checks.</p>
-            <ul class="case-points">
-              <li>Optimized and parallelized one Playwright suite: <strong>~70% less runtime.</strong></li>
-              <li>Built focused-context CLI tools and hooks for coding agents.</li>
-            </ul>
-            <details><summary>Details & workflow</summary><div class="case-details"><p><strong>The challenge.</strong> Agent-assisted changes still need traceable requirements and current verification evidence. Repeated context reads add overhead.</p><p><strong>The approach.</strong> Linked requirements to E2E checks, selected relevant tests from change impact, and used fingerprints to prevent stale verification. CLI tools and hooks narrow the context supplied to coding agents.</p><p><strong>Result boundaries.</strong> The runtime improvement shown here comes from optimizing and parallelizing one Playwright suite. Separate context-management tooling produced estimated input-token savings of around 80%; that estimate is not a measured reduction in total API cost.</p><p><strong>Tools and integrations.</strong> Built a human-reviewed GitHub Projects planner and React tools for team reports and agent-log exploration.</p><p><strong>Related work.</strong> An API supplies cleaned logs and processed-file paths to support agent-assisted analysis. Change reports and planning retain human review.</p><div class="case-reading"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528607049878884352/">Read about requirements-based verification</a><a href="https://www.linkedin.com/feed/update/urn:li:activity:7531451982675480576/">Read about CLI tools and hooks</a></div><div class="case-art art-agents">
-            <p class="art-label">Verification workflow</p>
-            <div class="workflow-sketch"><div><span aria-hidden="true">≡</span><p><strong>Requirements & changes</strong><small>Connect intent to implementation</small></p></div><div><span aria-hidden="true">⌘</span><p><strong>Relevant E2E checks</strong><small>Select tests from change impact</small></p></div><div><span aria-hidden="true">✓</span><p><strong>Fresh verification</strong><small>Fingerprints prevent stale evidence</small></p></div></div>
-          </div></div></details>
-          </div>
-        </article>
-        <article class="case compact-case" id="ai-support" aria-labelledby="ai-title">
-          <div class="case-copy">
-            <h4 id="ai-title">AI support backend</h4>
-            <p>Built Node.js support for purchase and setup workflows.</p>
-            <ul class="case-points">
-              <li>Combined vector and keyword retrieval with output validation and deterministic fallbacks.</li>
-              <li>Built evaluation tools to investigate retrieval, provider and answer-quality issues.</li>
-            </ul>
-            <details><summary>Details & architecture</summary><div class="case-details"><p><strong>The challenge.</strong> Support must explain product workflows while dealing with incomplete context, access restrictions and model failures.</p><p><strong>Stack.</strong> Node.js/Express, PostgreSQL and pgvector, with cached context and streamed responses.</p><p><strong>The approach.</strong> Combined vector and keyword retrieval with cached context and streamed responses. Added output validation and deterministic fallbacks. Private-support integrations use wallet-signature and on-chain ownership checks.</p><p><strong>Investigation.</strong> Built monitoring and evaluation tools to trace answer quality, retrieval and provider failures, track costs, and verify fixes.</p><div class="case-art art-ai" role="img" aria-label="A support request passes through product-context retrieval and generation, then output validation or a deterministic fallback.">
-            <p class="art-label">Support architecture sketch</p>
-            <div class="retrieval-sketch"><div><span>Request</span><strong>Product workflow question</strong></div><i aria-hidden="true"></i><div><span>Context</span><strong>Vector + keyword retrieval</strong></div><i aria-hidden="true"></i><div><span>Response handling</span><strong>Generate. Validate. Fall back.</strong></div></div>
-          </div></div></details>
-          </div>
-        </article>
-      </section>
-      <article class="open-source" id="geesome" aria-labelledby="geesome-title">
-        <div class="oss-copy"><p class="eyebrow">Open source / Personal project / Ongoing</p><h3 id="geesome-title">GeeSome</h3><p class="oss-subtitle">A self-hosted media & social platform.</p><p>I created GeeSome to store, organize and publish content on IPFS, with a TypeScript/Node.js backend, Vue interface and PostgreSQL.</p><p>I built the original backend independently and now use AI coding agents to extend the platform.</p><div class="actions"><a class="button primary" href="https://github.com/galtproject/geesome-node">Backend on GitHub</a><a class="button secondary" href="https://github.com/galtproject/geesome-ui">Vue UI on GitHub</a></div></div>
-        <div class="oss-evidence"><p class="mini-label">Explore an implementation</p><a class="evidence-title" href="https://github.com/galtproject/geesome-ui/pull/38">Browser-encrypted chat attachments</a><p>Frontend state, encrypted uploads, validation and recovery. A concrete PR to review alongside the source.</p><details class="implementation-links"><summary>More public implementation details</summary><ul><li><a href="https://github.com/galtproject/geesome-node/pull/1678">Signed client releases & installation discovery</a></li><li><a href="https://github.com/galtproject/geesome-node/blob/master/README.MD">Deployment and API documentation</a></li></ul></details></div>
-      </article>
-      <article class="case previous-case" id="reliable-services" aria-labelledby="recovery-title">
-        <div class="case-copy"><p class="eyebrow">Previous engagement · May 2023–Sep 2024</p><h3 id="recovery-title">Connection recovery & <br>isolated execution.</h3><p>Built execution services and operational tooling for blockchain automation, focusing on connection failures and stalled runs.</p><ul class="case-points"><li>Improved WebSocket / RPC recovery for a TypeScript automation node.</li><li>Built a separate Docker-isolated execution service with stalled-run termination and resource cleanup.</li><li>Built transaction telemetry and an operator dashboard.</li></ul><details><summary>Read the engineering decisions</summary><div class="case-details"><p><strong>The approach.</strong> Improved connection recovery in the automation node. A separate service turns custom off-chain logic into transaction data, isolates execution in Docker, terminates stalled runs and reclaims resources.</p><p><strong>Verification and operations.</strong> Built 23 system-level integration scenarios and contributed to a 250+ test smart-contract suite. Telemetry connects signed worker reports with transaction receipts and on-chain activity.</p><p><strong>Scope.</strong> Four-person team, engineering scope of 14 repositories. The downtime result concerns connection-related failures in the automation node, not an SLA for the whole platform.</p></div></details></div>
-        <div class="case-art art-reliability"><p class="art-label">Automation node / WebSocket & RPC</p><p class="downtime-label">Weekly connection-related downtime</p><div class="downtime-result"><span>~1 hour</span><strong>A few seconds</strong></div><p class="result-context">Recovery handling in the automation node.</p><p class="separate-service">Separate execution service: <br>Docker isolation · Timeouts · Cleanup</p></div>
-      </article>
-      <p class="work-note">Professional company names are withheld. Diagrams are simplified explanations; GeeSome links to public implementation code.</p>
     </section>
     <section id="contact" class="contact wrap" aria-labelledby="contact-title"><p class="eyebrow">Get in touch</p><h2 id="contact-title">Let’s talk about your team.</h2><p>Open to Senior Full-Stack Engineer, AI Application Engineer and Developer Tools Engineer roles.</p><div id="about" class="contact-practical">Remote from Portugal · Hybrid in Porto / Lisbon</div><div class="actions"><a class="button primary" href="mailto:microwave.developer@gmail.com">Email me</a><a class="button secondary" href="https://www.linkedin.com/in/evgenii-panichev/">Connect on LinkedIn</a></div><a class="email" href="mailto:microwave.developer@gmail.com">microwave.developer@gmail.com</a></section>
   </main>

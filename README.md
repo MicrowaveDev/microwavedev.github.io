@@ -4,7 +4,7 @@ Personal portfolio at https://microwavedev.github.io/.
 
 A dependency-free static site: edit `index.html`, `styles.css`, and `script.js`. No build step, analytics, tracking, cookies, or external runtime dependencies.
 
-The page leads with role and work arrangements, then a compact career timeline. Selected work groups two case studies under the current role, followed by GeeSome as a personal open-source project and a previous backend engagement. Preserve those distinctions when editing.
+The page leads with role and work arrangements, then selected work and a compact career timeline. Selected work leads with resumable product workflows, followed by verification and AI support under the current role, GeeSome as a personal open-source project, and a previous backend engagement. Preserve those distinctions when editing.
 
 The stylesheet and script URLs in `index.html` use the first 12 characters of each file's SHA-256 as the `v` query parameter. Update the matching value after changing either file so returning visitors receive the current layout and behavior after publication.
 
@@ -28,7 +28,7 @@ GitHub Pages publishes the `main` branch from `/` (repository root). A push to `
 
 The graphite and muted lavender theme uses self-hosted JetBrains Mono and Press Start 2P fonts, distributed under the SIL Open Font License (licenses in `assets/`).
 
-The architecture illustrations are explanatory CSS compositions, not product screenshots. The case studies omit confidential company names and interfaces. Keep factual qualifiers when updating metrics: approximate E2E runtime reduction, estimated input-token savings, and weekly *connection-related* downtime.
+The GeeSome file-catalogue screenshot is an earlier interface from its public project documentation: https://github.com/galtproject/geesome-node/assets/4842007/8e569504-9e94-469f-b645-8c912f8f42d4. It was resized to 1280 × 699 and encoded as WebP; it does not represent a verified current deployment. The remaining reliability illustration is an explanatory CSS composition. The case studies omit confidential company names and interfaces. Keep factual qualifiers when updating metrics: approximate E2E runtime reduction, estimated input-token savings, and weekly *connection-related* downtime.
 
 To refresh only the sharing cover, run `python3 scripts/build_assets.py --cover-only`. This preserves the downloadable CV.
 
