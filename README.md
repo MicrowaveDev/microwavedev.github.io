@@ -4,6 +4,10 @@ Personal portfolio at https://microwavedev.github.io/.
 
 A dependency-free static site: edit `index.html`, `styles.css`, and `script.js`. No build step, analytics, tracking, cookies, or external runtime dependencies.
 
+The page leads with role and work arrangements, then a compact career timeline. Selected work groups two case studies under the current role, followed by GeeSome as a personal open-source project and a previous backend engagement. Preserve those distinctions when editing.
+
+The stylesheet URL in `index.html` uses the first 12 characters of the CSS file's SHA-256 as its `v` query parameter. Update that value after changing `styles.css` so returning visitors receive the matching layout after publication.
+
 ## Local preview
 
 Run `python3 -m http.server 8080` from this directory, then visit http://localhost:8080.
