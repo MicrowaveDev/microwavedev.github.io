@@ -107,6 +107,11 @@ role('Confidential startup - Senior Full-Stack Engineer', 'October 2024 - Presen
     'Built requirements-based E2E selection and verification fingerprints. Optimized and parallelized a Playwright suite, reducing runtime by around 70%.',
     'Built CLI tools and hooks with estimated input-token savings of around 80%, React reporting and agent-log tools, and a human-reviewed GitHub Projects planner.'
 ])
+p('OPEN-SOURCE PROJECT', 'section')
+role('GeeSome - Creator &amp; Full-Stack Developer', 'Personal project | Ongoing | github.com/galtproject/geesome-node', [
+    'Created a self-hosted media and social platform with a TypeScript/Node.js backend, Vue interface, PostgreSQL and IPFS storage.',
+    'Work spans APIs, access controls, browser-encrypted chat attachments and deployment. Built the original backend independently; now use AI coding agents to extend the platform.'
+])
 story.append(PageBreak())
 p('Evgenii Panichev', 'title')
 p('PROFESSIONAL EXPERIENCE - CONTINUED', 'section')
