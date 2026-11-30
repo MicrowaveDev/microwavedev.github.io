@@ -6,7 +6,9 @@ A dependency-free static site: edit `index.html`, `styles.css`, and `script.js`.
 
 The page leads with role and work arrangements, then a compact career timeline. Selected work groups two case studies under the current role, followed by GeeSome as a personal open-source project and a previous backend engagement. Preserve those distinctions when editing.
 
-The stylesheet URL in `index.html` uses the first 12 characters of the CSS file's SHA-256 as its `v` query parameter. Update that value after changing `styles.css` so returning visitors receive the matching layout after publication.
+The stylesheet and script URLs in `index.html` use the first 12 characters of each file's SHA-256 as the `v` query parameter. Update the matching value after changing either file so returning visitors receive the current layout and behavior after publication.
+
+Scroll reveals use IntersectionObserver as progressive enhancement. Initial visible content stays readable, each later block reveals once, and reduced-motion preferences, keyboard focus and printing preserve access to the content.
 
 ## Local preview
 

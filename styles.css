@@ -250,11 +250,22 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   .contact > p:not(.eyebrow) { font-size: 15px; }
   .footer > div { gap: 17px; }
 }
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity .55s ease-out, transform .55s cubic-bezier(.2, .65, .3, 1);
+}
+.reveal-on-scroll.is-revealed {
+  opacity: 1;
+  transform: none;
+}
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }
   * { transition: none !important; }
+  .reveal-on-scroll { opacity: 1; transform: none; }
 }
 @media print {
+  .reveal-on-scroll { opacity: 1; transform: none; transition: none; }
   :root { color-scheme: light; color: #17243a; background: white; }
   body { background: white; padding: 18px; }
   .wrap { max-width: none; padding-inline: 0; }
