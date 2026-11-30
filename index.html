@@ -20,7 +20,7 @@
   <link rel="icon" href="assets/favicon.svg?v=8f072a86129c" type="image/svg+xml">
   <link rel="alternate icon" href="favicon.ico?v=8f072a86129c" sizes="any">
   <link rel="preload" href="assets/JetBrainsMono.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=99f9c13e0444">
+  <link rel="stylesheet" href="styles.css?v=44eae6690f33">
   <script src="script.js?v=bb89c09c0211" defer></script>
 </head>
 <body>
@@ -58,6 +58,7 @@
           <p class="engagement-meta">Current role · Confidential startup · Oct 2024–Present · Team of 5</p>
           <p>Frontend, backend and smart-contract architecture for inheritance and asset recovery.</p>
           <p>Built a reusable Vue/Nuxt core, brought the frontend from MVP to production readiness and mentored a frontend developer.</p>
+          <aside class="case-metric" aria-label="Frontend performance result"><strong>80–86%</strong><div><span>lower contract-details rendering latency</span><small>Controlled browser benchmarks · code and localization preloading</small></div></aside>
           <details class="role-decision"><summary>A backend consistency decision</summary><div class="case-details"><p>To prevent conflicting cache updates, I implemented transactional cache publication with serializable isolation, row-level locking and revision checks.</p></div></details>
         </header>
         <article class="case compact-case" id="product-workflows" aria-labelledby="product-title">
@@ -72,7 +73,8 @@
           <div class="case-copy">
             <h4 id="agent-title">Coding-agent verification</h4>
             <p>Linked requirements and code changes to fresh, relevant E2E checks.</p>
-            <ul class="case-points"><li>Optimized and parallelized one Playwright suite: <strong>~70% less runtime.</strong></li><li>Built focused-context CLI tools and hooks for coding agents.</li></ul>
+            <aside class="case-metric" aria-label="Playwright runtime result"><strong>~70%</strong><div><span>less runtime for one Playwright suite</span><small>After optimization and parallelization</small></div></aside>
+            <ul class="case-points"><li>Built focused-context CLI tools and hooks for coding agents.</li></ul>
             <details><summary>Verification & implementation notes</summary><div class="case-details"><p><strong>The decision.</strong> Selected E2E checks from change impact and requirement bindings. Verification fingerprints guard against reusing stale evidence after a change.</p><p><strong>Scope of the result.</strong> The runtime reduction applies to one optimized and parallelized Playwright suite.</p><p><strong>Supporting tools.</strong> Built focused-context hooks, React tools for team reports and agent-log exploration, and a GitHub Projects planner with human review.</p><div class="case-reading"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528607049878884352/">Requirements-based verification: technical write-up</a><a href="https://www.linkedin.com/feed/update/urn:li:activity:7531451982675480576/">CLI tools and hooks: technical write-up</a></div></div></details>
           </div>
         </article>
@@ -91,7 +93,7 @@
       </article>
       <article class="case previous-case" id="reliable-services" aria-labelledby="recovery-title">
         <div class="case-copy"><p class="eyebrow">Previous engagement · May 2023–Sep 2024</p><h3 id="recovery-title">Connection recovery & <br>isolated execution.</h3><p>Built execution services and operational tooling for blockchain automation, focusing on connection failures and stalled runs.</p><ul class="case-points"><li>Improved WebSocket / RPC recovery for a TypeScript automation node.</li><li>Built a separate Docker-isolated execution service with stalled-run termination and resource cleanup.</li><li>Built transaction telemetry and an operator dashboard.</li></ul><details><summary>Execution boundaries & verification</summary><div class="case-details"><p><strong>The approach.</strong> Improved connection recovery in the automation node. A separate service turns custom off-chain logic into transaction data, isolates execution in Docker, terminates stalled runs and reclaims resources.</p><p><strong>Verification and operations.</strong> Built 23 system-level integration scenarios and contributed to a 250+ test smart-contract suite. Telemetry connects signed worker reports with transaction receipts and on-chain activity.</p><p><strong>Scope.</strong> Four-person team. The downtime result concerns connection-related failures in the automation node, not an SLA for the whole platform.</p></div></details></div>
-        <div class="case-art art-reliability"><p class="art-label">Automation node / WebSocket & RPC</p><p class="downtime-label">Weekly connection-related downtime</p><div class="downtime-result"><span>~1 hour</span><strong>A few seconds</strong></div><p class="result-context">Recovery handling in the automation node.</p><p class="separate-service">Separate execution service: <br>Docker isolation · Timeouts · Cleanup</p></div>
+        <aside class="case-metric metric-reliability" aria-label="Automation node recovery result"><strong>~1h → seconds</strong><div><span>Weekly connection-related downtime</span><small>Automation node · recovery handling</small></div></aside>
       </article>
       <p class="work-note">Some company names are withheld under NDA. GeeSome links to public implementation code; its screenshot shows an earlier documented interface.</p>
     </section>

@@ -140,14 +140,14 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
 .implementation-links ul { padding-left: 18px; color: var(--accent); font-size: 12px; line-height: 1.9; }
 .implementation-links li { margin-block: 12px; }
 .previous-case { padding: 30px; border: 1px solid #375447; background: #101719ed; }
-.art-reliability { background-color: #111d20; border-color: #375447; color: #dcf2eb; }
-.art-reliability .art-label { color: #9dbeb1; }
-.downtime-label { font-size: 13px; line-height: 1.85; color: #9dbeb1; margin: 0; }
-.downtime-result { display: grid; gap: 14px; margin-block: 22px; }
-.downtime-result > span { font-size: 20px; color: #99b6ab; text-decoration: line-through; }
-.downtime-result > strong { font-size: 28px; font-weight: 600; letter-spacing: -1px; line-height: 1.5; color: #bce3bd; }
-.result-context { font-size: 12px; color: #a3c4b7; line-height: 1.8; margin-bottom: 24px; }
-.separate-service { font-size: 12px; color: #a3c4b7; line-height: 1.9; padding-top: 18px; border-top: 1px solid #375447; margin: 0; }
+/* Keep each measured result beside its scope, rather than in a detached scorecard. */
+.case-metric { display: flex; align-items: center; gap: 22px; max-width: 80ch; margin-block: 20px; padding: 17px 20px; border-left: 3px solid var(--accent); background: #b9a2d80a; }
+.case-metric > strong { flex-shrink: 0; color: var(--accent); font-size: 38px; font-weight: 750; line-height: 1.15; letter-spacing: -1.5px; }
+.case-metric > div { min-width: 0; }
+.case-metric span { display: block; color: var(--ink); font-size: 14px; font-weight: 600; line-height: 1.7; }
+.case-metric small { display: block; color: var(--muted); font-size: 12px; line-height: 1.8; margin-top: 5px; }
+.metric-reliability { display: block; align-self: start; margin: 0; border-color: #9dc8b5; background: #9dc8b50a; }
+.metric-reliability > strong { display: block; color: #bce3bd; font-size: 32px; margin-bottom: 15px; white-space: nowrap; }
 .work-note { color: var(--muted); font-size: 12px; line-height: 1.85; max-width: 850px; margin: 24px 0 0; }
 .contact { border-top: 1px solid var(--line); text-align: center; padding-block: 62px; }
 .contact h2 { font-size: 34px; letter-spacing: -1.3px; }
@@ -196,6 +196,9 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
 }
 @media (max-width: 480px) {
   .wrap { padding-inline: 20px; }
+  .case-metric { display: block; padding: 15px 17px; }
+  .case-metric > strong { display: block; font-size: 32px; margin-bottom: 10px; }
+  .metric-reliability > strong { font-size: 28px; }
   .brand { font-size: 12px; }
   .brand-logo { width: 48px; height: 48px; }
   nav { font-size: 12px; }
@@ -275,6 +278,8 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   h1 { font-size: 32px; }
   h2 { font-size: 24px; }
   .career-card, .current-work, .open-source, .previous-case { background: white; border-color: #aaa; }
+  .case-metric { break-inside: avoid; background: white; border-color: #526079; }
+  .case-metric > strong, .case-metric span, .case-metric small { color: #17243a; }
   .career-card { break-inside: avoid; }
   .career-item:before { background: white; border-color: #17243a; }
   p, .product-points, .intro, .hero-stack, .eyebrow, .mini-label, .case-points, .case-details, .case-details strong, .career-date, .career-contribution, .career-company, .career-tech, .career-context, .text-link, h1 span, .contact-practical { color: #17243a !important; }
