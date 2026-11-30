@@ -19,7 +19,7 @@
   <meta name="twitter:image" content="https://microwavedev.github.io/assets/social-preview.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/JetBrainsMono.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=bb7d02ea5265">
+  <link rel="stylesheet" href="styles.css?v=5b0712aeec9f">
   <script src="script.js?v=bb89c09c0211" defer></script>
 </head>
 <body>
@@ -107,45 +107,44 @@
       <a class="text-link career-history" href="https://www.linkedin.com/in/evgenii-panichev/">Full career history on LinkedIn</a>
     </section>
     <section id="work" class="work wrap" aria-labelledby="work-title">
-      <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2 id="work-title">Products, tools & systems.</h2></div><p>Current work, public source code, <br>and a previous backend engagement.</p></div>
-      <div class="work-shortcuts"><a href="#agent-workflows">Coding-agent workflows</a><a href="#ai-support">AI support</a><a href="#geesome">GeeSome / public code</a><a href="#reliable-services">Backend recovery</a></div>
+      <div class="section-heading work-heading"><h2 id="work-title">Selected work</h2></div>
       <section class="current-work" aria-labelledby="current-title">
         <header class="current-header">
-          <p class="eyebrow">Current role · Oct 2024–Present</p>
-          <h3 id="current-title">Application architecture & product delivery.</h3>
-          <p class="engagement-meta">Confidential startup · Team of 5 · Engineering scope: 13 repositories</p>
-          <p>Self-custody inheritance and asset-recovery software. I define architecture across the frontend, backend and smart contracts, and mentor a frontend developer.</p>
-          <div class="product-contributions">
-            <div><h4>Resumable user workflows</h4><p>Built multichain purchase and setup flows that preserve progress after reload and reconcile confirmed transactions.</p></div>
-            <div><h4>Reusable frontend foundations</h4><p>Built a Vue/Nuxt core and took the frontend from MVP to production readiness, coordinating design and implementation.</p></div>
-          </div>
-          <p class="group-note">Two case studies from this role:</p>
+          <h3 id="current-title">Full-stack product delivery</h3>
+          <p class="engagement-meta">Current role · Confidential startup · Oct 2024–Present · Team of 5 · 13 repositories</p>
+          <p>Frontend, backend and smart-contract architecture for inheritance and asset recovery.</p>
+          <ul class="product-points">
+            <li>Built resumable multichain purchase and setup flows, preserving progress and reconciling confirmed transactions.</li>
+            <li>Built a reusable Vue/Nuxt core, took the frontend from MVP to production readiness and mentored a frontend developer.</li>
+          </ul>
+          <p class="group-note">Two examples from this role</p>
         </header>
-        <article class="case" id="agent-workflows" aria-labelledby="agent-title">
+        <article class="case compact-case" id="agent-workflows" aria-labelledby="agent-title">
           <div class="case-copy">
-            <p class="eyebrow">Developer tools / Verification</p>
-            <h4 id="agent-title">Coding-agent workflows. <br>Traceable verification.</h4>
-            <p>Built requirements-based verification and focused-context tooling for coding agents in a multi-repository project.</p>
-            <ul class="case-points"><li>Selected E2E checks from changes and requirement bindings; fingerprints enforce fresh verification.</li><li>Built CLI tools, hooks and a human-reviewed GitHub Projects planner.</li><li>Built React tools for team reports and agent-log exploration.</li></ul>
-            <details><summary>Read the engineering decisions</summary><div class="case-details"><p><strong>The challenge.</strong> Agent-assisted changes still need traceable requirements and current verification evidence. Repeated context reads add overhead.</p><p><strong>The approach.</strong> Linked requirements to E2E checks, selected relevant tests from change impact, and used fingerprints to prevent stale verification. CLI tools and hooks narrow the context supplied to coding agents.</p><p><strong>Result boundaries.</strong> The runtime improvement shown here comes from optimizing and parallelizing one Playwright suite. Separate context-management tooling produced estimated input-token savings of around 80%; that estimate is not a measured reduction in total API cost.</p><p><strong>Related work.</strong> An API supplies cleaned logs and processed-file paths to support agent-assisted analysis. Change reports and planning retain human review.</p></div></details>
-            <div class="case-reading"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528607049878884352/">Read about requirements-based verification</a><a href="https://www.linkedin.com/feed/update/urn:li:activity:7531451982675480576/">Read about CLI tools and hooks</a></div>
-          </div>
-          <div class="case-art art-agents">
+            <h4 id="agent-title">Coding-agent verification</h4>
+            <p>Linked requirements and code changes to fresh, relevant E2E checks.</p>
+            <ul class="case-points">
+              <li>Optimized and parallelized one Playwright suite: <strong>~70% less runtime.</strong></li>
+              <li>Built focused-context CLI tools and hooks for coding agents.</li>
+            </ul>
+            <details><summary>Details & workflow</summary><div class="case-details"><p><strong>The challenge.</strong> Agent-assisted changes still need traceable requirements and current verification evidence. Repeated context reads add overhead.</p><p><strong>The approach.</strong> Linked requirements to E2E checks, selected relevant tests from change impact, and used fingerprints to prevent stale verification. CLI tools and hooks narrow the context supplied to coding agents.</p><p><strong>Result boundaries.</strong> The runtime improvement shown here comes from optimizing and parallelizing one Playwright suite. Separate context-management tooling produced estimated input-token savings of around 80%; that estimate is not a measured reduction in total API cost.</p><p><strong>Tools and integrations.</strong> Built a human-reviewed GitHub Projects planner and React tools for team reports and agent-log exploration.</p><p><strong>Related work.</strong> An API supplies cleaned logs and processed-file paths to support agent-assisted analysis. Change reports and planning retain human review.</p><div class="case-reading"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528607049878884352/">Read about requirements-based verification</a><a href="https://www.linkedin.com/feed/update/urn:li:activity:7531451982675480576/">Read about CLI tools and hooks</a></div><div class="case-art art-agents">
             <p class="art-label">Verification workflow</p>
             <div class="workflow-sketch"><div><span aria-hidden="true">≡</span><p><strong>Requirements & changes</strong><small>Connect intent to implementation</small></p></div><div><span aria-hidden="true">⌘</span><p><strong>Relevant E2E checks</strong><small>Select tests from change impact</small></p></div><div><span aria-hidden="true">✓</span><p><strong>Fresh verification</strong><small>Fingerprints prevent stale evidence</small></p></div></div>
-            <div class="art-metric"><strong>~70%</strong><span>less runtime in a Playwright E2E suite</span></div>
+          </div></div></details>
           </div>
         </article>
-        <article class="case" id="ai-support" aria-labelledby="ai-title">
+        <article class="case compact-case" id="ai-support" aria-labelledby="ai-title">
           <div class="case-copy">
-            <p class="eyebrow">AI applications / Backend</p><h4 id="ai-title">AI support with retrieval <br>and fallbacks.</h4>
-            <p>Built AI support to guide users through purchases and setup workflows, combining product context with controlled response handling.</p>
-            <ul class="case-points"><li>Node.js / Express with PostgreSQL, pgvector, keyword search and cached context.</li><li>Streaming, output validation and deterministic fallbacks.</li><li>QA and evaluation tools to investigate retrieval, provider and answer-quality issues.</li></ul>
-            <details><summary>Read the engineering decisions</summary><div class="case-details"><p><strong>The challenge.</strong> Support must explain product workflows while dealing with incomplete context, access restrictions and model failures.</p><p><strong>The approach.</strong> Combined vector and keyword retrieval with cached context and streamed responses. Added output validation and deterministic fallbacks. Private-support integrations use wallet-signature and on-chain ownership checks.</p><p><strong>Investigation.</strong> Built monitoring and evaluation tools to trace answer quality, retrieval and provider failures, track costs, and verify fixes.</p></div></details>
-          </div>
-          <div class="case-art art-ai" role="img" aria-label="A support request passes through product-context retrieval and generation, then output validation or a deterministic fallback.">
+            <h4 id="ai-title">AI support backend</h4>
+            <p>Built Node.js support for purchase and setup workflows.</p>
+            <ul class="case-points">
+              <li>Combined vector and keyword retrieval with output validation and deterministic fallbacks.</li>
+              <li>Built evaluation tools to investigate retrieval, provider and answer-quality issues.</li>
+            </ul>
+            <details><summary>Details & architecture</summary><div class="case-details"><p><strong>The challenge.</strong> Support must explain product workflows while dealing with incomplete context, access restrictions and model failures.</p><p><strong>Stack.</strong> Node.js/Express, PostgreSQL and pgvector, with cached context and streamed responses.</p><p><strong>The approach.</strong> Combined vector and keyword retrieval with cached context and streamed responses. Added output validation and deterministic fallbacks. Private-support integrations use wallet-signature and on-chain ownership checks.</p><p><strong>Investigation.</strong> Built monitoring and evaluation tools to trace answer quality, retrieval and provider failures, track costs, and verify fixes.</p><div class="case-art art-ai" role="img" aria-label="A support request passes through product-context retrieval and generation, then output validation or a deterministic fallback.">
             <p class="art-label">Support architecture sketch</p>
             <div class="retrieval-sketch"><div><span>Request</span><strong>Product workflow question</strong></div><i aria-hidden="true"></i><div><span>Context</span><strong>Vector + keyword retrieval</strong></div><i aria-hidden="true"></i><div><span>Response handling</span><strong>Generate. Validate. Fall back.</strong></div></div>
+          </div></div></details>
           </div>
         </article>
       </section>

@@ -94,18 +94,14 @@ p { line-height: 1.85; }
 .text-link { display: inline-block; font-size: 13px; line-height: 1.8; color: var(--accent); border-bottom: 1px solid #9e7439; padding-bottom: 3px; }
 .career-history { margin: 22px 0 0 25px; }
 .work { padding-block: 25px 48px; }
-.work-shortcuts { display: flex; flex-wrap: wrap; gap: 12px 24px; font-size: 12px; color: var(--accent); line-height: 1.8; margin-bottom: 34px; }
-.work-shortcuts a, .case-reading a, .evidence-title, .implementation-links a { text-decoration: underline; text-underline-offset: 4px; }
-.current-work { border: 1px solid #5a452c; padding: 30px; background: #10141bed; }
+.case-reading a, .evidence-title, .implementation-links a { text-decoration: underline; text-underline-offset: 4px; }
+.current-work { border-left: 1px solid #5a452c; padding-left: 26px; }
 .current-header .eyebrow { font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: .02em; margin-bottom: 10px; }
 .current-header > p:not(.eyebrow) { color: var(--muted); font-size: 16px; line-height: 1.85; margin-block: 16px; max-width: 900px; }
-.current-header .engagement-meta { font-size: 12px !important; color: #c6ad88 !important; line-height: 1.8; }
-.product-contributions { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 25px; padding-top: 22px; border-top: 1px solid var(--line); }
-.product-contributions h4 { color: #e4d0b0; font-size: 14px; line-height: 1.7; font-weight: 600; }
-.product-contributions p { font-size: 16px; color: var(--muted); line-height: 1.85; margin: 9px 0 0; }
-.current-header .group-note { color: #c6ad88 !important; font-size: 12px !important; margin: 28px 0 0 !important; }
+.current-header .engagement-meta { font-size: 12px !important; color: var(--muted) !important; line-height: 1.8; margin: 8px 0 15px; }
+.current-header .group-note { color: var(--muted) !important; font-size: 12px !important; margin: 21px 0 0 !important; }
 .case { display: grid; grid-template-columns: 1.25fr 1fr; align-items: start; gap: 38px; padding-block: 30px; border-top: 1px solid var(--line); scroll-margin-top: 28px; }
-.current-work .case:first-of-type { margin-top: 20px; }
+.current-work .case:first-of-type { margin-top: 12px; }
 .current-work .case:last-child { padding-bottom: 0; }
 .case-copy > .eyebrow { font-family: "JetBrains Mono", monospace; font-size: 12px; line-height: 1.8; letter-spacing: .015em; margin-bottom: 13px; }
 .case-copy h4 { font-size: 25px; line-height: 1.4; letter-spacing: -1px; }
@@ -176,7 +172,7 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   h1 { font-size: 43px; }
   .intro { font-size: 16px; }
   .working-panel { padding: 20px; }
-  .current-work, .open-source, .previous-case { padding: 25px; }
+  .open-source, .previous-case { padding: 25px; }
   .case, .open-source { gap: 28px; }
   .case-copy h4 { font-size: 23px; }
   .art-metric { align-items: start; flex-direction: column; }
@@ -203,7 +199,6 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   .art-metric { flex-direction: row; align-items: center; }
   .oss-copy .actions { flex-direction: row; align-items: center; }
   .oss-evidence { border-left: 0; border-top: 1px solid #5b472b; padding: 22px 0 0; }
-  .product-contributions { gap: 25px; }
   .contact h2 { font-size: 30px; }
   .footer { flex-direction: column; align-items: flex-start; gap: 17px; }
 }
@@ -233,9 +228,9 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   .career-company { font-size: 12px; }
   .career-tech { font-size: 12px; }
   .career-history { margin-left: 20px; font-size: 12px; }
-  .current-work, .open-source, .previous-case { padding: 20px; }
+  .open-source, .previous-case { padding: 20px; }
+  .current-work { padding-left: 17px; }
   .current-header h3 { font-size: 23px; }
-  .product-contributions { grid-template-columns: 1fr; gap: 20px; }
   .case-copy h4 { font-size: 22px; }
   .case-copy h4 br, .case-copy h3 br { display: none; }
   .case-copy > p:not(.eyebrow), .current-header > p:not(.eyebrow) { font-size: 16px; }
@@ -244,12 +239,31 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   .workflow-sketch > div { gap: 10px; }
   .workflow-sketch > div > span { width: 30px; height: 30px; }
   .oss-copy .button { padding-inline: 12px; }
-  .work-shortcuts { gap: 10px 20px; }
   .contact { padding-block: 45px; }
   .contact h2 { font-size: 27px; }
   .contact > p:not(.eyebrow) { font-size: 15px; }
   .footer > div { gap: 17px; }
 }
+/* Compact case previews keep implementation depth in native disclosures. */
+.work-heading { margin-bottom: 25px; }
+.current-header h3 { font-size: 24px; }
+.current-header > p:not(.engagement-meta):not(.group-note) { margin: 14px 0; }
+.product-points { padding-left: 19px; margin: 0; max-width: 80ch; color: var(--muted); font-size: 16px; line-height: 1.85; }
+.product-points li { padding-left: 3px; margin-bottom: 7px; }
+.product-points li::marker { color: #bb935a; }
+.compact-case { display: block; padding-block: 24px; }
+.compact-case .case-copy { max-width: 80ch; }
+.compact-case .case-copy h4 { font-size: 22px; line-height: 1.5; }
+.compact-case .case-copy > p { margin: 11px 0 10px; }
+.compact-case .case-points { margin-bottom: 13px; }
+.compact-case .case-points strong { color: var(--ink); font-weight: 600; }
+.compact-case details { margin-top: 13px; }
+.compact-case .case-art { max-width: 480px; width: 100%; margin-top: 22px; }
+@media (max-width: 480px) {
+  .current-header h3 { font-size: 22px; }
+  .compact-case .case-copy h4 { font-size: 20px; }
+}
+
 .reveal-on-scroll {
   opacity: 0;
   transform: translateY(18px);
@@ -269,7 +283,7 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   :root { color-scheme: light; color: #17243a; background: white; }
   body { background: white; padding: 18px; }
   .wrap { max-width: none; padding-inline: 0; }
-  nav, .actions, .working-panel, .case-art, .work-shortcuts, .case-reading, summary, .footer { display: none; }
+  nav, .actions, .working-panel, .case-art, .case-reading, summary, .footer { display: none; }
   .hero, .case, .open-source { display: block; }
   .hero, .work, .experience-section, .contact { padding-block: 15px; }
   h1 { font-size: 32px; }
