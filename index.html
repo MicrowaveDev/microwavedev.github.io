@@ -82,6 +82,7 @@
           <div class="case-copy">
             <h4 id="ai-title">AI support backend</h4>
             <p>Built Node.js support for purchase and setup workflows.</p>
+            <aside class="case-metric" aria-label="RAG source-text preservation result"><strong>18.3%</strong><div><span>source-text loss fixed</span><small>Corrected preprocessing that stripped 557K characters before RAG indexing. Verified the rebuilt index across 46 source files.</small></div></aside>
             <ul class="case-points"><li>Combined vector and keyword retrieval with output validation and deterministic fallbacks.</li><li>Built evaluation tools to investigate retrieval, provider and answer-quality issues.</li></ul>
             <details><summary>Access, failure handling & evaluation</summary><div class="case-details"><p><strong>Implementation.</strong> Node.js/Express and PostgreSQL/pgvector, with cached context and streamed responses.</p><p><strong>Access and failures.</strong> Private-support integrations use wallet-signature and on-chain ownership checks. Output validation and deterministic fallbacks handle invalid model responses.</p><p><strong>Investigation.</strong> Built tools to trace answer quality, retrieval and provider failures, track costs, and verify fixes.</p></div></details>
           </div>
