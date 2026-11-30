@@ -28,7 +28,7 @@ GitHub Pages publishes the `main` branch from `/` (repository root). A push to `
 
 The graphite and muted lavender theme uses self-hosted JetBrains Mono and Press Start 2P fonts, distributed under the SIL Open Font License (licenses in `assets/`).
 
-The GeeSome file-catalogue screenshot is an earlier interface from its public project documentation: https://github.com/galtproject/geesome-node/assets/4842007/8e569504-9e94-469f-b645-8c912f8f42d4. It was resized to 1280 × 699 and encoded as WebP; it does not represent a verified current deployment. Highlighted results keep their measurement scope visible: contract-details latency in controlled browser benchmarks, runtime for one Playwright suite, and weekly connection-related downtime for an automation node. The case studies omit confidential company names and interfaces. Keep factual qualifiers when updating metrics: approximate E2E runtime reduction, estimated input-token savings, and weekly *connection-related* downtime.
+The GeeSome Blog & Publishing screenshot was supplied by the project creator. The WebP preview is 1280 × 998; the image link opens the full-resolution WebP. Highlighted results keep their measurement scope visible: contract-details latency in controlled browser benchmarks, runtime for one Playwright suite, and weekly connection-related downtime for an automation node. The case studies omit confidential company names and interfaces. Keep factual qualifiers when updating metrics: approximate E2E runtime reduction, estimated input-token savings, and weekly *connection-related* downtime.
 
 To refresh only the sharing cover, run `python3 scripts/build_assets.py --cover-only`. This preserves the downloadable CV.
 
