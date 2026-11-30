@@ -4,7 +4,7 @@ Personal portfolio at https://microwavedev.github.io/.
 
 A dependency-free static site: edit `index.html`, `styles.css`, and `script.js`. No build step, analytics, tracking, cookies, or external runtime dependencies.
 
-The page leads with role and work arrangements, then selected work and a compact career timeline. Selected work leads with resumable product workflows, followed by verification and AI support under the current role, GeeSome as a personal open-source project, and a previous backend engagement. Preserve those distinctions when editing.
+The page leads with role and work arrangements, then selected work and a compact career timeline. Each selected-work case has its own card and a result or public-evidence callout. Selected work leads with transaction and workflow recovery spanning 29 user-flow scenarios, followed by verification and AI support under the current role, GeeSome as a personal open-source project, and a previous backend engagement. Preserve those distinctions when editing.
 
 The stylesheet and script URLs in `index.html` use the first 12 characters of each file's SHA-256 as the `v` query parameter. Update the matching value after changing either file so returning visitors receive the current layout and behavior after publication.
 
@@ -39,3 +39,5 @@ To refresh only the sharing cover, run `python3 scripts/build_assets.py --cover-
 - Description: Selected engineering work: AI support, coding-agent workflows, and reliable backend systems. Explore the case studies and download my CV.
 
 The page provides Open Graph metadata and a PNG cover for link previews.
+
+The 29-scenario recovery scope comprises 18 purchase/setup, 8 contract-editing, and 3 related scenarios mapped across requirements and unit/browser tests; it is not a claim that 29 independent E2E tests passed. RAG source-text preservation refers to a 46-file corpus, distinct from later 55-document chunking measurements.

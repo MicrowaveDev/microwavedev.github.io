@@ -20,14 +20,14 @@
   <link rel="icon" href="assets/favicon.svg?v=8f072a86129c" type="image/svg+xml">
   <link rel="alternate icon" href="favicon.ico?v=8f072a86129c" sizes="any">
   <link rel="preload" href="assets/JetBrainsMono.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=44eae6690f33">
+  <link rel="stylesheet" href="styles.css?v=cfc01830dee0">
   <script src="script.js?v=bb89c09c0211" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="header wrap">
     <a class="brand" href="#main" aria-label="Evgenii Panichev, home"><img class="brand-logo" src="assets/logo.svg?v=8f072a86129c" width="56" height="56" alt=""><span>Evgenii Panichev</span></a>
-    <nav aria-label="Main navigation"><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="assets/Evgenii_Panichev_CV.pdf?v=e6c0d49abc5f">CV</a><a class="nav-contact" href="#contact">Let’s talk</a></nav>
+    <nav aria-label="Main navigation"><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="assets/Evgenii_Panichev_CV.pdf?v=bf977f7abf21">CV</a><a class="nav-contact" href="#contact">Let’s talk</a></nav>
   </header>
   <main id="main">
     <section class="hero wrap" aria-labelledby="hero-title">
@@ -36,7 +36,7 @@
         <h1 id="hero-title">Senior Full-Stack <br><span>Engineer.</span></h1>
         <p class="intro">I own full-stack delivery across frontend, backend and integrations. I build resilient user workflows, AI support systems and developer tools, and mentor a frontend developer.</p>
         <p class="hero-stack">TypeScript · Node.js · React · Vue / Nuxt · PostgreSQL</p>
-        <div class="actions"><a class="button primary" href="#work">Explore selected work</a><a class="button secondary" href="assets/Evgenii_Panichev_CV.pdf?v=e6c0d49abc5f" download>Download CV <span class="file-type">PDF</span></a></div>
+        <div class="actions"><a class="button primary" href="#work">Explore selected work</a><a class="button secondary" href="assets/Evgenii_Panichev_CV.pdf?v=bf977f7abf21" download>Download CV <span class="file-type">PDF</span></a></div>
         <a class="text-link public-code-link" href="#geesome">Review public code: GeeSome →</a>
       </div>
       <aside class="working-panel" aria-labelledby="working-title">
@@ -63,10 +63,11 @@
         </header>
         <article class="case compact-case" id="product-workflows" aria-labelledby="product-title">
           <div class="case-copy">
-            <h4 id="product-title">Resumable purchase & setup</h4>
-            <p>Built multichain purchase and contract-setup workflows that users can continue after a reload.</p>
-            <ul class="case-points"><li>Preserved progress across interrupted sessions.</li><li>Reconciled confirmed transactions with workflow progress.</li></ul>
-            <details><summary>How recovery works</summary><div class="case-details"><p><strong>The constraint.</strong> Reloading the interface must not lose the progress of a purchase or contract setup. Transactions already confirmed on-chain must be reflected when the user returns.</p><p><strong>My implementation.</strong> Built progress preservation and transaction reconciliation across the multichain workflows, allowing users to continue interrupted operations.</p></div></details>
+            <h4 id="product-title">Transaction &amp; workflow recovery</h4>
+            <p>Built shared transaction and workflow recovery spanning <strong>29 user-flow scenarios</strong> across multichain purchases, contract setup, editing and backup import.</p>
+            <aside class="case-metric" aria-label="Workflow recovery scope"><strong>29</strong><div><span>user-flow recovery scenarios</span><small>Purchases · contract setup · editing · backup import</small></div></aside>
+            <ul class="case-points"><li>Restored progress and reconciled existing transactions after reload.</li></ul>
+            <details><summary>Recovery mechanisms & scenario scope</summary><div class="case-details"><p><strong>How it works.</strong> The shared layer restores unsigned drafts, resumes tracking saved transaction hashes, matches pending or mined transactions to the original wallet request, and checks on-chain outcomes for supported operations.</p><p><strong>Scope.</strong> 18 purchase and setup scenarios, 8 contract-editing scenarios, and 3 related timeout-update and backup-import scenarios. The count maps distinct user actions and contexts across requirements and unit/browser tests; it does not mean 29 independently verified passing E2E tests.</p><p><strong>Cross-chain recovery.</strong> Preserved progress across five Ethereum-to-Arbitrum checkpoints and reconciled existing transactions after reload to avoid automatic duplicate submissions.</p></div></details>
           </div>
         </article>
         <article class="case compact-case" id="agent-workflows" aria-labelledby="agent-title">
@@ -89,7 +90,7 @@
         </article>
       </section>
       <article class="open-source" id="geesome" aria-labelledby="geesome-title">
-        <div class="oss-copy"><p class="eyebrow">Open source / Personal project / Ongoing</p><h3 id="geesome-title">GeeSome</h3><p class="oss-subtitle">A self-hosted media & social platform.</p><p>I created GeeSome to store, organize and publish content on IPFS. It combines a TypeScript/Node.js backend, Vue interface and PostgreSQL.</p><p>I built the original backend independently and continue developing the platform.</p><div class="actions"><a class="button primary" href="https://github.com/galtproject/geesome-node">Backend on GitHub</a><a class="button secondary" href="https://github.com/galtproject/geesome-ui">Vue UI on GitHub</a></div></div>
+        <div class="oss-copy"><p class="eyebrow">Open source / Personal project / Ongoing</p><h3 id="geesome-title">GeeSome</h3><p class="oss-subtitle">A self-hosted media & social platform.</p><p>I created GeeSome to store, organize and publish content on IPFS. It combines a TypeScript/Node.js backend, Vue interface and PostgreSQL.</p><p>I built the original backend independently and continue developing the platform.</p><aside class="case-metric evidence-callout" aria-label="Public implementation evidence"><strong>Public code</strong><div><span>Backend, Vue UI & concrete PRs</span><small>Start with browser-encrypted chat attachments.</small></div></aside><div class="actions"><a class="button primary" href="https://github.com/galtproject/geesome-node">Backend on GitHub</a><a class="button secondary" href="https://github.com/galtproject/geesome-ui">Vue UI on GitHub</a></div></div>
         <div class="oss-evidence"><figure class="product-preview"><a href="assets/geesome-file-catalog.webp" aria-label="View the full GeeSome file catalogue screenshot"><img src="assets/geesome-file-catalog.webp" width="1280" height="699" loading="lazy" decoding="async" alt="GeeSome file catalogue showing folders, uploaded files and an IPFS file preview."></a><figcaption>File catalogue — earlier interface from the <a href="https://github.com/galtproject/geesome-node/blob/master/README.MD">project documentation</a>. Select the image to enlarge.</figcaption></figure><p class="mini-label">Explore an implementation</p><a class="evidence-title" href="https://github.com/galtproject/geesome-ui/pull/38">Browser-encrypted chat attachments</a><p>Start with this PR: frontend state, browser-encrypted uploads, integrity validation and recovery.</p><details class="implementation-links"><summary>More public implementation details</summary><p class="project-method">I now use AI coding agents to extend the platform.</p><ul><li><a href="https://github.com/galtproject/geesome-node/pull/1678">Signed client releases & installation discovery</a></li><li><a href="https://github.com/galtproject/geesome-node/blob/master/README.MD">Deployment and API documentation</a></li></ul></details></div>
       </article>
       <article class="case previous-case" id="reliable-services" aria-labelledby="recovery-title">
@@ -158,6 +159,6 @@
     </section>
     <section id="contact" class="contact wrap" aria-labelledby="contact-title"><p class="eyebrow">Get in touch</p><h2 id="contact-title">Let’s talk about your team.</h2><p>Open to Senior Full-Stack Engineer, AI Application Engineer and Developer Tools Engineer roles.</p><div id="about" class="contact-practical">Remote from Portugal · Hybrid in Porto / Lisbon</div><div class="actions"><a class="button primary" href="mailto:microwave.developer@gmail.com">Email me</a><a class="button secondary" href="https://www.linkedin.com/in/evgenii-panichev/">Connect on LinkedIn</a></div><a class="email" href="mailto:microwave.developer@gmail.com">microwave.developer@gmail.com</a></section>
   </main>
-  <footer class="footer wrap"><span>© <span id="year">2026</span> Evgenii Panichev</span><div><a href="assets/Evgenii_Panichev_CV.pdf?v=e6c0d49abc5f">CV (PDF)</a><a href="https://github.com/MicrowaveDev">GitHub</a><a href="https://www.linkedin.com/in/evgenii-panichev/">LinkedIn</a><a href="#main">Back to top</a></div></footer>
+  <footer class="footer wrap"><span>© <span id="year">2026</span> Evgenii Panichev</span><div><a href="assets/Evgenii_Panichev_CV.pdf?v=bf977f7abf21">CV (PDF)</a><a href="https://github.com/MicrowaveDev">GitHub</a><a href="https://www.linkedin.com/in/evgenii-panichev/">LinkedIn</a><a href="#main">Back to top</a></div></footer>
 </body>
 </html>

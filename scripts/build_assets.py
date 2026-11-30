@@ -105,9 +105,9 @@ p('<b>Applications:</b> TypeScript, JavaScript, React, Vue/Nuxt, Node.js, Expres
 p('PROFESSIONAL EXPERIENCE', 'section')
 role('Confidential startup - Senior Full-Stack Engineer', 'October 2024 - Present | Team: 5 | Scope: 13 repositories', [
     'Defined frontend, backend and smart-contract architecture; developed and deployed contracts, built a reusable Vue/Nuxt core and mentored a frontend developer, bringing the frontend from MVP to production readiness.',
-    'Built resumable multichain purchase and setup workflows that preserve progress after reload and reconcile confirmed transactions.',
+    'Built shared transaction and workflow recovery spanning <b>29 user-flow scenarios</b> across multichain purchases, contract setup, editing and backup import.',
     'Built a Node.js/Express AI support backend with PostgreSQL/pgvector retrieval, keyword search, caching, streaming, output validation and deterministic fallbacks.',
-    'Added capability discovery, wallet-signature/on-chain access checks, and QA/evaluation tooling to investigate answer quality, retrieval and provider failures and track costs.',
+    'Added wallet-signature/on-chain access checks and QA/evaluation tooling. Fixed preprocessing that stripped <b>557K characters (18.3%)</b> before RAG indexing; verified the rebuilt index across <b>46 source files</b>.',
     'Implemented transactional cache publication using serializable isolation, row-level locking and revision checks.',
     'Built requirements-based E2E selection and verification fingerprints. Optimized and parallelized a Playwright suite, reducing runtime by around 70%.',
     'Built CLI tools and hooks with estimated input-token savings of around 80%, React reporting and agent-log tools, and a human-reviewed GitHub Projects planner.'

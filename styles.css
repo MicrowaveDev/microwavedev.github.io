@@ -104,14 +104,15 @@ p { line-height: 1.85; }
 .career-history { margin: 22px 0 0 25px; }
 .work { padding-block: 25px 48px; }
 .case-reading a, .evidence-title, .implementation-links a { text-decoration: underline; text-underline-offset: 4px; }
-.current-work { border-left: 1px solid #51405f; padding-left: 26px; }
+.current-work { padding: 0; }
+.current-header { padding: 26px; border: 1px solid #51405f; background: var(--surface); margin-bottom: 16px; }
 .current-header .eyebrow { font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: .02em; margin-bottom: 10px; }
 .current-header > p:not(.eyebrow) { color: var(--body); font-size: 16px; line-height: 1.85; margin-block: 16px; max-width: 900px; }
 .current-header .engagement-meta { font-size: 12px !important; color: var(--muted) !important; line-height: 1.8; margin: 8px 0 15px; }
 .current-header .group-note { color: var(--muted) !important; font-size: 12px !important; margin: 21px 0 0 !important; }
 .case { display: grid; grid-template-columns: 1.25fr 1fr; align-items: start; gap: 38px; padding-block: 30px; border-top: 1px solid var(--line); scroll-margin-top: 28px; }
-.current-work .case:first-of-type { margin-top: 12px; }
-.current-work .case:last-child { padding-bottom: 0; }
+.current-work .case:first-of-type { margin-top: 0; }
+.current-work .case:last-child { margin-bottom: 0; }
 .case-copy > .eyebrow { font-family: "JetBrains Mono", monospace; font-size: 12px; line-height: 1.8; letter-spacing: .015em; margin-bottom: 13px; }
 .case-copy h4 { font-size: 25px; line-height: 1.4; letter-spacing: -1px; }
 .case-copy > p:not(.eyebrow) { color: var(--body); font-size: 16px; line-height: 1.85; margin: 19px 0 17px; }
@@ -144,6 +145,8 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
 .case-metric { display: flex; align-items: center; gap: 22px; max-width: 80ch; margin-block: 20px; padding: 17px 20px; border-left: 3px solid var(--accent); background: #b9a2d80a; }
 .case-metric > strong { flex-shrink: 0; color: var(--accent); font-size: 38px; font-weight: 750; line-height: 1.15; letter-spacing: -1.5px; }
 .case-metric > div { min-width: 0; }
+.evidence-callout { display: block; }
+.evidence-callout > strong { display: block; font-size: 24px; letter-spacing: -.5px; margin-bottom: 10px; }
 .case-metric span { display: block; color: var(--ink); font-size: 14px; font-weight: 600; line-height: 1.7; }
 .case-metric small { display: block; color: var(--muted); font-size: 12px; line-height: 1.8; margin-top: 5px; }
 .metric-reliability { display: block; align-self: start; margin: 0; border-color: #9dc8b5; background: #9dc8b50a; }
@@ -224,7 +227,7 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   .career-tech { font-size: 12px; }
   .career-history { margin-left: 20px; font-size: 12px; }
   .open-source, .previous-case { padding: 20px; }
-  .current-work { padding-left: 17px; }
+  .current-work { padding-left: 0; }
   .current-header h3 { font-size: 23px; }
   .case-copy h4 { font-size: 22px; }
   .case-copy h4 br, .case-copy h3 br { display: none; }
@@ -240,7 +243,7 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
 .work-heading { margin-bottom: 25px; }
 .current-header h3 { font-size: 27px; }
 .current-header > p:not(.engagement-meta):not(.group-note) { margin: 14px 0; }
-.compact-case { display: block; padding-block: 24px; }
+.compact-case { display: block; padding: 26px; margin-bottom: 16px; border: 1px solid #46394f; background: #16141cf5; }
 .compact-case .case-copy { max-width: 80ch; }
 .compact-case .case-copy h4 { font-size: 24px; line-height: 1.4; margin-bottom: 15px; }
 .compact-case .case-copy > p { margin: 15px 0 12px; }
@@ -249,6 +252,7 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
 .compact-case details { margin-top: 13px; }
 .compact-case .case-art { max-width: 480px; width: 100%; margin-top: 22px; }
 @media (max-width: 480px) {
+  .current-header, .compact-case { padding: 20px; }
   .current-header h3 { font-size: 22px; }
   .compact-case .case-copy h4 { font-size: 22px; }
 }
@@ -277,7 +281,7 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   .hero, .work, .experience-section, .contact { padding-block: 15px; }
   h1 { font-size: 32px; }
   h2 { font-size: 24px; }
-  .career-card, .current-work, .open-source, .previous-case { background: white; border-color: #aaa; }
+  .career-card, .current-work, .current-header, .compact-case, .open-source, .previous-case { background: white; border-color: #aaa; }
   .case-metric { break-inside: avoid; background: white; border-color: #526079; }
   .case-metric > strong, .case-metric span, .case-metric small { color: #17243a; }
   .career-card { break-inside: avoid; }
