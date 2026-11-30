@@ -973,3 +973,30 @@ color:#17243a}
 @media print{.open-source{display:block;background:white;padding:18px;border-color:#aaa}.oss-copy p,.oss-copy .oss-subtitle{color:#17243a}.oss-architecture{display:none}.professional-heading{color:#17243a}.oss-copy h3{color:#17243a}}
 
 .oss-example{display:block;color:var(--accent);font-size:12px;line-height:1.9;margin-top:24px;text-decoration:underline;text-underline-offset:4px}
+
+/* Career timeline: visible, semantic role history with a compact mobile layout. */
+.experience-section{padding-block:20px 82px;scroll-margin-top:35px}
+.experience-heading{margin-bottom:34px}
+.experience-heading>p{max-width:400px}
+.career-timeline{position:relative;list-style:none;padding:0 0 0 31px;margin:0}
+.career-timeline:before{content:"";position:absolute;top:24px;bottom:24px;left:6px;width:1px;background:#70532e}
+.career-item{position:relative;margin:0 0 20px}
+.career-item:last-child{margin-bottom:0}
+.career-item:before{content:"";position:absolute;left:-31px;top:24px;width:13px;height:13px;border:2px solid var(--accent);background:#0b0d12}
+.career-card{padding:25px 28px;background:#141821f5;border:1px solid #4d412f}
+.career-item:first-child .career-card{border-color:#896236}
+.career-card-heading{display:flex;align-items:baseline;justify-content:space-between;gap:14px 30px;flex-wrap:wrap}
+.career-card-heading h3{font-size:18px;line-height:1.55;letter-spacing:-.4px;margin:0;max-width:100%;overflow-wrap:break-word}
+.career-date{color:var(--accent);font-size:13px;line-height:1.8;margin:0;white-space:nowrap;flex-shrink:0}
+.career-company{font-size:14px;line-height:1.8;color:#c0b29e;margin:8px 0 14px}
+.career-company>span:not(.career-return){font-size:12px;color:var(--muted)}
+.career-return{font-size:12px;color:var(--accent);display:inline-block;margin-left:12px;padding:1px 8px;border:1px solid #654d2f}
+.career-context{font-size:12px;line-height:1.8;margin:-4px 0 12px;color:var(--muted)}
+.career-contribution{font-size:15px;line-height:1.85;color:var(--muted);max-width:920px;margin:0 0 15px}
+.career-tech{font-size:12px;line-height:1.9;color:#b5a68e;margin:0;overflow-wrap:break-word}
+.career-tech .mini-label{color:var(--accent);font-size:12px;margin-right:10px}
+.career-history{margin-top:27px;margin-left:31px;font-size:13px}
+@media(max-width:900px){.career-card-heading{align-items:flex-start;flex-direction:column;gap:6px}.experience-heading{display:block}.experience-heading>p{margin-top:18px}}
+@media(max-width:760px){.experience-section{padding-block:10px 55px}.career-timeline{padding-left:22px}.career-timeline:before{left:4px}.career-item:before{left:-22px;width:9px;height:9px;top:25px}.career-card{padding:21px 20px}.career-card-heading h3{font-size:17px;line-height:1.65;letter-spacing:-.45px}.career-date{font-size:12px}.career-company{font-size:13px}.career-contribution{font-size:14px;line-height:1.85}.career-return{margin-left:0;margin-top:8px;display:table}.career-history{margin-left:22px;font-size:12px}.career-tech{line-height:2}.header{height:auto;min-height:100px;flex-wrap:wrap;gap:20px;padding-block:22px}.header nav{width:100%;justify-content:space-between;gap:15px}}
+@media(max-width:600px){.header nav .nav-contact{display:none}.header nav{justify-content:flex-start;gap:24px}.career-card{padding-inline:17px}}
+@media print{.experience-section{padding-block:15px}.career-card{background:white;border-color:#aaa;break-inside:avoid}.career-card h3{font-size:14px;color:#17243a}.career-contribution,.career-context,.career-company,.career-tech{color:#34445a}.career-date{color:#17243a}.career-item:before{background:white;border-color:#17243a}.career-return{color:#17243a}.career-history{display:none}}
