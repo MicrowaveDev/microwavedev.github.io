@@ -20,7 +20,7 @@
   <link rel="icon" href="assets/favicon.svg?v=8f072a86129c" type="image/svg+xml">
   <link rel="alternate icon" href="favicon.ico?v=8f072a86129c" sizes="any">
   <link rel="preload" href="assets/JetBrainsMono.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=3b64ba5ab969">
+  <link rel="stylesheet" href="styles.css?v=de868d83dcf6">
   <script src="script.js?v=590e48e9971b" defer></script>
 </head>
 <body>
@@ -65,7 +65,6 @@
             <details class="role-decision"><summary>Nuxt startup, asset delivery &amp; benchmarks</summary><div class="case-details"><p><strong>Build and loading.</strong> The Nuxt module follows static imports for startup routes in the build manifest and adds JS/CSS preload hints through Nitro. Deferred heavy SDKs, dialogs and tutorial data to reduce the startup bundle.</p><p><strong>Bundle size.</strong> The startup bundle fell from 4.15 to 2.03 MB before gzip. The gzip-compressed size fell from approximately 0.83 to 0.62 MB, around 25%.</p><p><strong>Asset delivery.</strong> Kept site publishing on IPFS and moved JS/CSS delivery to Cloudflare R2. A separate cold-browser A/B from Lisbon measured 4.4 → 1.7 seconds to the first screen. This delivery comparison and the bundle-size comparison are separate measurements.</p><h5>Contract-details preloading: 80–86% less waiting</h5><p><strong>Measurement.</strong> Measured the time from clicking a contract to the details interface appearing: 894–960 ms before optimization and 131–189 ms after code and localization preloading.</p><p><strong>Conditions.</strong> Four language/screen combinations used test data and a controlled delay in localization loading. The 80–86% range reflects those combinations. Localization requests after the click fell from 5–10 to zero.</p></div></details>
           <details class="role-decision"><summary>Backend consistency &amp; data integration</summary><div class="case-details"><p><strong>Cache publication.</strong> To prevent conflicting cache updates, I implemented transactional cache publication with serializable isolation, row-level locking and revision checks.</p><p><strong>Role-specific data.</strong> Integrated SubQuery GraphQL APIs for role-specific application data.</p></div></details>
         </header>
-        <p class="implementation-label mini-label">Selected implementations from this role</p>
         <article class="case compact-case" id="product-workflows" aria-labelledby="product-title">
           <div class="case-copy">
             <h4 id="product-title">Transaction &amp; workflow recovery</h4>
