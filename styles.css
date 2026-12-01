@@ -164,7 +164,6 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   .career-layout { grid-template-columns: 1fr; gap: 20px; }
   .career-layout .career-metric { max-width: 560px; width: 100%; }
 }
-.work-note { color: var(--muted); font-size: 12px; line-height: 1.85; max-width: 850px; margin: 24px 0 0; }
 .contact { border-top: 1px solid var(--line); text-align: center; padding-block: 62px; }
 .contact h2 { font-size: 34px; letter-spacing: -1.3px; }
 .contact > p:not(.eyebrow) { color: var(--body); max-width: 650px; margin: 23px auto 15px; font-size: 16px; line-height: 1.85; }
