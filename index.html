@@ -20,7 +20,7 @@
   <link rel="icon" href="assets/favicon.svg?v=8f072a86129c" type="image/svg+xml">
   <link rel="alternate icon" href="favicon.ico?v=8f072a86129c" sizes="any">
   <link rel="preload" href="assets/JetBrainsMono.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=ee293f870c37">
+  <link rel="stylesheet" href="styles.css?v=402608746292">
   <script src="script.js?v=590e48e9971b" defer></script>
 </head>
 <body>
@@ -93,10 +93,6 @@
         <div class="oss-copy"><p class="eyebrow">Open source / Personal project / Ongoing</p><h3 id="geesome-title">GeeSome</h3><p class="oss-subtitle">A self-hosted media & social platform.</p><p>I created GeeSome to store, organize and publish content on IPFS. It combines a TypeScript/Node.js backend, Vue interface and PostgreSQL.</p><p>I built the original backend independently and continue developing the platform.</p><aside class="case-metric evidence-callout" aria-label="Public implementation evidence"><strong>Public code</strong><div><span>Backend, Vue UI & concrete PRs</span><small>Start with browser-encrypted chat attachments.</small></div></aside><div class="actions"><a class="button primary" href="https://github.com/galtproject/geesome-node">Backend on GitHub</a><a class="button secondary" href="https://github.com/galtproject/geesome-ui">Vue UI on GitHub</a></div></div>
         <div class="oss-evidence"><figure class="product-preview"><a href="assets/geesome-publishing-full.webp" data-image-preview aria-label="Enlarge the GeeSome publishing screenshot"><img src="assets/geesome-publishing.webp" width="1280" height="998" loading="lazy" decoding="async" alt="GeeSome Blog and Publishing interface with sections for a blog, a self-hosted website and connected social accounts."></a><figcaption>Blog &amp; publishing — blogs, self-hosted websites and social accounts. Select the image to enlarge.</figcaption></figure><p class="mini-label">Explore an implementation</p><a class="evidence-title" href="https://github.com/galtproject/geesome-ui/pull/38">Browser-encrypted chat attachments</a><p>Start with this PR: frontend state, browser-encrypted uploads, integrity validation and recovery.</p><details class="implementation-links"><summary>More public implementation details</summary><p class="project-method">I now use AI coding agents to extend the platform.</p><ul><li><a href="https://github.com/galtproject/geesome-node/pull/1678">Signed client releases & installation discovery</a></li><li><a href="https://github.com/galtproject/geesome-node/blob/master/README.MD">Deployment and API documentation</a></li></ul></details></div>
       </article>
-      <article class="case previous-case" id="reliable-services" aria-labelledby="recovery-title">
-        <div class="case-copy"><p class="eyebrow">Previous engagement · May 2023–Sep 2024</p><h3 id="recovery-title">Connection recovery & <br>isolated execution.</h3><p>Built execution services and operational tooling for blockchain automation, focusing on connection failures and stalled runs.</p><ul class="case-points"><li>Improved WebSocket / RPC recovery for a TypeScript automation node.</li><li>Built a separate Docker-isolated execution service with stalled-run termination and resource cleanup.</li><li>Built transaction telemetry and an operator dashboard.</li></ul><details><summary>Execution boundaries & verification</summary><div class="case-details"><p><strong>The approach.</strong> Improved connection recovery in the automation node. A separate service turns custom off-chain logic into transaction data, isolates execution in Docker, terminates stalled runs and reclaims resources.</p><p><strong>Verification and operations.</strong> Built 23 system-level integration scenarios and contributed to a 250+ test smart-contract suite. Telemetry connects signed worker reports with transaction receipts and on-chain activity.</p><p><strong>Scope.</strong> Four-person team. The downtime result concerns connection-related failures in the automation node, not an SLA for the whole platform.</p></div></details></div>
-        <aside class="case-metric metric-reliability" aria-label="Automation node recovery result"><strong>~1h → seconds</strong><div><span>Weekly connection-related downtime</span><small>Automation node · recovery handling</small></div></aside>
-      </article>
       <p class="work-note">Some company names are withheld under NDA. GeeSome links to public implementation code.</p>
     </section>
     <section id="experience" class="experience-section wrap" aria-labelledby="experience-title">
@@ -106,43 +102,49 @@
       </div>
       <ol class="career-timeline" aria-label="Professional roles, most recent first">
         <li class="career-item">
-          <article class="career-card">
+          <article class="career-card"><div class="career-layout"><div class="career-summary">
             <div class="career-card-heading"><h3>Senior Full-Stack Engineer</h3><p class="career-date"><time datetime="2024-10">Oct 2024</time>–Present</p></div>
             <p class="career-company">Confidential startup <span>(NDA)</span></p>
             <p class="career-contribution">Owned full-stack architecture for inheritance and asset-recovery software, mentored a frontend developer and brought the frontend from MVP to production readiness.</p>
             <p class="career-tech"><span class="mini-label">Stack</span> TypeScript · Node.js · React · Vue / Nuxt · PostgreSQL</p>
+          </div><aside class="case-metric career-metric"><strong>29</strong><div><span>user-flow recovery scenarios</span><small>Purchases, setup, editing and backup import</small></div></aside></div>
           </article>
         </li>
         <li class="career-item">
-          <article class="career-card">
-            <div class="career-card-heading"><h3>Smart Contract & Full-Stack Engineer</h3><p class="career-date"><time datetime="2023-05">May 2023</time>–<time datetime="2024-09">Sep 2024</time></p></div>
+          <article class="career-card" id="reliable-services" aria-labelledby="recovery-title"><div class="career-layout"><div class="career-summary">
+            <div class="career-card-heading"><h3 id="recovery-title">Smart Contract & Full-Stack Engineer</h3><p class="career-date"><time datetime="2023-05">May 2023</time>–<time datetime="2024-09">Sep 2024</time></p></div>
             <p class="career-company">Confidential DeFi project <span>(NDA)</span> <span class="career-return">Return engagement</span></p>
             <p class="career-context">Same project as my 2020–2022 engagement.</p>
             <p class="career-contribution">Built TypeScript execution services, recovery tooling and system-level integration checks for blockchain automation.</p>
             <p class="career-tech"><span class="mini-label">Stack</span> TypeScript · Node.js · Solidity · Docker</p>
+
+            <details class="career-details"><summary>Execution boundaries &amp; verification</summary><div class="case-details"><p><strong>Execution.</strong> Built a separate TypeScript service that turns custom off-chain logic into transaction data, isolates execution in Docker, terminates stalled runs and reclaims resources.</p><p><strong>Verification and operations.</strong> Built 23 system-level integration scenarios and contributed to a 250+ test smart-contract suite. Transaction telemetry and an operator dashboard connect signed worker reports with receipts and on-chain activity.</p><p><strong>Result scope.</strong> The downtime result concerns total weekly connection-related failures in the automation node, not an SLA for the whole platform.</p></div></details></div><aside class="case-metric career-metric metric-reliability"><strong>~1h → seconds</strong><div><span>Weekly connection-related downtime</span><small>Automation node · WebSocket / RPC recovery</small></div></aside></div>
           </article>
         </li>
         <li class="career-item">
-          <article class="career-card">
+          <article class="career-card"><div class="career-layout"><div class="career-summary">
             <div class="career-card-heading"><h3>Smart Contract & Frontend Engineer</h3><p class="career-date"><time datetime="2022-10">Oct 2022</time>–<time datetime="2023-04">Apr 2023</time></p></div>
             <p class="career-company">Confidential DeFi protocol <span>(NDA)</span></p>
-            <p class="career-contribution">Developed a React staking and voting application for an external client, alongside staking and governance integrations.</p>
+            <p class="career-contribution">Developed a React staking and voting application for an external client, plus staking integrations and reward-distribution contracts for the protocol.</p>
             <p class="career-tech"><span class="mini-label">Stack</span> React · Solidity · Snapshot</p>
+          </div><aside class="case-metric career-metric"><strong>$500K</strong><div><span>in staked tokens at peak</span><small>Protocol scale · staking integrations</small></div></aside></div>
           </article>
         </li>
         <li class="career-item">
-          <article class="career-card">
+          <article class="career-card"><div class="career-layout"><div class="career-summary">
             <div class="career-card-heading"><h3>Smart Contract & Full-Stack Engineer</h3><p class="career-date"><time datetime="2020-08">Aug 2020</time>–<time datetime="2022-09">Sep 2022</time></p></div>
             <p class="career-company">Confidential DeFi project <span>(NDA)</span></p>
-            <p class="career-contribution">Built a shared TypeScript core used across five product frontends for wallet, transaction and contract-data handling.</p>
+            <p class="career-contribution">Built a shared TypeScript core for wallet, transaction and contract-data handling across product frontends.</p>
             <p class="career-tech"><span class="mini-label">Stack</span> TypeScript · Node.js · Vue · Solidity</p>
+
+            <details class="career-details"><summary>Product scope</summary><div class="case-details"><p>Developed staking, vault and index contracts for products holding over $1M in staked tokens at peak. This describes product scale, not personal revenue or funds raised.</p></div></details></div><aside class="case-metric career-metric"><strong>5</strong><div><span>product frontends sharing one core</span><small>Wallet, transaction and contract-data handling</small></div></aside></div>
           </article>
         </li>
         <li class="career-item">
           <article class="career-card">
             <div class="career-card-heading"><h3>Full-Stack & Smart Contract Engineer</h3><p class="career-date"><time datetime="2017-09">Sep 2017</time>–<time datetime="2020-07">Jul 2020</time></p></div>
             <p class="career-company">Galt Project</p>
-            <p class="career-contribution">Built property search and map integrations. Separately maintained a React Native loyalty application.</p>
+            <p class="career-contribution">Built property search and map integrations and optimized MySQL spatial queries. Separately maintained a React Native loyalty application.</p>
             <p class="career-tech"><span class="mini-label">Stack</span> Node.js · Vue · MySQL · React Native</p>
           </article>
         </li>

@@ -4,7 +4,7 @@ Personal portfolio at https://microwavedev.github.io/.
 
 A dependency-free static site: edit `index.html`, `styles.css`, and `script.js`. No build step, analytics, tracking, cookies, or external runtime dependencies.
 
-The page leads with role and work arrangements, then selected work and a compact career timeline. Each selected-work case has its own card and a result or public-evidence callout. Selected work leads with transaction and workflow recovery spanning 29 user-flow scenarios, followed by verification and AI support under the current role, GeeSome as a personal open-source project, and a previous backend engagement. Preserve those distinctions when editing.
+The page leads with role and work arrangements, then selected work and a compact career timeline. Each selected-work case has its own card and a result or public-evidence callout. Selected work leads with transaction and workflow recovery spanning 29 user-flow scenarios, followed by verification and AI support under the current role, then GeeSome as a personal open-source project. Previous-engagement metrics and engineering details live in their corresponding career cards. Preserve those distinctions when editing.
 
 The stylesheet and script URLs in `index.html` use the first 12 characters of each file's SHA-256 as the `v` query parameter. Update the matching value after changing either file so returning visitors receive the current layout and behavior after publication.
 

@@ -140,7 +140,6 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
 .oss-evidence > p:not(.mini-label) { color: var(--body); font-size: 16px; line-height: 1.85; }
 .implementation-links ul { padding-left: 18px; color: var(--accent); font-size: 12px; line-height: 1.9; }
 .implementation-links li { margin-block: 12px; }
-.previous-case { padding: 30px; border: 1px solid #375447; background: #101719ed; }
 /* Keep each measured result beside its scope, rather than in a detached scorecard. */
 .case-metric { display: flex; align-items: center; gap: 22px; max-width: 80ch; margin-block: 20px; padding: 17px 20px; border-left: 3px solid var(--accent); background: #b9a2d80a; }
 .case-metric > strong { flex-shrink: 0; color: var(--accent); font-size: 38px; font-weight: 750; line-height: 1.15; letter-spacing: -1.5px; }
@@ -151,6 +150,17 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
 .case-metric small { display: block; color: var(--muted); font-size: 12px; line-height: 1.8; margin-top: 5px; }
 .metric-reliability { display: block; align-self: start; margin: 0; border-color: #9dc8b5; background: #9dc8b50a; }
 .metric-reliability > strong { display: block; color: #bce3bd; font-size: 32px; margin-bottom: 15px; white-space: nowrap; }
+.career-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(250px, .55fr); gap: 28px; align-items: start; }
+.career-summary { min-width: 0; }
+.career-layout .career-metric { display: block; margin: 0; padding: 16px 18px; }
+.career-layout .career-metric > strong { display: block; font-size: 28px; line-height: 1.25; margin-bottom: 10px; }
+.career-metric span { font-size: 13px; }
+.career-details { margin-top: 16px; }
+.career-details .case-details { font-size: 14px; }
+@media (max-width: 960px) {
+  .career-layout { grid-template-columns: 1fr; gap: 20px; }
+  .career-layout .career-metric { max-width: 560px; width: 100%; }
+}
 .work-note { color: var(--muted); font-size: 12px; line-height: 1.85; max-width: 850px; margin: 24px 0 0; }
 .contact { border-top: 1px solid var(--line); text-align: center; padding-block: 62px; }
 .contact h2 { font-size: 34px; letter-spacing: -1.3px; }
@@ -170,7 +180,7 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   h1 { font-size: 43px; }
   .intro { font-size: 16px; }
   .working-panel { padding: 20px; }
-  .open-source, .previous-case { padding: 25px; }
+  .open-source { padding: 25px; }
   .case, .open-source { gap: 28px; }
   .case-copy h4 { font-size: 23px; }
   .oss-copy .actions { flex-direction: column; align-items: flex-start; }
@@ -226,7 +236,7 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   .career-company { font-size: 12px; }
   .career-tech { font-size: 12px; }
   .career-history { margin-left: 20px; font-size: 12px; }
-  .open-source, .previous-case { padding: 20px; }
+  .open-source { padding: 20px; }
   .current-work { padding-left: 0; }
   .current-header h3 { font-size: 23px; }
   .case-copy h4 { font-size: 22px; }
@@ -301,7 +311,7 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   .hero, .work, .experience-section, .contact { padding-block: 15px; }
   h1 { font-size: 32px; }
   h2 { font-size: 24px; }
-  .career-card, .current-work, .current-header, .compact-case, .open-source, .previous-case { background: white; border-color: #aaa; }
+  .career-card, .current-work, .current-header, .compact-case, .open-source { background: white; border-color: #aaa; }
   .case-metric { break-inside: avoid; background: white; border-color: #526079; }
   .case-metric > strong, .case-metric span, .case-metric small { color: #17243a; }
   .career-card { break-inside: avoid; }
