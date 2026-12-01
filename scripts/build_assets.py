@@ -115,7 +115,7 @@ role('Confidential startup - Senior Full-Stack Engineer', 'October 2024 - Presen
 p('OPEN-SOURCE PROJECT', 'section')
 role('GeeSome - Creator &amp; Full-Stack Developer', 'Personal project | Ongoing | github.com/galtproject/geesome-node', [
     'Created a self-hosted media and social platform with a TypeScript/Node.js backend, Vue interface, PostgreSQL and IPFS storage.',
-    'Work spans APIs, access controls, browser-encrypted chat attachments and deployment. Built the original backend independently; now use AI coding agents to extend the platform.'
+    'Work spans APIs, access controls, browser-encrypted chat attachments and deployment. Built the original backend and frontend independently; now use AI coding agents to extend the platform.'
 ])
 story.append(PageBreak())
 p('Evgenii Panichev', 'title')
