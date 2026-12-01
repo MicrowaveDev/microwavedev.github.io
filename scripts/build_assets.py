@@ -104,18 +104,18 @@ p('CORE SKILLS', 'section')
 p('<b>Applications:</b> TypeScript, JavaScript, Node.js, Express, REST, GraphQL, WebSocket, SSE.<br/><b>Primary frontend:</b> Vue/Nuxt. <b>Additional frontend experience:</b> React, React Native.<br/><b>AI and data:</b> LLM APIs, RAG, PostgreSQL/pgvector, SQL, MySQL, MongoDB, Elasticsearch.<br/><b>Testing and delivery:</b> Playwright, integration/E2E testing, CI/CD (GitHub Actions), Docker, Git.<br/><b>Engineering tools:</b> Python CLI tooling, requirements-based verification, coding-agent orchestration.<br/><b>Additional:</b> Solidity, ethers, Hardhat, Foundry; Java/Spring maintenance.')
 p('PROFESSIONAL EXPERIENCE', 'section')
 role('Confidential startup - Senior Full-Stack Engineer', 'October 2024 - Present | Team: 5 | Scope: 13 repositories', [
-    'Defined full-stack architecture and deployed smart contracts; built a shared Vue/Nuxt core and mentored a frontend developer, taking the frontend from MVP to production readiness. MVP recorded <b>66 purchases at 1 ETH each</b>.',
+    'Defined architecture for crypto inheritance and asset recovery; developed and deployed smart contracts, built a shared Vue/Nuxt core and mentored a frontend developer, taking the frontend from MVP to production readiness. MVP recorded <b>66 purchases at 1 ETH each</b>.',
     'Built shared transaction and workflow recovery spanning <b>29 user-flow scenarios</b> across multichain purchases, contract setup, editing and backup import.',
-    'Built a Node.js/Express AI support backend with PostgreSQL/pgvector retrieval, keyword search, caching, streaming, output validation and deterministic fallbacks.',
+    'Built context-aware support for purchase and contract-setup workflows, connecting the current screen to a Node.js/Express RAG backend with PostgreSQL/pgvector, streaming, output validation and deterministic fallbacks.',
     'Added wallet-signature/on-chain access checks and QA/evaluation tooling. Fixed preprocessing that stripped <b>557K characters (18.3%)</b> before RAG indexing; verified the rebuilt index across <b>46 source files</b>.',
     'Optimized Nuxt startup and route preloading: reduced the startup bundle by <b>51% before gzip</b> and contract-details opening time by <b>80-86%</b> in controlled browser benchmarks.',
     'Implemented transactional cache publication using serializable isolation, row-level locking and revision checks.',
-    'Built requirements-based E2E selection and verification fingerprints. Optimized and parallelized a Playwright suite, reducing runtime by around 70%.',
-    'Built CLI tools and hooks with estimated input-token savings of around 80%, React reporting and agent-log tools, and a human-reviewed GitHub Projects planner.'
+    'Formalized <link href="https://www.linkedin.com/feed/update/urn:li:activity:7528607049878884352/" color="#2446e8"><b>219 requirements and linked 964 rules to automated tests</b></link> (92.5% of detailed rules) for regression checks on AI-agent changes. Optimized and parallelized a Playwright suite, reducing runtime by <b>around 70%</b>.',
+    'Built focused-context CLI tools and hooks with estimated input-token savings of around 80%.'
 ])
 p('OPEN-SOURCE PROJECT', 'section')
-role('GeeSome - Creator &amp; Full-Stack Developer', 'Personal project | Ongoing | github.com/galtproject/geesome-node', [
-    'Independently built the backend and frontend of a self-hosted media/social platform using TypeScript/Node.js, Vue, PostgreSQL and IPFS. Work spans APIs, access controls, browser-encrypted attachments and deployment; now extend it with AI coding agents.'
+role('GeeSome - Creator &amp; Full-Stack Developer', 'Personal project | Ongoing | <link href="https://github.com/galtproject/geesome-node" color="#2446e8">Backend</link> | <link href="https://github.com/galtproject/geesome-ui" color="#2446e8">Frontend</link> | <link href="https://github.com/galtproject/geesome-node/pull/1313" color="#2446e8">Agent API PR</link>', [
+    'Independently built the TypeScript/Node.js backend and Vue frontend for IPFS media storage, blogs and social publishing, with PostgreSQL and configurable modules. Built agent-friendly APIs and Docker build/test/deployment tooling with revision-verified images.'
 ])
 story.append(PageBreak())
 p('Evgenii Panichev', 'title')
@@ -124,7 +124,8 @@ role('Confidential DeFi project - Smart Contract &amp; Full-Stack Engineer', 'Ma
     'Returned to the same project as in 2020-2022. Built a TypeScript service turning custom off-chain logic into transaction data, with Docker-isolated execution, stalled-run termination and resource cleanup.',
     'Improved WebSocket/RPC recovery, reducing total weekly connection-related downtime from around one hour to a few seconds.',
     'Built transaction telemetry and an operator dashboard linking signed worker reports to transaction receipts and on-chain activity.',
-    'Built 23 system-level integration scenarios and contributed to a 250+ test smart-contract suite.'
+    'Built <b>23 system-level integration scenarios</b> and contributed to a <b>250+ test smart-contract suite</b>.',
+    'Built referral and rewards workflows spanning wallet-signed participation, transaction-based points, epoch calculations and reward-allocation reports.'
 ])
 role('Confidential DeFi protocol - Smart Contract &amp; Frontend Engineer', 'October 2022 - April 2023 | Team: 4', [
     'Built staking, reward-claiming, token-locking and governance interfaces, including a React staking and voting application for an external client.',
@@ -135,7 +136,7 @@ role('Confidential DeFi project - Smart Contract &amp; Full-Stack Engineer', 'Au
     'Developed staking, vault and index contracts for products with <b>over $1M in staked tokens at peak</b>, plus Vue/TypeScript interfaces and historical-price GraphQL integrations.'
 ])
 role('Galt Project - Full-Stack &amp; Smart Contract Engineer', 'September 2017 - July 2020 | Team: 4 | Scope: 8 repositories', [
-    'Delivered a real-estate and community-governance proof of concept. Built a Node.js/TypeScript indexing backend and optimized MySQL spatial queries.',
+    'Delivered a real-estate and community-governance proof of concept. Built a Node.js/TypeScript property-indexing backend and optimized MySQL spatial queries with composite indexes and identifier-first filtering.',
     'Developed an IPFS media service and ownership-gated chat. Separately maintained a React Native loyalty application; maintained GitLab CI build jobs.'
 ])
 role('LANIT-Partner - Software Developer', 'August 2016 - August 2017', [
