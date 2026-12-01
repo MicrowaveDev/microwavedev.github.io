@@ -154,6 +154,7 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
 .metric-reliability > strong { display: block; color: #bce3bd; font-size: 32px; margin-bottom: 15px; white-space: nowrap; }
 .career-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(250px, .55fr); gap: 28px; align-items: start; }
 .career-summary { min-width: 0; }
+.career-metrics { display: grid; gap: 16px; min-width: 0; }
 .career-layout .career-metric { display: block; margin: 0; padding: 16px 18px; }
 .career-layout .career-metric > strong { display: block; font-size: 28px; line-height: 1.25; margin-bottom: 10px; }
 .career-metric span { font-size: 13px; }
