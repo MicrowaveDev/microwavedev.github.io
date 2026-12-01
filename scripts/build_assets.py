@@ -99,23 +99,23 @@ p('Senior Full-Stack Engineer | TypeScript, Node.js &amp; AI Applications', 'tit
 p('Porto, Portugal | Authorized to work in Portugal | Remote / hybrid Porto or Lisbon', 'contact')
 p('<link href="mailto:microwave.developer@gmail.com">microwave.developer@gmail.com</link> | <link href="https://microwavedev.github.io/">Portfolio</link> | <link href="https://github.com/MicrowaveDev">GitHub</link> | <link href="https://www.linkedin.com/in/evgenii-panichev/">LinkedIn</link>', 'contact')
 p('PROFILE', 'section')
-p('Senior full-stack engineer with 10+ years building web applications, backend services and developer tools. Owns architecture and delivery with TypeScript, Node.js, React, Vue/Nuxt and PostgreSQL. Builds AI support and orchestrates coding agents across planning, implementation, testing and evaluation.')
+p('Senior full-stack engineer with 10+ years building web applications, backend services and developer tools. Owns full-stack architecture and delivery; builds AI support and orchestrates coding agents across the SDLC.')
 p('CORE SKILLS', 'section')
-p('<b>Applications:</b> TypeScript, JavaScript, React, Vue/Nuxt, Node.js, Express, REST, GraphQL, WebSocket, SSE.<br/><b>AI and data:</b> LLM APIs, RAG, PostgreSQL/pgvector, SQL, MySQL, MongoDB, Elasticsearch.<br/><b>Delivery:</b> Playwright, integration and E2E testing, Docker, Git, Python CLI tooling, requirements-based verification, coding-agent orchestration.<br/><b>Additional:</b> Solidity, ethers, Hardhat, Foundry; React Native and Java/Spring maintenance.')
+p('<b>Applications:</b> TypeScript, JavaScript, Node.js, Express, REST, GraphQL, WebSocket, SSE.<br/><b>Primary frontend:</b> Vue/Nuxt. <b>Additional frontend experience:</b> React, React Native.<br/><b>AI and data:</b> LLM APIs, RAG, PostgreSQL/pgvector, SQL, MySQL, MongoDB, Elasticsearch.<br/><b>Testing and delivery:</b> Playwright, integration/E2E testing, CI/CD (GitHub Actions), Docker, Git.<br/><b>Engineering tools:</b> Python CLI tooling, requirements-based verification, coding-agent orchestration.<br/><b>Additional:</b> Solidity, ethers, Hardhat, Foundry; Java/Spring maintenance.')
 p('PROFESSIONAL EXPERIENCE', 'section')
 role('Confidential startup - Senior Full-Stack Engineer', 'October 2024 - Present | Team: 5 | Scope: 13 repositories', [
-    'Product recorded <b>66 purchases at 1 ETH each</b> during its MVP stage. Defined frontend, backend and smart-contract architecture; developed and deployed contracts, built a reusable Vue/Nuxt core and mentored a frontend developer, bringing the frontend from MVP to production readiness.',
+    'Defined full-stack architecture and deployed smart contracts; built a shared Vue/Nuxt core and mentored a frontend developer, taking the frontend from MVP to production readiness. MVP recorded <b>66 purchases at 1 ETH each</b>.',
     'Built shared transaction and workflow recovery spanning <b>29 user-flow scenarios</b> across multichain purchases, contract setup, editing and backup import.',
     'Built a Node.js/Express AI support backend with PostgreSQL/pgvector retrieval, keyword search, caching, streaming, output validation and deterministic fallbacks.',
     'Added wallet-signature/on-chain access checks and QA/evaluation tooling. Fixed preprocessing that stripped <b>557K characters (18.3%)</b> before RAG indexing; verified the rebuilt index across <b>46 source files</b>.',
+    'Optimized Nuxt startup and route preloading: reduced the startup bundle by <b>51% before gzip</b> and contract-details opening time by <b>80-86%</b> in controlled browser benchmarks.',
     'Implemented transactional cache publication using serializable isolation, row-level locking and revision checks.',
     'Built requirements-based E2E selection and verification fingerprints. Optimized and parallelized a Playwright suite, reducing runtime by around 70%.',
     'Built CLI tools and hooks with estimated input-token savings of around 80%, React reporting and agent-log tools, and a human-reviewed GitHub Projects planner.'
 ])
 p('OPEN-SOURCE PROJECT', 'section')
 role('GeeSome - Creator &amp; Full-Stack Developer', 'Personal project | Ongoing | github.com/galtproject/geesome-node', [
-    'Created a self-hosted media and social platform with a TypeScript/Node.js backend, Vue interface, PostgreSQL and IPFS storage.',
-    'Work spans APIs, access controls, browser-encrypted chat attachments and deployment. Built the original backend and frontend independently; now use AI coding agents to extend the platform.'
+    'Independently built the backend and frontend of a self-hosted media/social platform using TypeScript/Node.js, Vue, PostgreSQL and IPFS. Work spans APIs, access controls, browser-encrypted attachments and deployment; now extend it with AI coding agents.'
 ])
 story.append(PageBreak())
 p('Evgenii Panichev', 'title')
