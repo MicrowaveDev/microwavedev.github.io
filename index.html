@@ -20,23 +20,23 @@
   <link rel="icon" href="assets/favicon.svg?v=8f072a86129c" type="image/svg+xml">
   <link rel="alternate icon" href="favicon.ico?v=8f072a86129c" sizes="any">
   <link rel="preload" href="assets/JetBrainsMono.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=d0caa71681a2">
+  <link rel="stylesheet" href="styles.css?v=ef053aefa27e">
   <script src="script.js?v=590e48e9971b" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="header wrap">
     <a class="brand" href="#main" aria-label="Evgenii Panichev, home"><img class="brand-logo" src="assets/logo.svg?v=8f072a86129c" width="56" height="56" alt=""><span>Evgenii Panichev</span></a>
-    <nav aria-label="Main navigation"><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="assets/Evgenii_Panichev_CV.pdf?v=bf977f7abf21">CV</a><a class="nav-contact" href="#contact">Let’s talk</a></nav>
+    <nav aria-label="Main navigation"><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="assets/Evgenii_Panichev_CV.pdf?v=69f19185b1c7">CV</a><a class="nav-contact" href="#contact">Let’s talk</a></nav>
   </header>
   <main id="main">
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow">10+ years building software</p>
         <h1 id="hero-title">Senior Full-Stack <br><span>Engineer.</span></h1>
-        <p class="intro">I own full-stack delivery across frontend, backend and integrations. I build resilient user workflows, AI support systems and developer tools, and mentor a frontend developer.</p>
+        <p class="intro">I take TypeScript/Node.js applications from requirements and architecture through deployment and maintenance. My work spans resilient transaction workflows, AI support and developer tools.</p>
         <p class="hero-stack">TypeScript · Node.js · React · Vue / Nuxt · PostgreSQL</p>
-        <div class="actions"><a class="button primary" href="#work">Explore selected work</a><a class="button secondary" href="assets/Evgenii_Panichev_CV.pdf?v=bf977f7abf21" download>Download CV <span class="file-type">PDF</span></a></div>
+        <div class="actions"><a class="button primary" href="#work">Explore selected work</a><a class="button secondary" href="assets/Evgenii_Panichev_CV.pdf?v=69f19185b1c7" download>Download CV <span class="file-type">PDF</span></a></div>
         <a class="text-link public-code-link" href="#geesome">Review public code: GeeSome →</a>
       </div>
       <aside class="working-panel" aria-labelledby="working-title">
@@ -59,14 +59,16 @@
           <p>Frontend, backend and smart-contract architecture for inheritance and asset recovery.</p>
           <p>Built a reusable Vue/Nuxt core, brought the frontend from MVP to production readiness and mentored a frontend developer.</p>
           <aside class="case-metric" aria-label="Frontend performance result"><strong>80–86%</strong><div><span>lower contract-details rendering latency</span><small>Controlled browser benchmarks · code and localization preloading</small></div></aside>
-          <details class="role-decision"><summary>A backend consistency decision</summary><div class="case-details"><p>To prevent conflicting cache updates, I implemented transactional cache publication with serializable isolation, row-level locking and revision checks.</p><p>Integrated SubQuery GraphQL APIs for role-specific application data.</p></div></details>
+          <details class="role-decision"><summary>Frontend benchmark method</summary><div class="case-details"><p><strong>Measurement.</strong> Measured the time from clicking a contract to the details interface appearing: 894–960 ms before optimization and 131–189 ms after code and localization preloading.</p><p><strong>Conditions.</strong> Four language/screen combinations used test data and a controlled delay in localization loading. The 80–86% range reflects those combinations. Localization requests after the click fell from 5–10 to zero.</p></div></details>
+          <details class="role-decision"><summary>Backend consistency &amp; data integration</summary><div class="case-details"><p><strong>Cache publication.</strong> To prevent conflicting cache updates, I implemented transactional cache publication with serializable isolation, row-level locking and revision checks.</p><p><strong>Role-specific data.</strong> Integrated SubQuery GraphQL APIs for role-specific application data.</p></div></details>
         </header>
+        <p class="implementation-label mini-label">Selected implementations from this role</p>
         <article class="case compact-case" id="product-workflows" aria-labelledby="product-title">
           <div class="case-copy">
             <h4 id="product-title">Transaction &amp; workflow recovery</h4>
             <p>Built shared transaction and workflow recovery spanning <strong>29 user-flow scenarios</strong> across multichain purchases, contract setup, editing and backup import.</p>
             <aside class="case-metric" aria-label="Workflow recovery scope"><strong>29</strong><div><span>user-flow recovery scenarios</span><small>Purchases · contract setup · editing · backup import</small></div></aside>
-            <ul class="case-points"><li>Restored progress and reconciled existing transactions after reload.</li></ul>
+            <ul class="case-points"><li>Recovered saved drafts and reconciled submitted transactions after reload.</li></ul>
             <details><summary>Recovery mechanisms & scenario scope</summary><div class="case-details"><p><strong>How it works.</strong> The shared layer restores unsigned drafts, resumes tracking saved transaction hashes, matches pending or mined transactions to the original wallet request, and checks on-chain outcomes for supported operations.</p><p><strong>Scope.</strong> 18 purchase and setup scenarios, 8 contract-editing scenarios, and 3 related timeout-update and backup-import scenarios. The count maps distinct user actions and contexts across requirements and unit/browser tests; it does not mean 29 independently verified passing E2E tests.</p><p><strong>Cross-chain recovery.</strong> Preserved progress across five Ethereum-to-Arbitrum checkpoints and reconciled existing transactions after reload to avoid automatic duplicate submissions.</p></div></details>
           </div>
         </article>
@@ -76,13 +78,13 @@
             <p>Moved a multi-repository project to coding-agent workflows across planning, implementation, testing and evaluation.</p>
             <aside class="case-metric" aria-label="Playwright runtime result"><strong>~70%</strong><div><span>less runtime for one Playwright suite</span><small>After optimization and parallelization</small></div></aside>
             <ul class="case-points"><li>Linked requirements and code changes to fresh E2E checks; built focused-context CLI tools and hooks.</li></ul>
-            <details><summary>Verification & implementation notes</summary><div class="case-details"><p><strong>The decision.</strong> Selected E2E checks from change impact and requirement bindings. Verification fingerprints guard against reusing stale evidence after a change.</p><p><strong>Scope of the result.</strong> The runtime reduction applies to one optimized and parallelized Playwright suite.</p><p><strong>Context efficiency.</strong> Built CLI tools and hooks with estimated input-token savings of around 80%.</p><p><strong>Supporting tools.</strong> Built focused-context hooks, React tools for team reports and agent-log exploration, and a GitHub Projects planner with human review.</p><div class="case-reading"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528607049878884352/">Requirements-based verification: technical write-up</a><a href="https://www.linkedin.com/feed/update/urn:li:activity:7531451982675480576/">CLI tools and hooks: technical write-up</a></div></div></details>
+            <details><summary>Verification & implementation notes</summary><div class="case-details"><p><strong>The decision.</strong> Selected E2E checks from change impact and requirement bindings. Verification fingerprints guard against reusing stale evidence after a change.</p><p><strong>Scope of the result.</strong> The runtime reduction applies to one optimized and parallelized Playwright suite.</p><p><strong>Supporting tools.</strong> Focused-context CLI tools and hooks delivered estimated input-token savings of around 80%. Also built React tools for team reports and agent-log exploration, and a GitHub Projects planner with human review.</p><div class="case-reading"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528607049878884352/">Requirements-based verification: technical write-up</a><a href="https://www.linkedin.com/feed/update/urn:li:activity:7531451982675480576/">CLI tools and hooks: technical write-up</a></div></div></details>
           </div>
         </article>
         <article class="case compact-case" id="ai-support" aria-labelledby="ai-title">
           <div class="case-copy">
             <h4 id="ai-title">AI support backend</h4>
-            <p>Built Node.js support for purchase and setup workflows.</p>
+            <p>Built a Node.js/Express RAG support backend with PostgreSQL/pgvector, streamed responses and private-chat access checks.</p>
             <aside class="case-metric" aria-label="RAG source-text preservation result"><strong>18.3%</strong><div><span>source-text loss fixed</span><small>Corrected preprocessing that stripped 557K characters before RAG indexing. Verified the rebuilt index across 46 source files.</small></div></aside>
             <ul class="case-points"><li>Combined vector and keyword retrieval with output validation and deterministic fallbacks.</li><li>Built evaluation tools to investigate retrieval, provider and answer-quality issues.</li></ul>
             <details><summary>Access, failure handling & evaluation</summary><div class="case-details"><p><strong>Implementation.</strong> Node.js/Express and PostgreSQL/pgvector, with cached context and streamed responses. Added capability discovery to keep support integrations compatible with backend features.</p><p><strong>Access and failures.</strong> Private-support integrations use wallet-signature and on-chain ownership checks. Output validation and deterministic fallbacks handle invalid model responses.</p><p><strong>Investigation.</strong> Built QA monitoring and MCP diagnostics to trace answer quality, retrieval and provider failures, track costs, and verify fixes.</p></div></details>
@@ -90,7 +92,7 @@
         </article>
       </section>
       <article class="open-source" id="geesome" aria-labelledby="geesome-title">
-        <div class="oss-copy"><p class="eyebrow">Open source / Personal project / Ongoing</p><h3 id="geesome-title">GeeSome</h3><p class="oss-subtitle">A self-hosted media & social platform.</p><p>I created GeeSome to store, organize and publish content on IPFS. It combines a TypeScript/Node.js backend, Vue interface and PostgreSQL.</p><p>GeeSome grew from an IPFS media service and ownership-gated chat I developed for property-owner communities. I built the original backend independently and continue developing the platform.</p><aside class="case-metric evidence-callout" aria-label="Public implementation evidence"><strong>Public code</strong><div><span>Backend, Vue UI & concrete PRs</span><small>Start with browser-encrypted chat attachments.</small></div></aside><div class="actions"><a class="button primary" href="https://github.com/galtproject/geesome-node">Backend on GitHub</a><a class="button secondary" href="https://github.com/galtproject/geesome-ui">Vue UI on GitHub</a></div></div>
+        <div class="oss-copy"><p class="eyebrow">Open source / Personal project / Ongoing</p><h3 id="geesome-title">GeeSome</h3><p class="oss-subtitle">A self-hosted media & social platform.</p><p>I created GeeSome to store, organize and publish content on IPFS. It combines a TypeScript/Node.js backend, Vue interface and PostgreSQL.</p><p>GeeSome grew from an IPFS media service and ownership-gated chat I developed for property-owner communities. I built the original backend independently and continue developing the platform.</p><aside class="case-metric evidence-callout" aria-label="Public implementation evidence"><strong>Public code</strong><div><span>Backend, Vue UI & concrete PRs</span></div></aside><div class="actions"><a class="button primary" href="https://github.com/galtproject/geesome-node">Backend on GitHub</a><a class="button secondary" href="https://github.com/galtproject/geesome-ui">Vue UI on GitHub</a></div></div>
         <div class="oss-evidence"><figure class="product-preview"><a href="assets/geesome-publishing-full.webp" data-image-preview aria-label="Enlarge the GeeSome publishing screenshot"><img src="assets/geesome-publishing.webp" width="1280" height="998" loading="lazy" decoding="async" alt="GeeSome Blog and Publishing interface with sections for a blog, a self-hosted website and connected social accounts."></a><figcaption>Blog &amp; publishing — blogs, self-hosted websites and social accounts. Select the image to enlarge.</figcaption></figure><p class="mini-label">Explore an implementation</p><a class="evidence-title" href="https://github.com/galtproject/geesome-ui/pull/38">Browser-encrypted chat attachments</a><p>Start with this PR: frontend state, browser-encrypted uploads, integrity validation and recovery.</p><details class="implementation-links"><summary>More public implementation details</summary><p class="project-method">I now use AI coding agents to extend the platform.</p><ul><li><a href="https://github.com/galtproject/geesome-node/pull/1678">Signed client releases & installation discovery</a></li><li><a href="https://github.com/galtproject/geesome-node/blob/master/README.MD">Deployment and API documentation</a></li></ul></details></div>
       </article>
       <p class="work-note">Some company names are withheld under NDA. GeeSome links to public implementation code.</p>
@@ -137,7 +139,7 @@
             <p class="career-contribution">Built a shared TypeScript core for wallet, transaction and contract-data handling across product frontends.</p>
             <p class="career-tech"><span class="mini-label">Stack</span> TypeScript · Node.js · Vue · Solidity</p>
 
-            <details class="career-details"><summary>Product scope</summary><div class="case-details"><p>Developed staking, vault and index contracts and combined historical-price GraphQL queries with on-chain product data.</p></div></details></div><div class="career-metrics"><aside class="case-metric career-metric"><strong>&gt;$1M</strong><div><span>in staked tokens at peak</span><small>Product scale · staking, vaults &amp; indices</small></div></aside><aside class="case-metric career-metric"><strong>5</strong><div><span>product frontends sharing one core</span><small>Wallet, transaction and contract-data handling</small></div></aside></div></div>
+            <details class="career-details"><summary>Contracts &amp; data integration</summary><div class="case-details"><p>Developed staking, vault and index contracts and combined historical-price GraphQL queries with on-chain product data.</p></div></details></div><div class="career-metrics"><aside class="case-metric career-metric"><strong>&gt;$1M</strong><div><span>in staked tokens at peak</span><small>Product scale · staking, vaults &amp; indices</small></div></aside><aside class="case-metric career-metric"><strong>5</strong><div><span>product frontends sharing one core</span><small>Wallet, transaction and contract-data handling</small></div></aside></div></div>
           </article>
         </li>
         <li class="career-item">
@@ -162,7 +164,7 @@
     </section>
     <section id="contact" class="contact wrap" aria-labelledby="contact-title"><p class="eyebrow">Get in touch</p><h2 id="contact-title">Let’s talk about your team.</h2><p>Open to Senior Full-Stack Engineer, AI Application Engineer and Developer Tools Engineer roles.</p><div id="about" class="contact-practical">Remote from Portugal · Hybrid in Porto / Lisbon</div><div class="actions"><a class="button primary" href="mailto:microwave.developer@gmail.com">Email me</a><a class="button secondary" href="https://www.linkedin.com/in/evgenii-panichev/">Connect on LinkedIn</a></div><a class="email" href="mailto:microwave.developer@gmail.com">microwave.developer@gmail.com</a></section>
   </main>
-  <footer class="footer wrap"><span>© <span id="year">2026</span> Evgenii Panichev</span><div><a href="assets/Evgenii_Panichev_CV.pdf?v=bf977f7abf21">CV (PDF)</a><a href="https://github.com/MicrowaveDev">GitHub</a><a href="https://www.linkedin.com/in/evgenii-panichev/">LinkedIn</a><a href="#main">Back to top</a></div></footer>
+  <footer class="footer wrap"><span>© <span id="year">2026</span> Evgenii Panichev</span><div><a href="assets/Evgenii_Panichev_CV.pdf?v=69f19185b1c7">CV (PDF)</a><a href="https://github.com/MicrowaveDev">GitHub</a><a href="https://www.linkedin.com/in/evgenii-panichev/">LinkedIn</a><a href="#main">Back to top</a></div></footer>
   <dialog class="image-dialog" id="image-preview" aria-labelledby="image-preview-title">
     <div class="image-dialog-toolbar"><h2 id="image-preview-title">GeeSome — Blog &amp; Publishing</h2><button class="image-dialog-close" type="button" aria-label="Close image preview" autofocus>×</button></div>
     <img class="image-dialog-image" alt="">

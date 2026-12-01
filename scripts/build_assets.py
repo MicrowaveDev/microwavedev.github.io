@@ -104,7 +104,7 @@ p('CORE SKILLS', 'section')
 p('<b>Applications:</b> TypeScript, JavaScript, React, Vue/Nuxt, Node.js, Express, REST, GraphQL, WebSocket, SSE.<br/><b>AI and data:</b> LLM APIs, RAG, PostgreSQL/pgvector, SQL, MySQL, MongoDB, Elasticsearch.<br/><b>Delivery:</b> Playwright, integration and E2E testing, Docker, Git, Python CLI tooling, requirements-based verification, coding-agent orchestration.<br/><b>Additional:</b> Solidity, ethers, Hardhat, Foundry; React Native and Java/Spring maintenance.')
 p('PROFESSIONAL EXPERIENCE', 'section')
 role('Confidential startup - Senior Full-Stack Engineer', 'October 2024 - Present | Team: 5 | Scope: 13 repositories', [
-    'Defined frontend, backend and smart-contract architecture; developed and deployed contracts, built a reusable Vue/Nuxt core and mentored a frontend developer, bringing the frontend from MVP to production readiness.',
+    'Product recorded <b>66 purchases at 1 ETH each</b> during its MVP stage. Defined frontend, backend and smart-contract architecture; developed and deployed contracts, built a reusable Vue/Nuxt core and mentored a frontend developer, bringing the frontend from MVP to production readiness.',
     'Built shared transaction and workflow recovery spanning <b>29 user-flow scenarios</b> across multichain purchases, contract setup, editing and backup import.',
     'Built a Node.js/Express AI support backend with PostgreSQL/pgvector retrieval, keyword search, caching, streaming, output validation and deterministic fallbacks.',
     'Added wallet-signature/on-chain access checks and QA/evaluation tooling. Fixed preprocessing that stripped <b>557K characters (18.3%)</b> before RAG indexing; verified the rebuilt index across <b>46 source files</b>.',
@@ -128,11 +128,11 @@ role('Confidential DeFi project - Smart Contract &amp; Full-Stack Engineer', 'Ma
 ])
 role('Confidential DeFi protocol - Smart Contract &amp; Frontend Engineer', 'October 2022 - April 2023 | Team: 4', [
     'Built staking, reward-claiming, token-locking and governance interfaces, including a React staking and voting application for an external client.',
-    'Developed and deployed staking integrations and reward-distribution contracts.'
+    'Developed and deployed staking integrations and reward-distribution contracts for a protocol with <b>$500K in staked tokens at peak</b>.'
 ])
 role('Confidential DeFi project - Smart Contract &amp; Full-Stack Engineer', 'August 2020 - September 2022 | Team: 4 | Scope: 6 repositories', [
     'Built a shared TypeScript core used across five product frontends for wallet connections, contract interactions, transaction handling and data caching.',
-    'Developed staking, vault and index contracts and Vue/TypeScript interfaces. Integrated historical-price GraphQL queries alongside on-chain product data.'
+    'Developed staking, vault and index contracts for products with <b>over $1M in staked tokens at peak</b>, plus Vue/TypeScript interfaces and historical-price GraphQL integrations.'
 ])
 role('Galt Project - Full-Stack &amp; Smart Contract Engineer', 'September 2017 - July 2020 | Team: 4 | Scope: 8 repositories', [
     'Delivered a real-estate and community-governance proof of concept. Built a Node.js/TypeScript indexing backend and optimized MySQL spatial queries.',

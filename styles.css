@@ -321,3 +321,5 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   .career-item:before { background: white; border-color: #17243a; }
   p, .product-points, .intro, .hero-stack, .eyebrow, .mini-label, .case-points, .case-details, .case-details strong, .career-date, .career-contribution, .career-company, .career-tech, .career-context, .text-link, h1 span, .contact-practical { color: #17243a !important; }
 }
+
+.implementation-label { margin: 26px 0 14px; }
