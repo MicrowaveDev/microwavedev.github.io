@@ -147,7 +147,7 @@
           <article class="career-card"><div class="career-layout"><div class="career-summary">
             <div class="career-card-heading"><h3>Full-Stack & Smart Contract Engineer</h3><p class="career-date"><time datetime="2017-09">Sep 2017</time>–<time datetime="2020-07">Jul 2020</time></p></div>
             <p class="career-company">Galt Project</p>
-            <p class="career-contribution">Developed Solidity geospatial calculations and parcel split/merge workflows, built property search and map integrations, and optimized MySQL spatial queries. Separately maintained a React Native loyalty application.</p>
+            <p class="career-contribution">Built the Vue frontend for property search and interactive maps, including map clustering, and a Node.js/TypeScript indexing backend. Developed Solidity geospatial calculations and parcel split/merge workflows and optimized MySQL spatial queries. Separately maintained a React Native loyalty application.</p>
             <p class="career-tech"><span class="mini-label">Stack</span> Solidity · Node.js · Vue · MySQL · React Native</p>
             <details class="career-details"><summary>Backend &amp; gas optimization details</summary><div class="case-details"><p><strong>Search and indexing.</strong> Built a Node.js/TypeScript indexing backend and optimized MySQL spatial queries with composite indexes and identifier-first filtering.</p><p><strong>Measurement.</strong> The historical test submitted the same latitude/longitude pair through a wrapper contract and read <code>receipt.gasUsed</code> for the transaction. The wrapper, input and build settings stayed unchanged: Solidity 0.4.24, optimizer enabled with 200 runs.</p><p><strong>Optimization.</strong> Computed square roots and trigonometric/hyperbolic terms once and reused the intermediate values across the UTM calculations, replacing repeated expensive function calls.</p><p><strong>Result.</strong> The linked January 2019 commits record 291,130 → 205,707 gas, a 29.3% reduction for that fixed input. The fee comparison assumes the same gas price.</p><div class="case-reading"><a href="https://github.com/galtproject/galtproject-core/commit/f69e01171039a95470918e9836c1de85da650a9e" target="_blank" rel="noopener noreferrer">Historical baseline: 291,130 gas</a><a href="https://github.com/galtproject/galtproject-core/commit/392f4d2b42d31ce00c8d0d62d88ec8986e0fad17" target="_blank" rel="noopener noreferrer">Historical optimized version: 205,707 gas</a></div></div></details></div><aside class="case-metric career-metric metric-reliability"><strong>~29%</strong><div><span>lower execution fee cost</span><small>Optimized Solidity coordinate conversion: 291K → 206K gas on a fixed benchmark input.</small></div></aside></div>
           </article>
@@ -156,8 +156,8 @@
           <article class="career-card">
             <div class="career-card-heading"><h3>Software Developer</h3><p class="career-date"><time datetime="2016-08">Aug 2016</time>–<time datetime="2017-08">Aug 2017</time></p></div>
             <p class="career-company">LANIT-Partner</p>
-            <p class="career-contribution">Maintained a billing application, built a D3.js dashboard and delivered customer-requested analytics changes.</p>
-            <p class="career-tech"><span class="mini-label">Stack</span> Node.js · AngularJS · D3.js · MongoDB · Elasticsearch</p>
+            <p class="career-contribution">Maintained and upgraded a Node.js/AngularJS billing application, built a D3.js dashboard and delivered customer-requested analytics changes. Also maintained and supported a legacy Java/Spring application.</p>
+            <p class="career-tech"><span class="mini-label">Stack</span> Node.js · AngularJS · D3.js · MongoDB · Elasticsearch · Java / Spring</p>
           </article>
         </li>
       </ol>
