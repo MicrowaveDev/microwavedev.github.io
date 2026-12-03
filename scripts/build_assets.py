@@ -71,11 +71,11 @@ styles = {
     'name': ParagraphStyle('name', fontName='PortfolioBold', fontSize=25, leading=29, textColor=colors.HexColor(INK), spaceAfter=7),
     'title': ParagraphStyle('title', fontName='PortfolioBold', fontSize=11, leading=16, textColor=colors.HexColor(BLUE), spaceAfter=8),
     'contact': ParagraphStyle('contact', fontName='Portfolio', fontSize=9, leading=14, textColor=colors.HexColor(MUTED), spaceAfter=4),
-    'section': ParagraphStyle('section', fontName='PortfolioBold', fontSize=11, leading=15, textColor=colors.HexColor(BLUE), spaceBefore=16, spaceAfter=8),
-    'role': ParagraphStyle('role', fontName='PortfolioBold', fontSize=10.4, leading=15, textColor=colors.HexColor(INK), spaceBefore=10, spaceAfter=3),
+    'section': ParagraphStyle('section', fontName='PortfolioBold', fontSize=11, leading=15, textColor=colors.HexColor(BLUE), spaceBefore=12, spaceAfter=5),
+    'role': ParagraphStyle('role', fontName='PortfolioBold', fontSize=10.4, leading=15, textColor=colors.HexColor(INK), spaceBefore=8, spaceAfter=3),
     'meta': ParagraphStyle('meta', fontName='Portfolio', fontSize=8.7, leading=13, textColor=colors.HexColor(MUTED), spaceAfter=7),
-    'body': ParagraphStyle('body', fontName='Portfolio', fontSize=9.6, leading=14.5, textColor=colors.HexColor(INK), spaceAfter=6),
-    'bullet': ParagraphStyle('bullet', fontName='Portfolio', fontSize=9.4, leading=14, textColor=colors.HexColor(INK), leftIndent=11, firstLineIndent=-9, spaceAfter=5),
+    'body': ParagraphStyle('body', fontName='Portfolio', fontSize=9.6, leading=14.5, textColor=colors.HexColor(INK), spaceAfter=4),
+    'bullet': ParagraphStyle('bullet', fontName='Portfolio', fontSize=9.4, leading=14, textColor=colors.HexColor(INK), leftIndent=11, firstLineIndent=-9, spaceAfter=3),
 }
 story = []
 def p(text, kind='body'):
@@ -101,17 +101,17 @@ p('<link href="mailto:microwave.developer@gmail.com">microwave.developer@gmail.c
 p('PROFILE', 'section')
 p('Senior full-stack engineer with 10+ years building web applications, backend services and developer tools. Owns full-stack architecture and delivery; builds AI support and orchestrates coding agents across the SDLC.')
 p('CORE SKILLS', 'section')
-p('<b>Applications:</b> TypeScript, JavaScript, Node.js, Express, REST, GraphQL, WebSocket, SSE.<br/><b>Primary frontend:</b> Vue/Nuxt. <b>Additional frontend experience:</b> React, React Native.<br/><b>AI and data:</b> LLM APIs, RAG, PostgreSQL/pgvector, SQL, MySQL, MongoDB, Elasticsearch.<br/><b>Testing and delivery:</b> Playwright, integration/E2E testing, CI/CD (GitHub Actions), Docker, Git.<br/><b>Engineering tools:</b> Python CLI tooling, requirements-based verification, coding-agent orchestration.<br/><b>Additional:</b> Solidity, ethers, Hardhat, Foundry; Java/Spring maintenance.')
+p('<b>Applications:</b> TypeScript, JavaScript, Node.js, Express, REST, GraphQL, WebSocket, SSE.<br/><b>Primary frontend:</b> Vue/Nuxt. <b>Additional frontend experience:</b> React, React Native.<br/><b>AI and data:</b> LLM APIs, RAG, PostgreSQL/pgvector, SQL, MySQL, MongoDB, Elasticsearch.<br/><b>Testing and delivery:</b> Playwright, integration/E2E testing, CI/CD (GitHub Actions), Docker, Git.<br/><b>Engineering tools:</b> Claude Code, Codex, Python CLI tooling, requirements-based verification.<br/><b>Additional:</b> Solidity, ethers, Hardhat, Foundry; Java/Spring maintenance.')
 p('PROFESSIONAL EXPERIENCE', 'section')
 role('Confidential startup - Senior Full-Stack Engineer', 'October 2024 - Present | Team: 5 | Scope: 13 repositories', [
     'Defined architecture for crypto inheritance and asset recovery; developed and deployed smart contracts, built a shared Vue/Nuxt core and mentored a frontend developer, taking the frontend from MVP to production readiness. MVP recorded <b>66 purchases at 1 ETH each</b>.',
     'Built shared transaction and workflow recovery spanning <b>29 user-flow scenarios</b> across multichain purchases, contract setup, editing and backup import.',
     'Built context-aware support for purchase and contract-setup workflows, connecting the current screen to a Node.js/Express RAG backend with PostgreSQL/pgvector, streaming, output validation and deterministic fallbacks.',
-    'Added wallet-signature/on-chain access checks and QA/evaluation tooling. Fixed preprocessing that stripped <b>557K characters (18.3%)</b> before RAG indexing; verified the rebuilt index across <b>46 source files</b>.',
+    'Added wallet-signature/on-chain access checks and used LLM-as-a-judge to review support conversations against source evidence. Fixed preprocessing that stripped <b>557K characters (18.3%)</b> before RAG indexing; verified the rebuilt index across <b>46 source files</b>.',
     'Optimized Nuxt startup and route preloading: reduced the startup bundle by <b>51% before gzip</b> and contract-details opening time by <b>80-86%</b> in controlled browser benchmarks.',
     'Implemented transactional cache publication using serializable isolation, row-level locking and revision checks.',
-    'Formalized <link href="https://www.linkedin.com/feed/update/urn:li:activity:7528607049878884352/" color="#2446e8"><b>219 requirements and linked 964 rules to automated tests</b></link> (92.5% of detailed rules) for regression checks on AI-agent changes. Optimized and parallelized a Playwright suite, reducing runtime by <b>around 70%</b>.',
-    'Built focused-context CLI tools and hooks with estimated input-token savings of around 80%.'
+    'Formalized <link href="https://www.linkedin.com/feed/update/urn:li:activity:7528607049878884352/" color="#2446e8"><b>219 requirements and linked 964 rules to automated tests</b></link> (92.5% of detailed rules) for regression checks on changes made by coding agents. Optimized and parallelized a Playwright suite, reducing runtime by <b>around 70%</b>.',
+    'Integrated Claude Code and Codex into multi-repository planning, implementation, automated testing and review. Built focused-context CLI tools and hooks with estimated input-token savings of around 80%.'
 ])
 p('OPEN-SOURCE PROJECT', 'section')
 role('GeeSome - Creator &amp; Full-Stack Developer', 'Personal project | Ongoing | <link href="https://github.com/galtproject/geesome-node" color="#2446e8">Backend</link> | <link href="https://github.com/galtproject/geesome-ui" color="#2446e8">Frontend</link> | <link href="https://github.com/galtproject/geesome-node/pull/1313" color="#2446e8">Agent API PR</link>', [

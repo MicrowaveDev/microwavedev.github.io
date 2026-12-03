@@ -41,3 +41,7 @@ To refresh only the sharing cover, run `python3 scripts/build_assets.py --cover-
 The page provides Open Graph metadata and a PNG cover for link previews.
 
 The 29-scenario recovery scope comprises 18 purchase/setup, 8 contract-editing, and 3 related scenarios mapped across requirements and unit/browser tests; it is not a claim that 29 independent E2E tests passed. RAG source-text preservation refers to a 46-file corpus, distinct from later 55-document chunking measurements.
+
+## Content revision - 3 December 2026
+
+Selected-work copy now names Claude Code/Codex development workflows and source-grounded LLM-as-a-judge support review. Evaluation details distinguish live models with simulated users from production customer monitoring. Requirements/test metrics describe changes made by coding agents. The separately generated public CV carries the same updates, retains anonymized project names and omits the phone number. Regenerate it with `python3 scripts/build_assets.py`, check both pages and refresh all three PDF cache hashes in `index.html`.
