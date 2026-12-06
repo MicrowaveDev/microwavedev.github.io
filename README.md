@@ -4,7 +4,9 @@ Personal portfolio at https://microwavedev.github.io/.
 
 A dependency-free static site: edit `index.html`, `styles.css`, and `script.js`. No build step, analytics, tracking, cookies, or external runtime dependencies.
 
-The page leads with role and work arrangements, then selected work and a compact career timeline. Each selected-work case has its own card and a result or public-evidence callout. Selected work leads with transaction and workflow recovery spanning 29 user-flow scenarios, followed by verification and AI support under the current role, then GeeSome as a personal open-source project. Previous-engagement metrics and engineering details live in their corresponding career cards. Preserve those distinctions when editing.
+The page leads with role and work arrangements, then selected work and a compact career timeline. Each selected-work case has its own card and a result or public-evidence callout. Selected work includes transaction and workflow recovery spanning 29 user-flow scenarios, verification and AI support under the current role, followed by a personal-project carousel with GeeSome and Wave Generator. Previous-engagement metrics and engineering details live in their corresponding career cards. Preserve those distinctions when editing.
+
+Personal projects use manual navigation: named project buttons, previous/next arrows, keyboard arrows while a navigation control is focused, and horizontal touch gestures. There is no autoplay. Without JavaScript, and when printing, both project cards remain visible. Project hashes (`#geesome`, `#wave-generator`) select the corresponding card. Both screenshots open in the existing image dialog.
 
 The stylesheet and script URLs in `index.html` use the first 12 characters of each file's SHA-256 as the `v` query parameter. Update the matching value after changing either file so returning visitors receive the current layout and behavior after publication.
 
@@ -24,6 +26,7 @@ GitHub Pages publishes the `main` branch from `/` (repository root). A push to `
 - `assets/logo-preview.png`: transparent PNG rendering for the generated social cover.
 - `assets/social-preview.png`: 1200 × 630 social-sharing cover.
 - `assets/Evgenii_Panichev_CV.pdf`: public, anonymized CV without a phone number.
+- `assets/wave-generator.webp` and `assets/wave-generator-full.webp`: 1280 × 659 preview and 1920 × 988 full-size Generation Studio screenshot, sourced from the creator's LinkedIn project media.
 - `scripts/build_assets.py`: reproducible asset generation; requires Python, Pillow and ReportLab. It uses macOS Arial by default; pass `--font-dir` for an alternative folder containing `Arial.ttf` and `Arial Bold.ttf`.
 
 The graphite and muted lavender theme uses self-hosted JetBrains Mono and Press Start 2P fonts, distributed under the SIL Open Font License (licenses in `assets/`).
