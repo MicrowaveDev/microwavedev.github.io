@@ -34,7 +34,7 @@
       <div class="hero-copy">
         <p class="eyebrow">10+ years building software</p>
         <h1 id="hero-title">Senior Full-Stack <br><span>Engineer.</span></h1>
-        <p class="intro">I build full-stack products, with a current focus on <strong>agentic software development</strong>. I orchestrate coding agents across planning, implementation and testing, and build tools to verify their changes. My experience spans consumer-facing financial products, AI applications and developer tools.</p>
+        <p class="intro">I build full-stack products, with a current focus on <strong>agentic software development</strong>. I orchestrate coding agents across planning, implementation and testing, and build tools to verify their changes. My experience spans AI applications, developer tools and blockchain products. I’ve built multichain transaction recovery and crypto payment reconciliation.</p>
         <p class="hero-stack">TypeScript · Node.js · Python · Vue / Nuxt · React · PostgreSQL</p>
         <div class="actions"><a class="button primary" href="#work">Explore selected work</a><a class="button secondary" href="assets/Evgenii_Panichev_CV.pdf?v=4b23dac08dbe" download>Download CV <span class="file-type">PDF</span></a></div>
         <a class="text-link public-code-link" href="#geesome">Review public code: GeeSome →</a>
@@ -52,7 +52,7 @@
     </section>
     <section id="work" class="work wrap" aria-labelledby="work-title">
       <div class="section-heading work-heading"><h2 id="work-title">Selected work</h2></div>
-      <section class="current-work" aria-labelledby="current-title">
+      <div class="current-work">
         <header class="current-header">
           <h3 id="current-title">Full-stack product delivery</h3>
           <p class="engagement-meta">Current role · Confidential startup · Oct 2024–Present · Team of 5</p>
@@ -74,6 +74,13 @@
             <details><summary>Recovery mechanisms & scenario scope</summary><div class="case-details"><p><strong>How it works.</strong> The shared layer restores unsigned drafts, resumes tracking saved transaction hashes, matches pending or mined transactions to the original wallet request, and checks on-chain outcomes for supported operations.</p><p><strong>Scope.</strong> 18 purchase and setup scenarios, 8 contract-editing scenarios, and 3 related timeout-update and backup-import scenarios. The count maps distinct user actions and contexts across requirements and unit/browser tests; it does not mean 29 independently verified passing E2E tests.</p><p><strong>Cross-chain recovery.</strong> Preserved progress across five Ethereum-to-Arbitrum checkpoints and reconciled existing transactions after reload to avoid automatic duplicate submissions.</p></div></details>
           </div>
         </article>
+        <article class="case compact-case" id="crypto-payments" aria-labelledby="crypto-payments-title">
+          <div class="case-copy">
+            <h4 id="crypto-payments-title">Crypto payments for paid memberships</h4>
+            <p class="mini-label">Wave Generator · Personal project</p>
+            <p>I built a crypto payment flow for paid access to exclusive content. The flow used invoices in token atomic units, reconciled incoming payments against invoices, and prevented access from being granted twice for the same payment.</p>
+          </div>
+        </article>
         <article class="case compact-case" id="agent-workflows" aria-labelledby="agent-title">
           <div class="case-copy">
             <h4 id="agent-title">Coding-agent workflows &amp; verification</h4>
@@ -92,7 +99,7 @@
             <details><summary>Access, failure handling & evaluation</summary><div class="case-details"><p><strong>Implementation.</strong> Node.js/Express and PostgreSQL/pgvector, with cached context and streamed responses. Added capability discovery to keep support integrations compatible with backend features.</p><p><strong>Access and failures.</strong> Private-support integrations use wallet-signature and on-chain ownership checks. Output validation and deterministic fallbacks handle invalid model responses.</p><p><strong>Investigation.</strong> Built QA monitoring and MCP diagnostics to trace answer quality, retrieval and provider failures, track costs, and verify fixes.</p><p><strong>Evaluation.</strong> Sessions used live models and simulated users. LLM-agent review checked the dialogue against source evidence, including incomplete answers and broken follow-ups.</p></div></details>
           </div>
         </article>
-      </section>
+      </div>
       <section class="personal-projects" aria-labelledby="personal-projects-title" data-project-carousel>
         <div class="project-carousel-heading"><div><p class="eyebrow">Built independently</p><h3 id="personal-projects-title">Personal projects</h3></div>
           <div class="project-controls" hidden>
