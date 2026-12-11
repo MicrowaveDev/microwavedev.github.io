@@ -1,27 +1,4 @@
-@font-face {
-  font-family: "JetBrains Mono";
-  src: url("assets/JetBrainsMono.ttf") format("truetype");
-  font-weight: 100 800;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Press Start 2P";
-  src: url("assets/PressStart2P.ttf") format("truetype");
-  font-display: swap;
-}
 :root {
-  --ink: #f5f2f8;
-  --body: #c8c3d0;
-  --muted: #aaa5b3;
-  --accent: #b9a2d8;
-  --line: #36303f;
-  --surface: #19171f;
-  --max: 1200px;
-  color-scheme: dark;
-  font-family: "JetBrains Mono", monospace;
-  color: var(--ink);
-  background: #101014;
-  font-synthesis: none;
   scroll-behavior: smooth;
   scroll-padding-top: 28px;
 }
@@ -365,3 +342,108 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
 .startup-metrics .case-metric { display: block; min-width: 0; margin: 0; }
 .startup-metrics .case-metric > strong { display: block; font-size: 30px; margin-bottom: 10px; white-space: nowrap; }
 @media (max-width: 700px) { .startup-metrics { grid-template-columns: 1fr; } }
+
+.blog-preview:has(geesome-slot) { display: none; }
+.blog-preview {
+  --blog-space: clamp(44px, 7vw, 88px);
+  position: relative;
+  padding-block: var(--blog-space);
+  border-top: 1px solid var(--line);
+}
+.blog-preview h2 { margin: 0 0 24px; padding-inline-end: 106px; }
+.blog-preview .geesome-latest-track {
+  grid-auto-columns: calc((100% - 18px) / 2);
+  gap: 18px;
+  padding: 0 0 12px;
+  scrollbar-color: #675475 var(--surface);
+}
+.blog-preview .geesome-latest-card {
+  display: flex;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--surface);
+  transition: border-color .2s ease, background-color .2s ease;
+}
+.blog-preview .geesome-latest-card:hover, .blog-preview .geesome-latest-card:focus-within {
+  border-color: var(--accent);
+  background: #211b2a;
+}
+.blog-preview .geesome-latest-card a {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: clamp(16px, 2.5vw, 27px);
+}
+.blog-preview .geesome-latest-card a:focus-visible { outline-offset: -3px; }
+.blog-preview .geesome-latest-card img {
+  display: block;
+  aspect-ratio: 16 / 8;
+  object-fit: cover;
+  object-position: top;
+  border: 1px solid var(--line);
+  background: var(--canvas);
+}
+.blog-preview .geesome-latest-card h3 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  margin: 0;
+  font-size: clamp(16px, 2.2vw, 24px);
+  line-height: 1.4;
+}
+.blog-preview .geesome-latest-card p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  margin: 0;
+  color: var(--body);
+  font-size: 13px;
+  line-height: 1.65;
+}
+.blog-preview .geesome-latest-controls:not([hidden]) {
+  position: absolute;
+  inset-block-start: var(--blog-space);
+  inset-inline-end: 36px;
+  display: flex;
+  gap: 8px;
+  margin: 0;
+}
+.blog-preview .geesome-latest-controls button {
+  min-width: 44px;
+  min-height: 44px;
+  margin: 0;
+  border-color: #675475;
+  border-radius: 0;
+  color: var(--accent);
+  background: var(--surface);
+  font: inherit;
+}
+.blog-preview .geesome-latest-controls button:hover { color: var(--ink); border-color: var(--accent); }
+.blog-preview .geesome-latest-controls button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.blog-preview .geesome-all-posts { margin: 14px 0 0; color: var(--accent); font-size: 13px; }
+.blog-preview .geesome-all-posts::after { content: " →"; }
+@media (max-width: 700px) {
+  .blog-preview .geesome-latest-track { grid-auto-columns: 100%; }
+  .blog-preview .geesome-latest-controls:not([hidden]) { inset-inline-end: 20px; }
+}
+@media (min-width: 701px) {
+  .blog-preview .geesome-latest-card a:has(img) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(100px, 36%);
+    grid-template-rows: auto 1fr;
+    column-gap: clamp(12px, 2vw, 22px);
+  }
+  .blog-preview .geesome-latest-card img {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    aspect-ratio: 1.25;
+  }
+}
+@media print {
+  .blog-preview { display: none; }
+}

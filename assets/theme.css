@@ -1,0 +1,28 @@
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../assets/JetBrainsMono.ttf") format("truetype");
+  font-weight: 100 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Press Start 2P";
+  src: url("../assets/PressStart2P.ttf") format("truetype");
+  font-display: swap;
+}
+
+:root {
+  --ink: #f5f2f8;
+  --body: #c8c3d0;
+  --muted: #aaa5b3;
+  --accent: #b9a2d8;
+  --line: #36303f;
+  --surface: #19171f;
+  --canvas: #101014;
+  --max: 1200px;
+  color-scheme: dark;
+  font-family: "JetBrains Mono", monospace;
+  color: var(--ink);
+  background: var(--canvas);
+  font-synthesis: none;
+}

@@ -1,0 +1,145 @@
+/* Published after the GeeSome stylesheet, with theme.css prepended. */
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  color: var(--body);
+  background: var(--canvas);
+  background-image: linear-gradient(#b9a2d806 1px, transparent 1px), linear-gradient(90deg, #b9a2d806 1px, transparent 1px);
+  background-size: 48px 48px;
+  font: 400 16px/1.7 "JetBrains Mono", monospace;
+}
+
+a { color: var(--accent); text-underline-offset: .22em; }
+a:hover { color: var(--ink); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+.content-wrapper {
+  width: 100%;
+  max-width: var(--max);
+  min-height: 100vh;
+  margin-inline: auto;
+  padding: 0 clamp(18px, 4vw, 48px) 72px;
+}
+
+.content-wrapper .content-info {
+  position: static;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 20px;
+  padding-block: 24px;
+  margin: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.content-info .site-info {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  column-gap: 16px;
+  align-items: center;
+}
+
+.content-info .site-info::before {
+  content: "";
+  grid-row: span 2;
+  width: 44px;
+  height: 44px;
+  background: center / contain no-repeat url("../assets/logo.svg");
+}
+
+.content-info .site-info .avatar-row .title .main-title {
+  color: var(--ink);
+  font-size: clamp(14px, 2.3vw, 19px);
+  font-weight: 750;
+}
+
+.content-info .site-info .avatar-row .title .sub-title { display: none; }
+.content-info .site-info .description-row {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+.content-info .powered { margin: 0; color: var(--muted); opacity: 1; font-size: 11px; white-space: nowrap; }
+.content-info .powered a { color: var(--accent); }
+
+.content-data { width: 100%; max-width: 840px; margin-inline: auto; }
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 28px 0;
+  padding: 0;
+  background: transparent;
+}
+.tabs a {
+  position: static;
+  margin: 0;
+  padding: 7px 12px;
+  border: 1px solid var(--line);
+  color: var(--accent);
+  background: var(--surface);
+  font-size: 12px;
+  text-decoration: none;
+}
+.tabs a::before, .tabs a::after { display: none; }
+.tabs > a:first-child { padding-inline-start: 12px; }
+.tabs a:hover { color: var(--ink); border-color: var(--accent); }
+
+.ui-posts { display: grid; gap: 14px; }
+.ui-posts > .ui-post, .vuepress-blog-theme-content {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: clamp(18px, 4vw, 34px);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: none;
+}
+.ui-posts > .ui-post:last-child { border-bottom: 1px solid var(--line); }
+.ui-post .post-date { display: inline-block; margin-bottom: 8px; color: var(--accent); font-size: 11px; }
+.ui-post .post-intro { margin: 0 0 12px; color: var(--body); overflow-wrap: anywhere; }
+.ui-post .post-intro.title { color: var(--ink); font-size: clamp(16px, 2.5vw, 23px); font-weight: 700; line-height: 1.45; }
+
+.ui-posts .post-image, .post-page-content img, .post-page-content video {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: none;
+  height: auto;
+  margin-top: 16px;
+  border: 1px solid var(--line);
+}
+.ui-posts .post-image { max-height: 360px; }
+
+.vuepress-blog-theme-content { font-family: inherit; }
+.vuepress-blog-theme-content h1 {
+  margin: 0 0 20px;
+  color: var(--ink);
+  font: 700 clamp(24px, 4.5vw, 40px)/1.25 "JetBrains Mono", monospace;
+  letter-spacing: -.035em;
+  overflow-wrap: anywhere;
+}
+.post-page-content { overflow-wrap: anywhere; }
+
+.pagination { display: flex; gap: 8px; padding: 0; margin-top: 24px; }
+.pagination:has(> span:only-child) { display: none; }
+.pagination a {
+  display: grid;
+  place-items: center;
+  min-width: 42px;
+  min-height: 42px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--accent);
+  text-decoration: none;
+}
+.pagination a.current { border-color: var(--accent); color: var(--ink); background: #2b2335; }
+.pagination a:hover { border-color: var(--accent); }
+
+@media (max-width: 700px) {
+  .content-wrapper .content-info { align-items: flex-start; flex-direction: column; gap: 8px; padding-block: 18px; }
+  .content-info .powered { margin-left: 60px; }
+  .tabs { margin-block: 20px; }
+}
