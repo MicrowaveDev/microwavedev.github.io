@@ -21,7 +21,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   max-width: var(--max);
   min-height: 100vh;
   margin-inline: auto;
-  padding: 0 clamp(18px, 4vw, 48px) 72px;
+  padding: 0 36px 72px;
 }
 
 .content-wrapper::before {
@@ -53,6 +53,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   color: var(--ink);
   font-size: 14px;
   font-weight: 700;
+  line-height: normal;
+  letter-spacing: -.4px;
 }
 
 .content-info .site-info .avatar-row .title .sub-title,
@@ -68,13 +70,18 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 }
 
 .tabs {
+  --menu-font-size: 13px;
   grid-area: nav;
   display: flex;
   align-items: center;
   gap: 26px;
   margin: 0;
   padding: 0;
+  color: var(--muted);
   background: transparent;
+  font-size: var(--menu-font-size);
+  font-weight: 500;
+  line-height: normal;
 }
 .tabs > a,
 .tabs > a:first-child {
@@ -84,12 +91,11 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   min-height: 44px;
   margin: 0;
   padding: 0;
-  color: var(--muted);
-  font-size: 13px;
-  font-weight: 500;
+  color: inherit;
   text-decoration: none;
 }
-.tabs a:hover { color: var(--ink); }
+.tabs a:hover { color: var(--accent); }
+.tabs a:focus-visible { outline-width: 3px; outline-offset: 5px; }
 .tabs a::before, .tabs a::after { display: none; }
 
 /* The stock feed template supplies its own label. Give the themed link the same
@@ -97,12 +103,11 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .tabs > a:last-child {
   content: "Blog" / "Blog";
   font-size: 0;
-  color: var(--accent);
 }
 .tabs > a:last-child::before {
   display: inline;
   content: "Blog" / "";
-  font-size: 13px;
+  font-size: var(--menu-font-size);
 }
 
 .ui-posts { display: grid; gap: 14px; }
@@ -156,13 +161,27 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .pagination a.current { border-color: var(--accent); color: var(--ink); background: #2b2335; }
 .pagination a:hover { border-color: var(--accent); }
 
-@media (max-width: 700px) {
+@media (max-width: 800px) {
   .content-wrapper {
     grid-template: "brand" auto "nav" auto "posts" 1fr / minmax(0, 1fr);
+    padding-inline: 25px;
   }
   .content-wrapper::before { grid-area: 2 / 1 / 3 / -1; }
-  .content-info .site-info { padding-top: 12px; }
-  .content-info .site-info::before { width: 44px; height: 44px; }
-  .tabs { gap: 22px; }
+  .content-info .site-info { padding-top: 22px; }
+  .tabs {
+    justify-content: space-between;
+    gap: 16px;
+    margin-block: 7px 9px;
+  }
   .content-data > :not(.tabs) { margin-top: 20px; }
+}
+
+@media (max-width: 480px) {
+  .content-wrapper { padding-inline: 20px; }
+  .content-info .site-info::before { width: 48px; height: 48px; }
+  .content-info .site-info .avatar-row .title .main-title { font-size: 12px; }
+  .tabs {
+    --menu-font-size: 12px;
+    gap: 14px;
+  }
 }
