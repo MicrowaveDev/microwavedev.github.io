@@ -8,7 +8,7 @@ The page leads with role and work arrangements, then selected work and a compact
 
 Personal projects use manual navigation: named project buttons, previous/next arrows, keyboard arrows while a navigation control is focused, and horizontal touch gestures. There is no autoplay. Without JavaScript, and when printing, both project cards remain visible. Project hashes (`#geesome`, `#wave-generator`) select the corresponding card. Both screenshots open in the existing image dialog.
 
-The stylesheet and script URLs in `index.html` use the first 12 characters of each file's SHA-256 as the `v` query parameter. Update the matching value after changing either file so returning visitors receive the current layout and behavior after publication.
+The stylesheet and script URLs in `index.html` use the first 12 characters of each file's SHA-256 as the `v` query parameter. Update the matching value after changing a linked file.
 
 Scroll reveals use IntersectionObserver as progressive enhancement. Initial visible content stays readable, each later block reveals once, and reduced-motion preferences, keyboard focus and printing preserve access to the content.
 
@@ -19,6 +19,13 @@ Run `python3 -m http.server 8080` from this directory, then visit http://localho
 ## Publishing
 
 GitHub Pages publishes the `main` branch from `/` (repository root). A push to `main` updates the website.
+
+For the GeeSome build, publish the static files and the `assets/` directory with
+`index.html` at the bundle root. The `posts` slot is filled on publication.
+Send `assets/theme.css` followed by `assets/geesome-blog.css` as the
+`options.stylesCss` value so the generated blog and articles share the
+portfolio palette and local fonts. The post section stays hidden on the
+standalone portfolio until the slot is filled.
 
 ## Assets
 
