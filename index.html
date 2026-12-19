@@ -21,7 +21,7 @@
   <link rel="alternate icon" href="favicon.ico?v=8f072a86129c" sizes="any">
   <link rel="preload" href="assets/JetBrainsMono.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="assets/theme.css?v=6baa15839ce9">
-  <link rel="stylesheet" href="styles.css?v=d24b7195d6e3">
+  <link rel="stylesheet" href="styles.css?v=b66809d7e831">
   <script src="script.js?v=0980c53685eb" defer></script>
 </head>
 <body>
@@ -66,6 +66,32 @@
             <details class="role-decision"><summary>Nuxt startup, asset delivery &amp; benchmarks</summary><div class="case-details"><p><strong>Build and loading.</strong> The Nuxt module follows static imports for startup routes in the build manifest and adds JS/CSS preload hints through Nitro. Deferred heavy SDKs, dialogs and tutorial data to reduce the startup bundle.</p><p><strong>Bundle size.</strong> The startup bundle fell from 4.15 to 2.03 MB before gzip. The gzip-compressed size fell from approximately 0.83 to 0.62 MB, around 25%.</p><p><strong>Asset delivery.</strong> Kept site publishing on IPFS and moved JS/CSS delivery to Cloudflare R2. A separate cold-browser A/B from Lisbon measured 4.4 → 1.7 seconds to the first screen. This delivery comparison and the bundle-size comparison are separate measurements.</p><h5>Contract-details preloading: 80–86% less waiting</h5><p><strong>Measurement.</strong> Measured the time from clicking a contract to the details interface appearing: 894–960 ms before optimization and 131–189 ms after code and localization preloading.</p><p><strong>Conditions.</strong> Four language/screen combinations used test data and a controlled delay in localization loading. The 80–86% range reflects those combinations. Localization requests after the click fell from 5–10 to zero.</p></div></details>
           <details class="role-decision"><summary>Backend consistency &amp; data integration</summary><div class="case-details"><p><strong>Cache publication.</strong> To prevent conflicting cache updates, I implemented transactional cache publication with serializable isolation, row-level locking and revision checks.</p><p><strong>Role-specific data.</strong> Integrated SubQuery GraphQL APIs for role-specific application data.</p></div></details>
         </header>
+        <article class="case compact-case" id="ai-support" aria-labelledby="ai-title">
+          <div class="case-copy">
+            <h4 id="ai-title">AI customer support system</h4>
+            <p>I built and own the AI support system for our paying customers, from architecture and implementation to model selection and quality evaluation. The assistant uses product documentation and the customer’s current screen to guide them through tasks like setting up a contract.</p>
+            <div class="case-metrics support-metrics">
+              <aside class="case-metric"><strong>129</strong><div><span>Question families</span></div></aside>
+              <aside class="case-metric"><strong>60% lower</strong><div><span>Input token price</span></div></aside>
+              <aside class="case-metric"><strong>75% lower</strong><div><span>Output token price</span></div></aside>
+            </div>
+            <p class="project-method">Token prices compare the selected response model with the previous model at the time of evaluation.</p>
+            <ul class="case-points">
+              <li>Mapped 314 transitions between questions and built a reference set of 503 answers across English and Russian.</li>
+              <li>Compared eight models for FAQ selection. Only two met the quality threshold.</li>
+              <li>Evaluated response quality, latency and cost in separate trials. Used blind reviews and LLM judges to check factual accuracy, completeness and follow-up answers.</li>
+            </ul>
+            <details><summary>Architecture, model evaluation &amp; safety</summary>
+              <div class="case-details">
+                <p><strong>Retrieval.</strong> I built a Node.js/Express backend with PostgreSQL and pgvector, combining keyword and vector search with streamed responses. I fixed a preprocessing bug that removed 18.3% of the source text before RAG indexing and verified the rebuilt index across 46 files.</p>
+                <p><strong>Evaluation.</strong> I tested live models with simulated users and checked multi-turn conversations against source material. I evaluated question classification, FAQ selection and response generation separately.</p>
+                <p><strong>Pricing.</strong> Per million tokens, the input price fell from $0.25 to $0.10 and the output price from $2.00 to $0.50.</p>
+                <p><strong>Safety and access.</strong> The test suite includes 134 prompt injection cases. Private support uses wallet signatures and on-chain ownership checks. Output validation triggers deterministic fallbacks for invalid responses.</p>
+                <p><strong>Diagnostics.</strong> I built an MCP server and agent workflows to investigate retrieval and provider failures, trace them to conversation evidence and verify fixes.</p>
+              </div>
+            </details>
+          </div>
+        </article>
         <article class="case compact-case" id="product-workflows" aria-labelledby="product-title">
           <div class="case-copy">
             <h4 id="product-title">Transaction &amp; workflow recovery</h4>
@@ -75,13 +101,6 @@
             <details><summary>Recovery mechanisms & scenario scope</summary><div class="case-details"><p><strong>How it works.</strong> The shared layer restores unsigned drafts, resumes tracking saved transaction hashes, matches pending or mined transactions to the original wallet request, and checks on-chain outcomes for supported operations.</p><p><strong>Scope.</strong> 18 purchase and setup scenarios, 8 contract-editing scenarios, and 3 related timeout-update and backup-import scenarios. The count maps distinct user actions and contexts across requirements and unit/browser tests; it does not mean 29 independently verified passing E2E tests.</p><p><strong>Cross-chain recovery.</strong> Preserved progress across five Ethereum-to-Arbitrum checkpoints and reconciled existing transactions after reload to avoid automatic duplicate submissions.</p></div></details>
           </div>
         </article>
-        <article class="case compact-case" id="crypto-payments" aria-labelledby="crypto-payments-title">
-          <div class="case-copy">
-            <h4 id="crypto-payments-title">Crypto payments for paid memberships</h4>
-            <p class="mini-label">Wave Generator · Personal project</p>
-            <p>I built a crypto payment flow for paid access to exclusive content. The flow used invoices in token atomic units, reconciled incoming payments against invoices, and prevented access from being granted twice for the same payment.</p>
-          </div>
-        </article>
         <article class="case compact-case" id="agent-workflows" aria-labelledby="agent-title">
           <div class="case-copy">
             <h4 id="agent-title">Coding-agent workflows &amp; verification</h4>
@@ -89,15 +108,6 @@
             <aside class="case-metric" aria-label="Playwright runtime result"><strong>~70%</strong><div><span>less runtime for one Playwright suite</span><small>After optimization and parallelization</small></div></aside>
             <ul class="case-points"><li>Linked requirements and code changes to fresh E2E checks; built focused-context CLI tools and hooks.</li></ul>
             <details><summary>Verification & implementation notes</summary><div class="case-details"><p><strong>The decision.</strong> Selected E2E checks from change impact and requirement bindings. Verification fingerprints guard against reusing stale evidence after a change.</p><p><strong>Scope of the result.</strong> The runtime reduction applies to one optimized and parallelized Playwright suite.</p><p><strong>Supporting tools.</strong> Built focused-context CLI tools and hooks with estimated input-token savings of around 80%. Also built React tools for team reports and agent-log exploration, and a GitHub Projects planner with human review.</p><p><strong>Delivery.</strong> Used CI/CD with GitHub Actions.</p><div class="case-reading"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528607049878884352/" target="_blank" rel="noopener noreferrer">Requirements-based verification: technical write-up</a><a href="https://www.linkedin.com/feed/update/urn:li:activity:7531451982675480576/" target="_blank" rel="noopener noreferrer">CLI tools and hooks: technical write-up</a></div></div></details>
-          </div>
-        </article>
-        <article class="case compact-case" id="ai-support" aria-labelledby="ai-title">
-          <div class="case-copy">
-            <h4 id="ai-title">AI support backend</h4>
-            <p>Built a Node.js/Express RAG support backend with PostgreSQL/pgvector, streamed responses and private-chat access checks.</p>
-            <aside class="case-metric" aria-label="RAG source-text preservation result"><strong>18.3%</strong><div><span>source-text loss fixed</span><small>Corrected preprocessing that stripped 557K characters before RAG indexing. Verified the rebuilt index across 46 source files.</small></div></aside>
-            <ul class="case-points"><li>Combined vector and keyword retrieval with output validation and deterministic fallbacks.</li><li>Used LLM-as-a-judge to review multi-turn support conversations against source evidence for relevance, completeness and continuity.</li></ul>
-            <details><summary>Access, failure handling & evaluation</summary><div class="case-details"><p><strong>Implementation.</strong> Node.js/Express and PostgreSQL/pgvector, with cached context and streamed responses. Added capability discovery to keep support integrations compatible with backend features.</p><p><strong>Access and failures.</strong> Private-support integrations use wallet-signature and on-chain ownership checks. Output validation and deterministic fallbacks handle invalid model responses.</p><p><strong>Investigation.</strong> Built QA monitoring and MCP diagnostics to trace answer quality, retrieval and provider failures, track costs, and verify fixes.</p><p><strong>Evaluation.</strong> Sessions used live models and simulated users. LLM-agent review checked the dialogue against source evidence, including incomplete answers and broken follow-ups.</p></div></details>
           </div>
         </article>
       </div>
@@ -132,7 +142,7 @@
             <figure class="product-preview"><a href="assets/wave-generator-full.webp" data-image-preview data-preview-title="Wave Generator — Generation Studio" aria-label="Enlarge the Wave Generator screenshot" target="_blank" rel="noopener noreferrer"><img src="assets/wave-generator.webp" width="1280" height="659" loading="lazy" decoding="async" alt="Wave Generator Generation Studio with model and LoRA selection, reusable prompt components and a completed GPU generation queue."></a><figcaption>Generation Studio — scene configuration, reusable prompts and a completed GPU workflow. Select the image to enlarge.</figcaption></figure>
             <p class="mini-label">From configuration to generation</p>
             <p>Built a shared model and LoRA catalog, automated adapter installation with validation and readiness checks, and added telemetry across startup, model preparation and inference.</p>
-            <details class="implementation-links"><summary>Agent CLI &amp; recovery details</summary><p>In a recorded 20-scene workflow, the agent saved and compiled all requested scenes from a single user request, without further intervention.</p><p>Transactional job claiming, time-limited worker ownership and idempotent submission support concurrent generation and restart recovery.</p></details>
+            <details class="implementation-links"><summary>Agent CLI, recovery &amp; payments</summary><p>In a recorded 20-scene workflow, the agent saved and compiled all requested scenes from a single user request, without further intervention.</p><p>Transactional job claiming, time-limited worker ownership and idempotent submission support concurrent generation and restart recovery.</p><p><strong>Paid memberships.</strong> I built crypto payments for exclusive content, matched incoming payments to invoices and prevented a single payment from granting access twice.</p></details>
           </div>
         </article>
         </div>

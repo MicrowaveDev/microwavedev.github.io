@@ -338,10 +338,13 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
 }
 
 
-.startup-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0; }
-.startup-metrics .case-metric { display: block; min-width: 0; margin: 0; }
-.startup-metrics .case-metric > strong { display: block; font-size: 30px; margin-bottom: 10px; white-space: nowrap; }
-@media (max-width: 700px) { .startup-metrics { grid-template-columns: 1fr; } }
+.startup-metrics, .case-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0; }
+.startup-metrics .case-metric, .case-metrics .case-metric { display: block; min-width: 0; margin: 0; }
+.startup-metrics .case-metric > strong, .case-metrics .case-metric > strong { display: block; font-size: 30px; margin-bottom: 10px; }
+.support-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (min-width: 701px) and (max-width: 767px) { .support-metrics .case-metric > strong { font-size: 25px; } }
+.startup-metrics .case-metric > strong { white-space: nowrap; }
+@media (max-width: 700px) { .startup-metrics, .case-metrics { grid-template-columns: 1fr; } }
 
 .blog-preview:has(geesome-slot) { display: none; }
 .blog-preview {
