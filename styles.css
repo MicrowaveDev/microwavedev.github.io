@@ -185,6 +185,9 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
 .contact > p:not(.eyebrow) { color: var(--body); max-width: 650px; margin: 23px auto 15px; font-size: 16px; line-height: 1.85; }
 .contact-practical { color: #c4b8ce; font-size: 13px; line-height: 1.85; margin-bottom: 27px; }
 .contact .actions { justify-content: center; }
+@media (max-width: 620px) {
+  .contact .actions { flex-direction: column; max-width: 300px; margin-inline: auto; }
+}
 .email { display: inline-block; font-size: 13px; color: var(--muted); line-height: 1.8; margin-top: 23px; overflow-wrap: anywhere; }
 .footer { display: flex; align-items: center; justify-content: space-between; gap: 24px; border-top: 1px solid var(--line); padding-block: 26px; font-size: 12px; color: var(--muted); line-height: 1.8; }
 .footer > div { display: flex; flex-wrap: wrap; gap: 22px; }
