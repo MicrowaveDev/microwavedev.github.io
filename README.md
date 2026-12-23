@@ -1,6 +1,6 @@
 # Evgenii Panichev — engineering portfolio
 
-Personal portfolio at https://microwavedev.github.io/.
+Personal portfolio at https://microwavedev.io/.
 
 A dependency-free static site: edit `index.html`, `styles.css`, and `script.js`. No build step, analytics, tracking, cookies, or external runtime dependencies.
 
@@ -29,6 +29,7 @@ standalone portfolio until the slot is filled.
 
 ## Assets
 
+- `assets/Evgenii_Panichev_Selected_AI_Projects.pdf`: one-page overview with the current employer anonymized. Regenerate with `python3 scripts/build_projects.py` (ReportLab and Arial), then update its cache hash in the Selected work link.
 - `assets/logo.svg`: optimized, fully vector MicrowaveDev logo, also used as the favicon. Embedded high-resolution PNG textures were removed; eye shading uses a native SVG gradient. Paths use two-decimal precision.
 - `assets/logo-preview.png`: transparent PNG rendering for the generated social cover.
 - `assets/social-preview.png`: 1200 × 630 social-sharing cover.
@@ -44,7 +45,7 @@ To refresh only the sharing cover, run `python3 scripts/build_assets.py --cover-
 
 ## LinkedIn Featured link
 
-- URL: https://microwavedev.github.io/
+- URL: https://microwavedev.io/
 - Title: Evgenii Panichev — Full-Stack & AI Engineering
 - Description: Selected engineering work: AI support, coding-agent workflows, and reliable backend systems. Explore the case studies and download my CV.
 

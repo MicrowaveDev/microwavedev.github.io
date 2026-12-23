@@ -49,7 +49,7 @@ d.text((66, 354), 'Products. Developer tools. Reliable systems.', font=cover_fon
 d.line((66, 423, 740, 423), fill='#51405f', width=2)
 d.text((66, 454), 'TypeScript  /  Node.js  /  React  /  PostgreSQL', font=cover_font(18), fill=INK)
 d.text((66, 548), 'SELECTED WORK & CV', font=cover_font(17, True), fill=BLUE)
-d.text((66, 578), 'microwavedev.github.io', font=cover_font(14), fill=MUTED)
+d.text((66, 578), 'microwavedev.io', font=cover_font(14), fill=MUTED)
 # A code-native architecture motif matching the site's explanatory sketches.
 for y, title, sub, active in [(150, 'Web applications', 'React / Vue', False), (280, 'APIs & services', 'TypeScript / Node.js', True), (410, 'AI & data', 'LLMs / PostgreSQL', False)]:
     if y != 150:
@@ -97,7 +97,7 @@ def role(title, meta, bullets):
 p('Evgenii Panichev', 'name')
 p('Senior Full-Stack Engineer | TypeScript, Node.js &amp; AI Applications', 'title')
 p('Porto, Portugal | Authorized to work in Portugal | Remote / hybrid Porto or Lisbon', 'contact')
-p('<link href="mailto:microwave.developer@gmail.com">microwave.developer@gmail.com</link> | <link href="https://microwavedev.github.io/">Portfolio</link> | <link href="https://github.com/MicrowaveDev">GitHub</link> | <link href="https://www.linkedin.com/in/evgenii-panichev/">LinkedIn</link>', 'contact')
+p('<link href="mailto:microwave.developer@gmail.com">microwave.developer@gmail.com</link> | <link href="https://microwavedev.io/">Portfolio</link> | <link href="https://github.com/MicrowaveDev">GitHub</link> | <link href="https://www.linkedin.com/in/evgenii-panichev/">LinkedIn</link>', 'contact')
 p('PROFILE', 'section')
 p('Senior full-stack engineer with 10+ years building web applications, backend services and developer tools. Owns full-stack architecture and delivery; builds AI support and orchestrates coding agents across the SDLC.')
 p('CORE SKILLS', 'section')
@@ -150,7 +150,7 @@ def footer(canvas, doc):
     canvas.line(42, 37, A4[0]-42, 37)
     canvas.setFont('Portfolio', 8)
     canvas.setFillColor(colors.HexColor(MUTED))
-    canvas.drawString(42, 24, 'microwavedev.github.io')
+    canvas.drawString(42, 24, 'microwavedev.io')
     canvas.drawRightString(A4[0]-42, 24, str(doc.page))
 
 doc = SimpleDocTemplate(str(OUT / 'Evgenii_Panichev_CV.pdf'), pagesize=A4, rightMargin=42, leftMargin=42, topMargin=36, bottomMargin=49, title='Evgenii Panichev - Senior Full-Stack Engineer', author='Evgenii Panichev')

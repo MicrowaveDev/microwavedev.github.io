@@ -6,17 +6,17 @@
   <title>Evgenii Panichev — Full-Stack & AI Engineering</title>
   <meta name="description" content="Senior Full-Stack Engineer in Porto, Portugal. Selected work in AI applications, developer tools, and reliable TypeScript systems.">
   <meta name="theme-color" content="#101014">
-  <link rel="canonical" href="https://microwavedev.github.io/">
+  <link rel="canonical" href="https://microwavedev.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Evgenii Panichev — Full-Stack & AI Engineering">
   <meta property="og:description" content="Selected engineering work: AI support, coding-agent workflows, and reliable backend systems. Explore the case studies and download my CV.">
-  <meta property="og:url" content="https://microwavedev.github.io/">
-  <meta property="og:image" content="https://microwavedev.github.io/assets/social-preview.png">
+  <meta property="og:url" content="https://microwavedev.io/">
+  <meta property="og:image" content="https://microwavedev.io/assets/social-preview.png?v=d475f7153750">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Evgenii Panichev. Full-Stack and AI Engineering. TypeScript, Node.js, React, PostgreSQL.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://microwavedev.github.io/assets/social-preview.png">
+  <meta name="twitter:image" content="https://microwavedev.io/assets/social-preview.png?v=d475f7153750">
   <link rel="icon" href="assets/favicon.svg?v=8f072a86129c" type="image/svg+xml">
   <link rel="alternate icon" href="favicon.ico?v=8f072a86129c" sizes="any">
   <link rel="preload" href="assets/JetBrainsMono.ttf" as="font" type="font/ttf" crossorigin>
@@ -28,16 +28,16 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="header wrap">
     <a class="brand" href="#main" aria-label="Evgenii Panichev, home"><img class="brand-logo" src="assets/logo.svg?v=8f072a86129c" width="56" height="56" alt=""><span>Evgenii Panichev</span></a>
-    <nav aria-label="Main navigation"><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="assets/Evgenii_Panichev_CV.pdf?v=4b23dac08dbe" target="_blank" rel="noopener noreferrer">CV</a><a class="nav-contact" href="#contact">Let’s talk</a></nav>
+    <nav aria-label="Main navigation"><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="assets/Evgenii_Panichev_CV.pdf?v=870baf99aa2f" target="_blank" rel="noopener noreferrer">CV</a><a class="nav-contact" href="#contact">Let’s talk</a></nav>
   </header>
   <main id="main">
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow">10+ years building software</p>
         <h1 id="hero-title">Senior Full-Stack <br><span>Engineer.</span></h1>
-        <p class="intro">I build full-stack products, with a current focus on <strong>agentic software development</strong>. I orchestrate coding agents across planning, implementation and testing, and build tools to verify their changes. My experience spans AI applications, developer tools and blockchain products. I’ve built multichain transaction recovery and crypto payment reconciliation.</p>
+        <p class="intro">I build full-stack products from scratch, with a focus on <strong>AI applications, agentic software development and developer tools</strong>. I design application architecture, build tools to coordinate coding agents and verify their work, and manage AI workloads on cloud GPUs. My experience also spans distributed systems and blockchain applications.</p>
         <p class="hero-stack">TypeScript · Node.js · Python · Vue / Nuxt · React · PostgreSQL</p>
-        <div class="actions"><a class="button primary" href="#work">Explore selected work</a><a class="button secondary" href="assets/Evgenii_Panichev_CV.pdf?v=4b23dac08dbe" download>Download CV <span class="file-type">PDF</span></a></div>
+        <div class="actions"><a class="button primary" href="#work">Explore selected work</a><a class="button secondary" href="assets/Evgenii_Panichev_CV.pdf?v=870baf99aa2f" download>Download CV <span class="file-type">PDF</span></a></div>
         <a class="text-link public-code-link" href="#geesome">Review public code: GeeSome →</a>
       </div>
       <aside class="working-panel" aria-labelledby="working-title">
@@ -52,7 +52,9 @@
       </aside>
     </section>
     <section id="work" class="work wrap" aria-labelledby="work-title">
-      <div class="section-heading work-heading"><h2 id="work-title">Selected work</h2></div>
+      <div class="section-heading work-heading"><h2 id="work-title">Selected work</h2>
+        <a class="text-link" href="assets/Evgenii_Panichev_Selected_AI_Projects.pdf?v=06eaa993a11f" download>AI Engineering Projects (PDF)</a>
+      </div>
       <div class="current-work">
         <header class="current-header">
           <h3 id="current-title">Full-stack product delivery</h3>
@@ -83,7 +85,7 @@
             </div>
             <ul class="case-points">
               <li>Mapped 314 transitions between questions and built a reference set of 503 answers across English and Russian.</li>
-              <li>Built monitoring for AI conversations, retrieval failures and response fallbacks. Integrated AI agents to investigate issues using conversation history and backend diagnostics, implement fixes and verify results.</li>
+              <li>Built monitoring for AI conversations, retrieval failures and fallback responses, plus a diagnostics MCP server for investigating production incidents.</li>
             </ul>
             <details><summary>Architecture, model evaluation &amp; safety</summary>
               <div class="case-details">
@@ -91,7 +93,8 @@
                 <p><strong>Evaluation.</strong> I tested live models with simulated users and checked multi-turn conversations against source material. I evaluated question classification, FAQ selection and response generation separately.</p>
                 <p><strong>Pricing.</strong> Per million tokens, the input price fell from $0.25 to $0.10 and the output price from $2.00 to $0.50.</p>
                 <p><strong>Safety and access.</strong> The test suite includes 134 prompt injection cases. Private support uses wallet signatures and on-chain ownership checks. Output validation triggers deterministic fallbacks for invalid responses.</p>
-                <p><strong>Diagnostics.</strong> I built an MCP server and agent workflows to investigate retrieval and provider failures, trace them to conversation evidence and verify fixes.</p>
+                <p><strong>Diagnostics.</strong> An operator selects a conversation. Through the MCP server, agents inspect retrieved documents, model inputs and failures in external services. They can implement assigned fixes and record test results. An operator reviews the corrected response before closing the issue.</p>
+                <p><strong>Retrieval example.</strong> In one investigation, search found the right article, but a filter removed it before it reached the model. Comparing the search results with the final prompt showed where the context was lost.</p>
               </div>
             </details>
           </div>
@@ -107,11 +110,15 @@
         </article>
         <article class="case compact-case" id="agent-workflows" aria-labelledby="agent-title">
           <div class="case-copy">
-            <h4 id="agent-title">Coding-agent workflows &amp; verification</h4>
-            <p>Integrated Claude Code and Codex into multi-repository development workflows for planning, implementation, automated testing and review.</p>
+            <h4 id="agent-title">Invariants Lab — Agentic Development &amp; Verification</h4>
+            <p>I designed and introduced <strong>Invariants Lab</strong>, a product requirements registry that links expected behaviour to code, automated tests and verification results across repositories. It helps coding agents identify which user flows a change could affect and check that existing features still work.</p>
             <aside class="case-metric" aria-label="Playwright runtime result"><strong>~70%</strong><div><span>less runtime for one Playwright suite</span><small>After optimization and parallelization</small></div></aside>
-            <ul class="case-points"><li>Linked requirements and code changes to fresh E2E checks; built focused-context CLI tools and hooks.</li></ul>
-            <details><summary>Verification & implementation notes</summary><div class="case-details"><p><strong>The decision.</strong> Selected E2E checks from change impact and requirement bindings. Verification fingerprints guard against reusing stale evidence after a change.</p><p><strong>Scope of the result.</strong> The runtime reduction applies to one optimized and parallelized Playwright suite.</p><p><strong>Supporting tools.</strong> Built focused-context CLI tools and hooks with estimated input-token savings of around 80%. Also built React tools for team reports and agent-log exploration, and a GitHub Projects planner with human review.</p><p><strong>Delivery.</strong> Used CI/CD with GitHub Actions.</p><div class="case-reading"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528607049878884352/" target="_blank" rel="noopener noreferrer">Requirements-based verification: technical write-up</a><a href="https://www.linkedin.com/feed/update/urn:li:activity:7531451982675480576/" target="_blank" rel="noopener noreferrer">CLI tools and hooks: technical write-up</a></div></div></details>
+            <ul class="case-points">
+              <li>Built tools to coordinate Claude Code and Codex on week-long tasks, track dependencies, limit which files each agent can change and resume work from checkpoints.</li>
+              <li>Linked 964 behavioural rules to automated tests and selected end-to-end checks based on code changes.</li>
+              <li>Set up independent agent reviews of the implementation and test results against the same code revision.</li>
+            </ul>
+            <details><summary>Verification & implementation notes</summary><div class="case-details"><p><strong>Independent verification.</strong> After more than 6,900 local tests passed, an independent agent rephrased existing support questions and uncovered two defects involving conditions and negation. We corrected the implementation and added 11 regression checks.</p><p><strong>Test evidence.</strong> Verification fingerprints guard against reusing outdated results after a change.</p><p><strong>Scope of the result.</strong> The runtime reduction applies to one optimized and parallelized Playwright suite.</p><p><strong>Supporting tools.</strong> Built focused-context CLI tools and hooks with estimated input-token savings of around 80%. Also built React tools for team reports and agent-log exploration, and a GitHub Projects planner with human review.</p><p><strong>Delivery.</strong> Used CI/CD with GitHub Actions.</p><div class="case-reading"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528607049878884352/" target="_blank" rel="noopener noreferrer">Requirements-based verification: technical write-up</a><a href="https://www.linkedin.com/feed/update/urn:li:activity:7531451982675480576/" target="_blank" rel="noopener noreferrer">CLI tools and hooks: technical write-up</a></div></div></details>
           </div>
         </article>
       </div>
@@ -129,24 +136,34 @@
         </div>
         <div class="project-slides" id="personal-project-slides">
       <article class="open-source project-slide" id="geesome" aria-labelledby="geesome-title">
-        <div class="oss-copy"><p class="eyebrow">Open source / Personal project / Ongoing</p><h4 id="geesome-title">GeeSome</h4><p class="oss-subtitle">A self-hosted media & social platform.</p><p>I independently built GeeSome’s backend and frontend for self-hosted media storage and publishing on IPFS, including blogs and social integrations.</p><p>The platform combines a modular TypeScript/Node.js backend, Vue and PostgreSQL. My work spans agent-friendly APIs and Docker tooling for builds, integration tests and deployment, with revision-verified images and validation before restart.</p><aside class="case-metric evidence-callout" aria-label="Public implementation evidence"><strong>Public code</strong><div><span>Backend, Vue UI & concrete PRs</span></div></aside><div class="actions"><a class="button primary" href="https://github.com/galtproject/geesome-node" target="_blank" rel="noopener noreferrer">Backend on GitHub</a><a class="button secondary" href="https://github.com/galtproject/geesome-ui" target="_blank" rel="noopener noreferrer">Vue UI on GitHub</a></div></div>
-        <div class="oss-evidence"><figure class="product-preview"><a href="assets/geesome-publishing-full.webp" data-image-preview data-preview-title="GeeSome — Blog &amp; Publishing" aria-label="Enlarge the GeeSome publishing screenshot" target="_blank" rel="noopener noreferrer"><img src="assets/geesome-publishing.webp" width="1280" height="998" loading="lazy" decoding="async" alt="GeeSome Blog and Publishing interface with sections for a blog, a self-hosted website and connected social accounts."></a><figcaption>Blog &amp; publishing — blogs, self-hosted websites and social accounts. Select the image to enlarge.</figcaption></figure><p class="mini-label">Explore an implementation</p><a class="evidence-title" href="https://github.com/galtproject/geesome-node/blob/master/app/index.ts" target="_blank" rel="noopener noreferrer">Backend module architecture</a><p>Built configurable feature modules with dependency checks and shared hooks for storage, publishing and social integrations.</p><details class="implementation-links"><summary>More public implementation details</summary><p>GeeSome grew from an IPFS media service and ownership-gated chat I developed for property-owner communities.</p><p class="project-method">I now use AI coding agents to extend the platform.</p><ul><li><a href="https://github.com/galtproject/geesome-node/blob/master/docs/modules.md" target="_blank" rel="noopener noreferrer">Module documentation &amp; responsibilities</a></li><li><a href="https://github.com/galtproject/geesome-node/pull/1313" target="_blank" rel="noopener noreferrer">Agent-friendly asset API: discovery, idempotent uploads &amp; resumable batches</a></li><li><a href="https://github.com/galtproject/geesome-node/pull/1678" target="_blank" rel="noopener noreferrer">Signed client releases & installation discovery</a></li><li><a href="https://github.com/galtproject/geesome-node/blob/master/docs/docker-images.md" target="_blank" rel="noopener noreferrer">Docker builds, image verification &amp; deployment</a></li><li><a href="https://github.com/galtproject/geesome-node/blob/master/README.MD" target="_blank" rel="noopener noreferrer">Deployment and API documentation</a></li></ul></details></div>
+        <div class="oss-copy"><p class="eyebrow">Open source / Personal project / Ongoing</p><h4 id="geesome-title">GeeSome</h4><p class="oss-subtitle">Open-source media publishing and social automation.</p>
+          <p>I built GeeSome to store media, generate static websites on IPFS and automate social media publishing. I use it to turn images from Wave Generator into standalone galleries and schedule posts across social networks.</p>
+          <p>The backend manages content, schedules and independent publishing queues. For locally connected accounts, a client application publishes posts while keeping credentials on the user’s device.</p>
+          <aside class="case-metric evidence-callout" aria-label="Public implementation evidence"><strong>Public code</strong><div><span>Backend, Vue UI & concrete PRs</span></div></aside><div class="actions"><a class="button primary" href="https://github.com/galtproject/geesome-node" target="_blank" rel="noopener noreferrer">Backend on GitHub</a><a class="button secondary" href="https://github.com/galtproject/geesome-ui" target="_blank" rel="noopener noreferrer">Vue UI on GitHub</a></div></div>
+        <div class="oss-evidence"><figure class="product-preview"><a href="assets/geesome-publishing-full.webp" data-image-preview data-preview-title="GeeSome — Blog &amp; Publishing" aria-label="Enlarge the GeeSome publishing screenshot" target="_blank" rel="noopener noreferrer"><img src="assets/geesome-publishing.webp" width="1280" height="998" loading="lazy" decoding="async" alt="GeeSome Blog and Publishing interface with sections for a blog, a self-hosted website and connected social accounts."></a><figcaption>Blog &amp; publishing — blogs, self-hosted websites and social accounts. Select the image to enlarge.</figcaption></figure><p class="mini-label">Explore an implementation</p><a class="evidence-title" href="https://github.com/galtproject/geesome-node/blob/master/app/index.ts" target="_blank" rel="noopener noreferrer">Backend module architecture</a><p>Built configurable feature modules with dependency checks and shared hooks for storage, publishing and social integrations.</p><details class="implementation-links"><summary>More public implementation details</summary><p>GeeSome grew from an IPFS media service and ownership-gated chat I developed for property-owner communities.</p><p class="project-method">I now use AI coding agents to extend the platform.</p>
+              <p><strong>AI agent integration.</strong> I built a local MCP server that lets agents discover destinations, prepare drafts, schedule posts and track delivery status.</p>
+              <p><strong>Reliable delivery.</strong> The client tracks each destination independently. If it cannot confirm delivery, it flags the post for review to avoid accidental duplicates.</p>
+              <p><strong>Static publishing.</strong> I published a gallery of selected images on IPFS with a downloadable archive that opens offline.</p>
+              <p><strong>Architecture and delivery.</strong> I built the modular TypeScript/Node.js backend, Vue interface and PostgreSQL storage layer. My Docker tooling supports builds and integration tests and checks the image against the source revision before restarting the service.</p><ul><li><a href="https://github.com/galtproject/geesome-node/blob/master/docs/modules.md" target="_blank" rel="noopener noreferrer">Module documentation &amp; responsibilities</a></li><li><a href="https://github.com/galtproject/geesome-node/pull/1313" target="_blank" rel="noopener noreferrer">Agent-friendly asset API: discovery, idempotent uploads &amp; resumable batches</a></li><li><a href="https://github.com/galtproject/geesome-node/pull/1678" target="_blank" rel="noopener noreferrer">Signed client releases & installation discovery</a></li><li><a href="https://github.com/galtproject/geesome-node/blob/master/docs/docker-images.md" target="_blank" rel="noopener noreferrer">Docker builds, image verification &amp; deployment</a></li><li><a href="https://github.com/galtproject/geesome-node/blob/master/README.MD" target="_blank" rel="noopener noreferrer">Deployment and API documentation</a></li></ul></details></div>
       </article>
         <article class="open-source project-slide" id="wave-generator" aria-labelledby="wave-title">
           <div class="oss-copy">
             <p class="eyebrow">Personal project / Creator &amp; full-stack developer</p>
             <h4 id="wave-title">Wave Generator</h4>
-            <p class="oss-subtitle">An AI image-generation studio.</p>
-            <p>I designed and built Wave Generator to compose scenes, configure models and styles, and generate image sets on cloud GPUs. It combines a Vue editor, a Node.js/TypeScript backend and a CLI for AI agents.</p>
-            <p>PostgreSQL-backed scheduling coordinates concurrent workers, prevents duplicate submissions and recovers interrupted jobs. The Forge runtime integration handles model compatibility, cancellation and timed-out requests before retrying.</p>
+            <p class="oss-subtitle">AI image generation and GPU orchestration.</p>
+            <p>I designed and built an AI image studio where users and agents can compose scenes, configure models and styles, and generate consistent image collections. The platform combines a visual editor with a command-line interface for agents.</p>
+            <p>I built a GPU orchestration system on RunPod so users can generate images concurrently with a shared catalog of models and LoRA adapters. The backend manages independent GPU runtimes, job queues and spending limits.</p>
             <aside class="case-metric" aria-label="Recorded Wave Generator cold-start result"><strong>27%</strong><div><span>less time to the first image</span><small>351 → 258 seconds in recorded RTX 4090 trials, including runtime startup and model preparation.</small></div></aside>
             <p class="project-stack">TypeScript · Node.js · Vue · PostgreSQL · GPU runtimes</p>
           </div>
           <div class="oss-evidence">
             <figure class="product-preview"><a href="assets/wave-generator-full.webp" data-image-preview data-preview-title="Wave Generator — Generation Studio" aria-label="Enlarge the Wave Generator screenshot" target="_blank" rel="noopener noreferrer"><img src="assets/wave-generator.webp" width="1280" height="659" loading="lazy" decoding="async" alt="Wave Generator Generation Studio with model and LoRA selection, reusable prompt components and a completed GPU generation queue."></a><figcaption>Generation Studio — scene configuration, reusable prompts and a completed GPU workflow. Select the image to enlarge.</figcaption></figure>
             <p class="mini-label">From configuration to generation</p>
-            <p>Built a shared model and LoRA catalog, automated adapter installation with validation and readiness checks, and added telemetry across startup, model preparation and inference.</p>
-            <details class="implementation-links"><summary>Agent CLI, recovery &amp; payments</summary><p>In a recorded 20-scene workflow, the agent saved and compiled all requested scenes from a single user request, without further intervention.</p><p>Transactional job claiming, time-limited worker ownership and idempotent submission support concurrent generation and restart recovery.</p><p><strong>Paid memberships.</strong> I built crypto payments for exclusive content, matched incoming payments to invoices and prevented a single payment from granting access twice.</p></details>
+            <p>A single command installs multiple LoRA adapters, checks compatibility and publishes an updated model catalog. Each GPU server copies and verifies the files it needs for generation. Interrupted installations can resume from saved progress.</p>
+            <details class="implementation-links"><summary>GPU infrastructure, agent CLI &amp; payments</summary>
+              <p><strong>GPU lifecycle.</strong> Independent queues run on separate GPUs. The backend starts GPU servers when work arrives and shuts them down when their queues empty. If RunPod confirms a host is unavailable, the system can provision a compatible replacement and resume the operation.</p>
+              <p><strong>Cost controls.</strong> Agents can prepare generation jobs and request estimates. A paid run requires an approved quote. I implemented runtime budgets and automatic stops. After a timeout, the scheduler blocks retries until it confirms that the previous job finished or was cancelled.</p>
+              <p><strong>Model readiness.</strong> My Forge integration checks model compatibility. I instrumented runtime startup, model preparation and inference to trace delays.</p><p>In a recorded 20-scene workflow, the agent saved and compiled all requested scenes from a single user request, without further intervention.</p><p>PostgreSQL transactions, time-limited worker ownership and idempotent submission support concurrent generation and restart recovery.</p><p><strong>Paid memberships.</strong> I built crypto payments for exclusive content, matched incoming payments to invoices and prevented a single payment from granting access twice.</p></details>
           </div>
         </article>
         </div>
@@ -224,7 +241,7 @@
     </section>
     <section id="contact" class="contact wrap" aria-labelledby="contact-title"><p class="eyebrow">Get in touch</p><h2 id="contact-title">Let’s talk about your team.</h2><p>Open to Senior Full-Stack Engineer, AI Application Engineer and Developer Tools Engineer roles.</p><div id="about" class="contact-practical">Remote from Portugal · Hybrid in Porto / Lisbon</div><div class="actions"><a class="button primary" href="mailto:microwave.developer@gmail.com">Email me</a><a class="button secondary" href="https://t.me/MicrowaveDev" target="_blank" rel="noopener noreferrer">Message on Telegram</a><a class="button secondary" href="https://www.linkedin.com/in/evgenii-panichev/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></div><a class="email" href="mailto:microwave.developer@gmail.com">microwave.developer@gmail.com</a></section>
   </main>
-  <footer class="footer wrap"><span>© <span id="year">2026</span> Evgenii Panichev</span><div><a href="assets/Evgenii_Panichev_CV.pdf?v=4b23dac08dbe" target="_blank" rel="noopener noreferrer">CV (PDF)</a><a href="https://github.com/MicrowaveDev" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/evgenii-panichev/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="#main">Back to top</a></div></footer>
+  <footer class="footer wrap"><span>© <span id="year">2026</span> Evgenii Panichev</span><div><a href="assets/Evgenii_Panichev_CV.pdf?v=870baf99aa2f" target="_blank" rel="noopener noreferrer">CV (PDF)</a><a href="https://github.com/MicrowaveDev" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/evgenii-panichev/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="#main">Back to top</a></div></footer>
   <dialog class="image-dialog" id="image-preview" aria-labelledby="image-preview-title">
     <div class="image-dialog-toolbar"><h2 id="image-preview-title">GeeSome — Blog &amp; Publishing</h2><button class="image-dialog-close" type="button" aria-label="Close image preview" autofocus>×</button></div>
     <img class="image-dialog-image" alt="">
